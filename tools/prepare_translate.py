@@ -1118,7 +1118,8 @@ def quests_natural():
                 groups.setdefault((0 if dom == "tb_quests" else 1, int(qid) if qid.isdigit() else 0, dom, qid), {})[f] = key
     out = []
     for (_, _, dom, qid), keys in sorted(groups.items()):
-        corp = load_cache.setdefault(dom, load(dom))
+        if dom not in load_cache: load_cache[dom] = load(dom)   # NOT setdefault(dom, load(dom)): that re-read the file per quest (~180 s)
+        corp = load_cache[dom]
         src = q_en.get(qid, {}) if dom == "tb_quests" else f_en.get("quest:" + qid, {})
         en = {f: src.get(f) for f in keys if src.get(f)}
         if not en: continue                                   # no English to compare with (Turtle-only quest)

@@ -125,9 +125,42 @@ do
         if dual_src[tt] ~= data then W.TIP.dual[tt] = copy_data(data); dual_src[tt] = data end
         return W.TIP.dual[tt]
     end
+    -- R1033 (owner 2026-11-21, /wowby prof: a vendor window took up to 1 s to open, "tip pre 0" 100 calls up to 7.5 ms):
+    -- Wowhead Looter builds every vendor item's tooltip on its hidden wlGameTooltip (owner UIParent, ANCHOR_NONE) and
+    -- READS the English lines; Auctionator's scanner does the same (WorldFrame). Nobody sees these tooltips → WoWBY
+    -- leaves them alone (faster, and the other addon gets the English it parses). Blizzard's own tooltip frames are
+    -- always translated (GameTooltip's default anchor is ANCHOR_NONE on UIParent too).
+    local VISIBLE_TIPS = { GameTooltip = true, ItemRefTooltip = true, ShoppingTooltip1 = true, ShoppingTooltip2 = true,
+                           ItemRefShoppingTooltip1 = true, ItemRefShoppingTooltip2 = true, EmbeddedItemTooltip = true,
+                           GameTooltipTooltip = true, SettingsTooltip = true }
+    -- known scanners by name (Wowhead Looter's vendor scan); else the pattern: not a Blizzard tooltip frame, owned by
+    -- nothing or by the whole screen with no anchor. (v1 also required "not shown": Looter's tooltip still matched
+    -- nothing — a Set* call shows it while it is filled, and it can lose its owner between scans.)
+    local SCANNER_TIPS = { wlGameTooltip = true }
+    local scan_cache = setmetatable({}, { __mode = "k" })
+    local function scanner(tt)
+        if not tt then return false end
+        local c = scan_cache[tt]
+        if c ~= nil then
+            if c == "named" then return true end
+            if c == "visible" then return false end
+        end
+        local name = tt.GetName and tt:GetName()
+        if name and SCANNER_TIPS[name] then scan_cache[tt] = "named"; return true end
+        if name and VISIBLE_TIPS[name] then scan_cache[tt] = "visible"; return false end
+        scan_cache[tt] = "check"
+        local ok, owner = pcall(tt.GetOwner, tt)
+        if not ok then return false end
+        if owner == nil then return true end
+        if not (owner == UIParent or owner == WorldFrame) then return false end
+        local ok2, anchor = pcall(tt.GetAnchorType, tt)
+        return ok2 and anchor == "ANCHOR_NONE"
+    end
+    W.TIP.scanner = scanner
     function W.TIP.pre(kind, fn)
         if not (TDP and TDP.AddTooltipPreCall and kind) then return end
         TDP.AddTooltipPreCall(kind, W.timed("tip pre " .. tostring(kind), function(tt, data)
+            if scanner(tt) then return end
             local bad = data_unsafe(data)
             if tt then secret[tt] = bad or nil end
             if bad then return end
@@ -166,6 +199,7 @@ do
         if not (TDP and TDP.AddLinePreCall and kind) then return end
         line_fns[#line_fns + 1] = fn
         TDP.AddLinePreCall(kind, W.timed("tip line " .. tostring(kind), function(tt, ld)
+            if scanner(tt) then return end
             if (tt and secret[tt]) or data_unsafe({ lines = { ld } }) then return end
             if tt and (W.TIP.dual[tt] or W.TIP.plain[tt]) then return end   -- bilingual: English card as is
             if W.egs_skip and W.egs_skip(plain(ld.leftText)) then return end -- EasyGreenStats shortens it first
@@ -175,6 +209,7 @@ do
     function W.TIP.post(kind, fn)
         if not (TDP and TDP.AddTooltipPostCall and kind) then return end
         TDP.AddTooltipPostCall(kind, W.timed("tip post " .. tostring(kind), function(tt, data)
+            if scanner(tt) then return end
             if (tt and secret[tt]) or data_unsafe(data) then return end
             if tt and (W.TIP.dual[tt] or W.TIP.plain[tt]) then return end
             return fn(tt, data)
@@ -948,7 +983,7 @@ function W.swap_title(fs, quest_id)
             local b = QUEST_TAGS_BE[w] or (W.ru_get and W.ru_get(QUEST_TAGS_BE, "ui", w))
             return b and ("(" .. b .. ")") or nil
         end)
-        fs:SetText(cur:sub(1, s - 1) .. be .. tail)
+        W.swap(fs, cur:sub(1, s - 1) .. be .. tail)        -- W.swap: the switch to English puts the title back (R384)
     end
 end
 

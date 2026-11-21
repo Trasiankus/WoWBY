@@ -65,6 +65,7 @@ def queue(quiet=False):
         h = run("collected in game", ["tools/import_harvest.py"], capture=True)
         m = re.search(r"enUS: (.+)", h)
         print("  in-game harvest: %s" % (m.group(1) if m else "-"))
+        run("seen list", ["tools/build_addon.py", "--seen-only"], capture=True)
         x = run("extract", ["tools/extract_forever.py"], capture=True)
         m = re.search(r"Translation diff[^:]*: (\d+) entries", x)
         print("  text that differs from vanilla WoWBY: %s entries" % (m.group(1) if m else "?"))
@@ -76,6 +77,8 @@ def queue(quiet=False):
         print("  packages with work left: " + (", ".join("%s +%d" % kv for kv in new) if new else "none"))
     else:
         run("what WoWBY collected in game (untranslated quests, names, gossip, book pages)", ["tools/import_harvest.py"])
+        # 2026-11-21: the imported entries go to data/harvest_seen.lua now — a /reload clears them in game, no build needed
+        run("seen list (a /reload clears what was imported)", ["tools/build_addon.py", "--seen-only"])
         run("extract text from the client + game cache + wowhead data", ["tools/extract_forever.py"])
         open(LAST, "w").write(ver)
         run("NPC races (surnames)", ["tools/npc_race.py"])

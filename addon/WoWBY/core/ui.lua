@@ -602,12 +602,12 @@ end
 -- Blizzard's own calls secure; `fs_busy` stops our SetText from re-entering the hook.
 local fs_hooked = setmetatable({}, { __mode = "k" })
 local fs_busy = false
-local function on_fs_set(fs)
+local on_fs_set = W.timed("panel text", function(fs)          -- R1032: timed in /wowby prof
     if fs_busy then return end
     fs_busy = true
     pcall(W.retext_fs, fs)
     fs_busy = false
-end
+end)
 -- R703 (owner: "Unwrap" in the collections window turned Belarusian a second late): Button:SetText writes the button's
 -- label in C, past the FontString's own SetText hook, so only the 1 s panel ticker caught it → hook the BUTTON's
 -- SetText too. Never on protected buttons (secure action buttons: a hooked method key there taints their clicks).
@@ -697,6 +697,7 @@ local PANELS = { "SettingsPanel", "CharacterFrame", "FriendsFrame", "MerchantFra
                  "MacroFrame", "GossipFrame", "ContainerFrameCombinedBags", "LootFrame", "TaxiFrame",
                  "GuildRegistrarFrame", "TabardFrame",           -- R638: guild charter / tabard (strings were in the dict)
                  "GuildInviteFrame",                         -- R892: guild invite popup (Join Guild / Decline Invitation)
+                 "StackSplitFrame",                          -- shift-click stack split: Okay / Cancel (2026-11-21)
                  "ClassTrainerFrame", "InspectFrame", "GuildBankFrame", "AuctionHouseFrame", "CalendarFrame",
                  "TimeManagerFrame", "StopwatchFrame",                       -- clock settings (load-on-demand)
                  "ProfessionsFrame",                         -- crafting window (load-on-demand; names via prof_be)
@@ -736,6 +737,7 @@ function W.run_panel(frame, hidden_ok)               -- walks the tree: hooks ne
     if frame and frame.IsForbidden and frame:IsForbidden() then return end          -- R243: forbidden frames
     if frame and (hidden_ok or frame:IsShown()) and not InCombatLockdown() then retext_tree(frame, ctx) end
 end
+W.run_panel = W.timed("panel walk", W.run_panel)     -- R1032: in /wowby prof too (vendor window opens with a walk)
 W.hooked = {}
 local tickers = {}
 -- world map title + nav bar home button (owner 2026-09-29: "Map & Quest Log", "World" stayed English although the

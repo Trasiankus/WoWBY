@@ -1,0 +1,1 @@
+-- WoWBY/data/harvest_seen.lua: empty in the public copy

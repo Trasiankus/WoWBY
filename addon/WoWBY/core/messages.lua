@@ -505,10 +505,10 @@ local function tr_merchant(buyback)
 end
 function W.hook_merchant()
     if _G.MerchantFrame_UpdateMerchantInfo then
-        hooksecurefunc("MerchantFrame_UpdateMerchantInfo", function() tr_merchant(false) end)
+        hooksecurefunc("MerchantFrame_UpdateMerchantInfo", W.timed("merchant rows", function() tr_merchant(false) end))
     end
     if _G.MerchantFrame_UpdateBuybackInfo then
-        hooksecurefunc("MerchantFrame_UpdateBuybackInfo", function() tr_merchant(true) end)
+        hooksecurefunc("MerchantFrame_UpdateBuybackInfo", W.timed("merchant rows", function() tr_merchant(true) end))
     end
 end
 -- Skills window (R99, camelot SkillsFrame): names / categories / descriptions from SkillLine DB2 → WoWBY_Skills (its own
@@ -1405,7 +1405,7 @@ function W.hook_bags()
     frames[#frames + 1] = _G.ContainerFrameCombinedBags
     for _, f in ipairs(frames) do
         if f and f.UpdateName then
-            hooksecurefunc(f, "UpdateName", tr_bag_title)
+            hooksecurefunc(f, "UpdateName", W.timed("bag title", tr_bag_title))
             bags_hooked = true
         end
     end

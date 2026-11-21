@@ -350,9 +350,36 @@ if TooltipDataProcessor and Enum and Enum.TooltipDataType then
             end
         end)
     end
-    W.TIP.pre(Enum.TooltipDataType.Item, function(tt, data)
+    -- R1032 (owner /wowby prof at a vendor, 2026-11-21: "tip pre 0" 806 calls in 34 s, 1.1 s, up to 6.9 ms): the game
+    -- rebuilds the hovered item's tooltip several times a second at a merchant (sell price / cursor), and every rebuild
+    -- re-ran the name + description pattern search. Same item id + same English lines → the stored Belarusian lines.
+    local memo, memo_n = {}, 0
+    local function item_pre(tt, data)
         local id = data and W.sid_ok(data.id)
         if not (W.on("spells") and id and data.lines) then return end
+        local parts = { id }
+        for i, l in ipairs(data.lines) do
+            local t = plain(l.leftText)
+            if t == nil and l.leftText ~= nil then return end        -- a secret line: no memo, no translation here
+            parts[i + 1] = t or ""
+        end
+        local key = table.concat(parts, "\1")
+        local hit = memo[key]
+        if hit then
+            for i, t in pairs(hit) do if data.lines[i] then data.lines[i].leftText = t end end
+            return
+        end
+        local before = {}
+        for i, l in ipairs(data.lines) do before[i] = l.leftText end
+        W.item_pre_full(tt, data, id)
+        local out = {}
+        for i, l in ipairs(data.lines) do if l.leftText ~= before[i] then out[i] = l.leftText end end
+        if memo_n >= 500 then wipe(memo); memo_n = 0 end
+        memo[key] = out; memo_n = memo_n + 1
+    end
+    W.item_pre_memo_wipe = function() wipe(memo); memo_n = 0 end
+    W.TIP.pre(Enum.TooltipDataType.Item, item_pre)
+    function W.item_pre_full(tt, data, id)
         local l1 = data.lines[1]
         local en1 = l1 and plain(l1.leftText) or ""
         local nm = W.item_name_be(en1, id)
@@ -370,7 +397,7 @@ if TooltipDataProcessor and Enum and Enum.TooltipDataType then
                 end
             end
         end
-    end)
+    end
     -- R734: items the client keeps encrypted (new Forever items: "Elixir of Endless Experience") are in no file we can
     -- read → harvest the name and the Use / Equip / flavour lines that stayed English (registered after the translator)
     W.TIP.pre(Enum.TooltipDataType.Item, function(tt, data)

@@ -3,7 +3,7 @@
 ## IconTexture: Interface\AddOns\WoWBY\icon
 ## Notes: Беларускі пераклад WoW Forever: заданні, імёны, размовы, прадметы, заклёны, мапы і інтэрфейс
 ## Author: Trasiankus
-## Version: 2026.11.20.3
+## Version: 2026.11.21
 ## SavedVariables: WoWBY_DB
 ## AddonCompartmentFunc: WoWBY_OnCompartmentClick
 ## X-License: GPL-3.0
@@ -20,6 +20,7 @@ data\ui.lua
 data\titles.lua
 data\books.lua
 data\questnpc.lua
+data\harvest_seen.lua
 data\ru.lua [AllowLoadTextLocale ruRU]
 core\base.lua
 core\ru.lua

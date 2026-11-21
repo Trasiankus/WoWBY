@@ -404,7 +404,7 @@ function W.hook_npc_titles()
     for _, n in ipairs({ "GossipFrame", "MerchantFrame", "QuestFrame" }) do
         local f = _G[n]
         local fs = f and f.GetTitleText and f:GetTitleText()
-        if fs then hooksecurefunc(fs, "SetText", function(self) pcall(npc_title_fs, self) end) end
+        if fs then hooksecurefunc(fs, "SetText", W.timed("npc title", function(self) pcall(npc_title_fs, self) end)) end
     end
 end
 local reward_hooked, reward_busy = setmetatable({}, { __mode = "k" }), false   -- R911: reward-name FontString hooks

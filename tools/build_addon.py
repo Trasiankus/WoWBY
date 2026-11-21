@@ -224,6 +224,17 @@ def harvest_seen_lua():
     return "\n".join(out) + "\n"
 
 
+SEEN_FILE = "harvest_seen.lua"
+
+
+def write_harvest_seen():
+    """2026-11-21: the seen list is its own file (was the tail of forever.lua), so `pipeline.py queue` writes it right
+    after the import and a /reload prunes the in-game collection without a full build. Release zip / public copy ship
+    it empty."""
+    open(os.path.join(OUT, "data", SEEN_FILE), "w", encoding="utf-8", newline="\n").write(
+        "-- WoWBY/data/harvest_seen.lua (tools/build_addon.py write_harvest_seen)\n" + harvest_seen_lua())
+
+
 def lua_pattern(en):
     """EN template -> anchored Lua pattern with one (.-) capture per token, + the token list."""
     out, toks, pos = ["^"], [], 0
@@ -944,8 +955,8 @@ def main():
     stale = os.path.join(OUT, "Fonts", "FRIZQT_UA.ttf")
     if os.path.exists(stale): os.remove(stale)
     body, n = forever_lua()
-    body += harvest_seen_lua()
     open(os.path.join(OUT, "data", "forever.lua"), "w", encoding="utf-8", newline="\n").write(body)
+    write_harvest_seen()
     # R510: which English each quest text was made from (core W.quest_variant shows the live English on a real variant)
     sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
     from quest_sig import signatures_lua
@@ -1066,7 +1077,7 @@ def main():
     # (TOC file condition as Blizzard_DeclensionFrame uses it; the file also returns early on any other locale)
     import build_ru
     build_ru.build(RU_DESC)
-    files = "\n".join("data\\" + f for f in DATA_FILES + ["quest_guard.lua", "forever.lua", "quest_sig.lua", "spells_items.lua", "ui.lua", "titles.lua", "books.lua", "questnpc.lua"])
+    files = "\n".join("data\\" + f for f in DATA_FILES + ["quest_guard.lua", "forever.lua", "quest_sig.lua", "spells_items.lua", "ui.lua", "titles.lua", "books.lua", "questnpc.lua", SEEN_FILE])
     files += "\ndata\\ru.lua [AllowLoadTextLocale ruRU]"
     core = "\n".join("core\\" + f for f in CORE_FILES)
     missing = [f for f in CORE_FILES if not os.path.exists(os.path.join(OUT, "core", f))]
@@ -1089,4 +1100,7 @@ def main():
 
 
 if __name__ == "__main__":
-    main()
+    if "--seen-only" in sys.argv:                  # pipeline queue, after the import: /reload prunes the collection
+        write_harvest_seen(); print("wrote data/" + SEEN_FILE)
+    else:
+        main()

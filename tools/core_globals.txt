@@ -205,6 +205,7 @@ WoWBY_UIF
 WoWBY_UIFX
 WoWBY_ZoneLoc
 WoWBY_Zones
+WorldFrame
 WorldMapFrame
 _G
 bit

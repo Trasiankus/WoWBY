@@ -481,6 +481,7 @@ W.tooltip_line_be = tooltip_line_be
 -- EasyGreenStats late pass: registered at PLAYER_LOGIN, so it runs after EGS's tooltip post-call (registered at EGS's
 -- ADDON_LOADED); once more after EGS's own 0.2 s re-check. Its short lines and the long ones it left → Belarusian; a
 -- "Use:" line goes the Item pre-call's way (by the item's spell), so it reads exactly as without EGS.
+local egs_memo, egs_memo_n = {}, 0
 local function egs_pass(tt)
     if not (egs_db() and W.on("ui") and tt and tt.GetName and tt:GetName()) then return end
     if (tt.IsForbidden and tt:IsForbidden()) or W.TIP.secret[tt] or W.dual_active(tt) then return end
@@ -492,12 +493,20 @@ local function egs_pass(tt)
     for i = 2, tt:NumLines() do
         local fs = _G[n .. "TextLeft" .. i]
         local t = fs and plain(fs:GetText())
-        local short = t and t ~= "" and not W.ours(t) and egs_line_be(t)       -- EGS's short form
-        if short then
-            fs:SetText(short); changed = true
-        elseif t and t ~= "" and not W.ours(t) and W.egs_skip(t) then          -- a long line EGS left
-            local be = (item and t:find("^Use: ") and W.item_use_be(item, t)) or tooltip_line_be(t)
-            if be and be ~= t then fs:SetText(be); changed = true end
+        if t and t ~= "" and not W.ours(t) then
+            -- R1032: per-line memo (a vendor rebuilds the hovered tooltip several times a second); "Use:" by item
+            local key = (item and t:find("^Use: ")) and (item .. "\1" .. t) or t
+            local be = egs_memo[key]
+            if be == nil then
+                be = egs_line_be(t)                                            -- EGS's short form
+                if not be and W.egs_skip(t) then                               -- a long line EGS left
+                    be = (item and t:find("^Use: ") and W.item_use_be(item, t)) or tooltip_line_be(t)
+                end
+                if not be or be == t then be = false end
+                if egs_memo_n >= 1000 then wipe(egs_memo); egs_memo_n = 0 end
+                egs_memo[key] = be; egs_memo_n = egs_memo_n + 1
+            end
+            if be then fs:SetText(be); changed = true end
         end
     end
     egs_late = false

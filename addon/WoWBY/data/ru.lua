@@ -1796,6 +1796,7 @@ M["\"Обучает изготовлению оплечья хранителя �
 M["\"Обучает изготовлению опоры кровореза.\""]="\"Teaches you how to craft Goregasher Support.\""
 M["\"Обучает изготовлению опоры хозяина кладки.\""]="\"Teaches you how to craft Clutchlord's Support.\""
 M["\"Обучает изготовлению оранжевой воинской рубашки.\""]="\"Teaches you how to sew an Orange Martial Shirt.\""
+M["\"Обучает изготовлению орочьих боевых поножей.\""]="\"Teaches you how to make Orcish War Leggings.\""
 M["\"Обучает изготовлению осколочной бомбы с суперпуском.\""]="\"Teaches you how to make Tru-Trigger Frag Bomb.\""
 M["\"Обучает изготовлению ослепительной мифриловой рапиры.\""]="\"Teaches you how to make a Dazzling Mithril Rapier.\""
 M["\"Обучает изготовлению отличного компресса.\""]="\"Teaches you how to make a Clever Poultice.\""
@@ -4001,9 +4002,9 @@ M["+25 к сопротивлению огню"]="+25 Fire Resistance"
 M["+25 к сопротивлению силам природы"]="+25 Nature Resistance"
 M["+25 к сопротивлению тайной магии"]="+25 Arcane Resistance"
 M["+25 к сопротивлению темной магии"]="+25 Shadow Resistance"
-M["+26 к выносливости"]="+26 Stamina"
 end)()
 ;(function() local M = WoWBY_RU.ui
+M["+26 к выносливости"]="+26 Stamina"
 M["+26 к духу"]="+26 Spirit"
 M["+26 к интеллекту"]="+26 Intellect"
 M["+26 к исцеляющим заклинаниям"]="+26 Healing Spells"
@@ -5409,7 +5410,7 @@ M["<html><body><p align=\"CENTER\">Вы указали неверные свед
 M["<html><body><p align=\"CENTER\">Вы указали неверные сведения. Проверьте правильность написания учетной записи, пароля и пин-кода. Для восстановления забытых или украденных пароля, учетной записи или пин-кода посетите страницу <a href=\"https://www.wow-europe.com/login-support/?locale=ru_RU\">https://www.wow-europe.com/login-support/?locale=ru_RU</a>.</p></body></html>"]="<html><body><p align=\"CENTER\">The information you have entered is not valid.  Please check the spelling of the account, password, and PIN.  If you need help in retrieving a lost or stolen password, account, or PIN see <a href=\"http://www.worldofwarcraft.com/loginsupport\">www.worldofwarcraft.com/loginsupport</a> for more information.</p></body></html>"
 M["<html><body><p align=\"CENTER\">Данная учетная запись World of Warcraft временно заблокирована. Более подробную информацию вы найдете здесь: <a href=\"http://www.wow-europe.com/ru/misc/banned.html\">http://www.wow-europe.com/ru/misc/banned.html</a>.</p></body></html>"]="<html><body><p align=\"CENTER\">This World of Warcraft account has been temporarily suspended. Please go to <a href=\"http://www.worldofwarcraft.com/misc/banned.html\">http://www.worldofwarcraft.com/misc/banned.html</a> for further information.</p></body></html>"
 M["<html><body><p align=\"CENTER\">Данная учетная запись World of Warcraft закрыта и более не действительна. Более подробную информацию вы найдете здесь: <a href=\"http://www.wow-europe.com/ru/misc/banned.html\">http://www.wow-europe.com/ru/misc/banned.html</a>.</p></body></html>"]="<html><body><p align=\"CENTER\">This World of Warcraft account has been closed and is no longer available for use.  Please go to <a href=\"http://www.worldofwarcraft.com/misc/banned.html\">http://www.worldofwarcraft.com/misc/banned.html</a> for further information.</p></body></html>"
-M["<html><body><p align=\"CENTER\">Для игры в World of Warcraft Forever у вашей учетной записи должно быть оплаченное игровое время. <a href=\"https://support.blizzard.com/help/article/386682\">https://support.blizzard.com/help/article/386682</a></p></body></html>"]="<html><body><p align=\"CENTER\">Active game time is required in order to play World of Warcraft Forever. <a href=\"https://support.blizzard.com/help/article/386682\">https://support.blizzard.com/help/article/386682</a></p></body></html>"
+M["<html><body><p align=\"CENTER\">Для игры в World of Warcraft Forever у вашей учетной записи должно быть оплаченное игровое время. <a href=\"https://shop.battle.net/product/world-of-warcraft-subscription\">Добавить игровое время</a></p></body></html>"]="<html><body><p align=\"CENTER\">Active game time is required in order to play World of Warcraft Forever. <a href=\"https://shop.battle.net/product/world-of-warcraft-subscription\">Add Game Time</a></p></body></html>"
 M["<html><body><p align=\"CENTER\">Для того чтобы играть в World of Warcraft, используя время Internet Game Room, эту учетную запись нужно сначала объединить с учетной записью Blizzard. Пройдите на страницу <a href=\"http://eu.battle.net/\">http://eu.battle.net/</a>, чтобы объединить учетную запись.</p></body></html>"]="<html><body><p align=\"CENTER\">In order to log in to World of Warcraft using IGR time, this World of Warcraft account must first be merged with a Blizzard account. Please visit <a href=\"http://us.battle.net/\">http://us.battle.net/</a> to merge this account.</p></body></html>"
 M["<html><body><p align=\"CENTER\">Доступ к вашей учетной записи временно заблокирован. Пожалуйста, свяжитесь со службой поддержки по адресу: <a href=\"https://www.wow-europe.com/account/account-error.html\">https://www.wow-europe.com/account/account-error.html</a></p></body></html>"]="<html><body><p align=\"CENTER\">Access to your account has been temporarily disabled. Please contact support for more information at: <a href=\"https://www.worldofwarcraft.com/account/account-error.html\">https://www.worldofwarcraft.com/account/account-error.html</a></p></body></html>"
 M["<html><body><p align=\"CENTER\">Драйвер устройства не поддерживается. Более подробную информацию вы найдете здесь: <a href=\"https://support.blizzard.com/article/updating-your-drivers-and-operating-system\">https://support.blizzard.com/article/updating-your-drivers-and-operating-system</a>.</p></body></html>"]="<html><body><p align=\"CENTER\">Your device driver is not compatible. Please see <a href=\"https://support.blizzard.com/article/updating-your-drivers-and-operating-system\">https://support.blizzard.com/article/updating-your-drivers-and-operating-system</a> for more information.</p></body></html>"
@@ -7102,8 +7103,6 @@ M["Бросать эту бомбу так просто, что вы может�
 M["Броски \"Мне это нужно\""]="Need rolls for loot"
 M["Броски \"Не откажусь\""]="Greed rolls on loot"
 M["Броски \"Распылить\" при разделе добычи"]="Disenchant rolls made on loot"
-M["Броски костей \"Мне это нужно\""]="Need rolls made on loot"
-M["Бросков \"Не откажусь\" при разделе добычи"]="Greed rolls made on loot"
 M["Бросок"]={"Roll","Thrown"}
 M["Бросок кобры"]="Cobra Strikes"
 M["Бросок ловушки"]="Trap Launcher"
@@ -8004,9 +8003,9 @@ M["Ваш навык владения жезлами должен"]="Wands"
 M["Ваш навык владения кинжалами"]="Daggers"
 M["Ваш навык владения кинжалами должен"]="Daggers"
 M["Ваш навык владения кистевым оружием"]="Fist Weapons"
+M["Ваш навык владения кистевым оружием должен"]="Fist Weapons"
 end)()
 ;(function() local M = WoWBY_RU.ui
-M["Ваш навык владения кистевым оружием должен"]="Fist Weapons"
 M["Ваш навык владения луками"]="Bows"
 M["Ваш навык владения луками должен"]="Bows"
 M["Ваш навык владения метательным оружием"]="Thrown"
@@ -12006,9 +12005,9 @@ M["Деревня Погребальных Костров"]="Pyrewood Village"
 M["Деревня Погребальных Костров подвергается"]="Pyrewood Village"
 M["Деревня Рут'теран"]="Rut'theran Village"
 M["Деревня Рут'теран подвергается"]="Rut'theran Village"
+M["Деревня Рут'теран, Тельдрассил"]="Rut'theran Village, Teldrassil"
 end)()
 ;(function() local M = WoWBY_RU.ui
-M["Деревня Рут'теран, Тельдрассил"]="Rut'theran Village, Teldrassil"
 M["Деревня Сен'джин"]="Sen'jin Village"
 M["Деревня Сен'джин подвергается"]="Sen'jin Village"
 M["Деревня Сквернолапов"]="Felpaw Village"
@@ -16008,9 +16007,9 @@ M["Команда \"/крик\" недоступна владельцам бес
 M["Команда /кто недоступна. Повторите попытку позже."]="/who is currently unavailable. Please try again later."
 M["Команда 1"]="Team 1"
 M["Команда 2"]="Team 2"
+M["Команда арены"]="Arena Team"
 end)()
 ;(function() local M = WoWBY_RU.ui
-M["Команда арены"]="Arena Team"
 M["Команда арены 2 на 2"]="2v2 Arena Team"
 M["Команда арены 3 на 3"]="3v3 Arena Team"
 M["Команда арены 5 на 5"]="5v5 Arena Team"
@@ -20010,9 +20009,9 @@ M["Обновления рассылок"]="Broadcast Updates"
 M["Обновленное оформление с повышенной четкостью графики и дополнительными функциями интерфейса."]="An updated presentation with higher visual fidelity and additional interface features enabled by default."
 M["Обновленный протодракон"]="Renewed Proto-Drake"
 M["Обновляемый персонаж недоступен из-за проблемы с оплатой."]="This boosted character is locked out due to a billing issue."
+M["Обновлять информацию банка"]="Update Tab Text"
 end)()
 ;(function() local M = WoWBY_RU.ui
-M["Обновлять информацию банка"]="Update Tab Text"
 M["Обогащенная вода Черной горы"]="Blackrock Fortified Water"
 M["Обод"]="Headband"
 M["Ободряющий клич"]="Rallying Cry"
@@ -21143,6 +21142,7 @@ M["Обучает изготовлению оплечья хранителя р�
 M["Обучает изготовлению опоры кровореза."]="Teaches you how to craft Goregasher Support."
 M["Обучает изготовлению опоры хозяина кладки."]="Teaches you how to craft Clutchlord's Support."
 M["Обучает изготовлению оранжевой воинской рубашки."]="Teaches you how to sew an Orange Martial Shirt."
+M["Обучает изготовлению орочьих боевых поножей."]="Teaches you how to make Orcish War Leggings."
 M["Обучает изготовлению осколочной бомбы с суперпуском."]="Teaches you how to make Tru-Trigger Frag Bomb."
 M["Обучает изготовлению ослепительной мифриловой рапиры."]="Teaches you how to make a Dazzling Mithril Rapier."
 M["Обучает изготовлению отличного компресса."]="Teaches you how to make a Clever Poultice."
@@ -28209,6 +28209,7 @@ M["Рыба в масле"]="Oil Covered Fish"
 M["Рыба с праздника урожая"]="Harvest Fish"
 M["Рыба-кровобрюх"]="Bloodbelly Fish"
 M["Рыба-призрак"]="The Ghostfish"
+M["Рыбацкая приманка +$k1"]="Fishing Lure +$k1"
 M["Рыбацкая услада"]="Fisherman's Feast"
 M["Рыбацкий поселок, Тельдрассил"]="Fishing Village, Teldrassil"
 M["Рыбе-призраке"]="The Ghostfish"
@@ -32015,9 +32016,9 @@ M["Убейте Хаккара."]="Defeat Hakkar."
 M["Убейте Чарлгу Остробок."]="Defeat Charlga Razorflank."
 M["Убейте Эдвина ван Клифа"]="Kill Edwin VanCleef"
 M["Убейте анжинера Термоштепселя."]="Defeat Mekgineer Thermaplugg."
-M["Убейте властителя Магга"]="Kill Overlord Mugg"
 end)()
 ;(function() local M = WoWBY_RU.ui
+M["Убейте властителя Магга"]="Kill Overlord Mugg"
 M["Убейте всех представителей Алого ордена в Монастыре Алого ордена."]="Defeat High Inquisitor Whitemane"
 M["Убейте генерала Драккисата"]="Kill General Drakkisath"
 M["Убейте зачарованных жуков"]="Kill Enchanted Bugs"
@@ -32984,6 +32985,7 @@ M["Функции модератора"]="Moderate"
 M["Функции панели тотемов шамана"]="Shaman Totem Bar Functions"
 M["Функция \"Зажимать и отпускать\" начинает применять заклинание, когда вы зажмете клавишу, и выпускает его, когда вы перестаете ее удерживать."]="Hold and release allows you to begin casting a spell by pressing and holding down your spell key and then release the spell when you release the key."
 M["Функция \"Пригласи друга\" недоступна в связи с вашими настройками конфиденциальности. "]="Recruit A Friend is unavailable due to your privacy settings. "
+M["Функция наложенного платежа сейчас недоступна."]="Cash on Delivery is currently disabled."
 M["Функция недоступна для владельцев бесплатной пробной версии."]="Feature not available for Free Trial accounts."
 M["Функция недоступна из-за ограничений, наложенных на персонажа."]="Feature has been disabled because you are on a restricted character."
 M["Функция покупки отключена системой родительского контроля. Пожалуйста, перейдите на страницу управления учетной записью."]="Purchasing is disabled by Parental Controls. Please visit Account Management."
@@ -36016,10 +36018,10 @@ M["горное дело"]={"Mining","Mining Skill","Mining skill"}
 M["горном деле"]={"Mining","Mining Skill","Mining skill"}
 M["горному делу"]={"Mining","Mining Skill","Mining skill"}
 M["горным делом"]={"Mining","Mining Skill","Mining skill"}
-M["группа"]="party"
-M["д."]={"Days","|4Day:Days;"}
 end)()
 ;(function() local M = WoWBY_RU.ui
+M["группа"]="party"
+M["д."]={"Days","|4Day:Days;"}
 M["да"]="yes"
 M["дарнасский"]="Darnassian"
 M["дворф"]="Dwarf"
@@ -79228,19 +79230,28 @@ M["Наградной сертификат"]="Reward Voucher"
 M["Нагрудник Архона"]="Archon Chestpiece"
 M["Нагрудник Гумберта"]="Humbert's Chestpiece"
 M["Нагрудник Заговорщика"]="Cabalist Chestpiece"
+M["Нагрудник Закаленного духа"]="Soulforge Chest"
 M["Нагрудник Кровавых Клыков"]="Bloodfang Chestpiece"
+M["Нагрудник Покрова Тьмы"]="Darkmantle Chest"
+M["Нагрудник Пяти Громов"]="Chest of The Five Thunders"
 M["Нагрудник Рассветного всадника"]="Dawnrider's Chestpiece"
+M["Нагрудник Тумана смерти"]="Deathmist Chest"
 M["Нагрудник боевой раскраски"]="War Paint Chestpiece"
+M["Нагрудник буйного сердца"]="Feralheart Chest"
+M["Нагрудник волшебника"]="Sorcerer's Chest"
 M["Нагрудник выносливости"]="Durability Chestpiece"
 M["Нагрудник геолога"]="Prospector's Chestpiece"
+M["Нагрудник героизма"]="Chest of Heroism"
 M["Нагрудник горного пехотинеца"]="Mountaineer Chestpiece"
 M["Нагрудник горного пехотинца"]="Mountaineer Chestpiece"
 M["Нагрудник деспота"]="Tyrant's Chestpiece"
 M["Нагрудник для трансмогрификации"]="Transmog UI Chest Item"
+M["Нагрудник добродетели"]="Virtuous Chest"
 M["Нагрудник капиатан рыцарей из драконьей шкуры"]="Knight-Captain's Dragonhide Chestpiece"
 M["Нагрудник легионера из драконьей шкуры"]="Legionnaire's Dragonhide Chestpiece"
 M["Нагрудник ночного убийцы"]="Nightslayer Chestpiece"
 M["Нагрудник опытного искателя приключений"]="Veteran Adventurer's Chestpiece"
+M["Нагрудник повелителя зверей"]="Beastmaster's Chest"
 M["Нагрудник почетного караула"]="Honorguard Chestpiece"
 M["Нагрудник рубаки"]="Grunt's Chestpiece"
 M["Нагрудник рыцаря-капитана из драконьей шкуры"]="Knight-Captain's Dragonhide Chestpiece"
@@ -79304,6 +79315,7 @@ M["Наемническое наплечье"]="Warmonger's Pauldrons"
 M["Наждачная бумага"]="Sandpaper"
 M["Наживка"]="Bait"
 M["Наживка на грязнотинника"]="Mudskunk Lure"
+M["Наживка туриста"]="Camper's Lure"
 M["Наилучшее зелье возврата маны"]="Superior Mana Draught"
 M["Наилучшее исцеляющее зелье"]="Superior Healing Draught"
 M["Наилучшие наплечники"]="Superior Shoulders"
@@ -79441,6 +79453,7 @@ M["Накулачники боевого горна"]="Battleforge Wristguards"
 M["Накулачники бретера"]="Jouster's Wristguards"
 M["Накулачники вершителя правосудия"]="Justicar's Wristguards"
 M["Накулачники волчьей гривы"]="Wolfmane Wristguards"
+M["Накулачники героизма"]="Wrists of Heroism"
 M["Накулачники заклинателя ветра"]="Windtalker's Wristguards"
 M["Накулачники из кости дракона"]="Dragonbone Wristguards"
 M["Накулачники искупления"]="Redemption Wristguards"
@@ -79538,19 +79551,27 @@ M["Наплечники Вестника Рассвета"]="Dawnbringer Shoulde
 M["Наплечники Грозового Покрова"]="Stormshroud Shoulders"
 M["Наплечники Громового выстрела"]="Slamshot Shoulders"
 M["Наплечники Жизни"]="Living Shoulders"
+M["Наплечники Закаленного духа"]="Soulforge Shoulders"
 M["Наплечники Кайлари"]="Kaylari Shoulders"
 M["Наплечники Каменной формы"]="Stoneform Shoulders"
 M["Наплечники Кожи мудрости"]="Loreskin Shoulders"
 M["Наплечники Кровавого тигра"]="Blood Tiger Shoulders"
 M["Наплечники Огнестража"]="Fireguard Shoulders"
 M["Наплечники Осквернителя из шкуры ящерицы"]="Defiler's Lizardhide Shoulders"
+M["Наплечники Покрова Тьмы"]="Darkmantle Shoulders"
 M["Наплечники Полководца"]="Warleader's Shoulders"
 M["Наплечники Пустыни"]="Desert Shoulders"
+M["Наплечники Пяти Громов"]="Shoulders of The Five Thunders"
 M["Наплечники Рассветоносца"]="Dawnbringer Shoulders"
 M["Наплечники Северного Волка"]="Frostwolf Muzzle"
+M["Наплечники Тумана смерти"]="Deathmist Shoulders"
 M["Наплечники авантюриста"]="Adventurer's Shoulders"
+M["Наплечники буйного сердца"]="Feralheart Shoulders"
+M["Наплечники волшебника"]="Sorcerer's Shoulders"
+M["Наплечники героизма"]="Shoulders of Heroism"
 M["Наплечники горца"]="Highlander's Leather Shoulders"
 M["Наплечники горца из шкуры ящерицы"]="Highlander's Lizardhide Shoulders"
+M["Наплечники добродетели"]="Virtuous Shoulders"
 M["Наплечники жемчуга Пустоты"]="Netherpearl Shoulders"
 M["Наплечники жженой земли"]="Earthslag Shoulders"
 M["Наплечники жизни"]="Living Shoulders"
@@ -79585,6 +79606,7 @@ M["Наплечники опытного искателя приключений
 M["Наплечники охотника"]="Huntsman's Shoulders"
 M["Наплечники пены Пустоты"]="Netherfroth Shoulders"
 M["Наплечники пламени Пустоты"]="Netherflame Shoulders"
+M["Наплечники повелителя зверей"]="Beastmaster's Shoulders"
 M["Наплечники позолоты Пустоты"]="Nethergeld Shoulders"
 M["Наплечники света Пустоты"]="Netherlight Shoulders"
 M["Наплечники сияния Пустоты"]="Nethershine Shoulders"
@@ -80377,6 +80399,13 @@ M["О-де-Миксиль-пиксиль"]="Eau de Mixilpixil"
 M["Обветренные туфли"]="Windswept Slippers"
 M["Обветренный короткий лук"]="Windswept Shortbow"
 M["Обветшавший старый пояс"]="Ratty Old Belt"
+M["Обвязка Закаленного духа"]="Soulforge Waist"
+M["Обвязка Пяти Громов"]="Waist of The Five Thunders"
+M["Обвязка Тумана смерти"]="Deathmist Waist"
+M["Обвязка волшебника"]="Sorcerer's Waist"
+M["Обвязка героизма"]="Waist of Heroism"
+M["Обвязка добродетели"]="Virtuous Waist"
+M["Обвязка повелителя зверей"]="Beastmaster's Waist"
 M["Обглоданная кость"]="A Chewed Bone"
 M["Обгоревшая записка"]={"Charred Note","Singed Note"}
 M["Обгоревшие заметки о заклинаниях"]="Charred Spell Notes"
@@ -81216,6 +81245,8 @@ M["Оскверненные наплечные щитки"]="Desecrated Shoulder
 M["Оскверненные наручи"]="Desecrated Bracers"
 M["Оскверненные перчатки"]="Desecrated Gloves"
 M["Оскверненные сандалии"]="Desecrated Sandals"
+end)()
+;(function() local M = WoWBY_RU.items
 M["Оскверненные тотемы"]="Corrupted Totems"
 M["Оскверненный Испепелитель"]="Corrupted Ashbringer"
 M["Оскверненный боец"]="Felstriker"
@@ -81243,8 +81274,6 @@ M["Осколок Бездны"]="Abyss Shard"
 M["Осколок Воды"]="Shard of Water"
 M["Осколок Зеленого Пламени"]="Shard of the Green Flame"
 M["Осколок Кровавого камня"]="Bloodstone Shard"
-end)()
-;(function() local M = WoWBY_RU.items
 M["Осколок Поющего кристалла"]="Singing Crystal Shard"
 M["Осколок Света"]="Shard of Light"
 M["Осколок дренетиста"]="Draenethyst Shard"
@@ -82576,6 +82605,7 @@ M["Перчатки Докеби"]="Dokebi Gloves"
 M["Перчатки Железной лозы"]="Ironvine Gloves"
 M["Перчатки Жестокого сердца"]="Feralheart Gloves"
 M["Перчатки Заговорщика"]="Cabalist Gloves"
+M["Перчатки Закаленного духа"]="Soulforge Gloves"
 M["Перчатки Зачистки нежити"]="Gloves of Undead Cleansing"
 M["Перчатки Землестража"]="Earth Warder's Gloves"
 M["Перчатки Искупленного Пророчества"]="Gloves of the Redeemed Prophecy"
@@ -82612,6 +82642,7 @@ M["Перчатки Принуждения"]="Gloves of Enforcement"
 M["Перчатки Провидца"]="Seer's Gloves"
 M["Перчатки Прозрения"]="Gloves of Insight"
 M["Перчатки Проклятого Сердца"]="Plagueheart Gloves"
+M["Перчатки Пяти Громов"]="Gloves of The Five Thunders"
 M["Перчатки Рассвета"]="Gloves of the Dawn"
 M["Перчатки Ревелоша"]="Revelosh's Gloves"
 M["Перчатки Роя"]="Gloves of the Swarm"
@@ -82628,6 +82659,7 @@ M["Перчатки Сухого семени"]="Witherseed Gloves"
 M["Перчатки Темной мудрости"]="Gloves of Dark Wisdom"
 M["Перчатки Темной тени"]="Darkshade Gloves"
 M["Перчатки Тенекрыла"]="Duskwing Gloves"
+M["Перчатки Тумана смерти"]="Deathmist Gloves"
 M["Перчатки Феникса"]="Phoenix Gloves"
 M["Перчатки Флетчера"]="Fletcher's Gloves"
 M["Перчатки Хранителя"]="Keeper's Gloves"
@@ -82645,6 +82677,7 @@ M["Перчатки барда"]="Bard's Gloves"
 M["Перчатки без пальцев"]="Fingerless Gloves"
 M["Перчатки бессмертных"]="Gloves of the Immortal"
 M["Перчатки боевой раскраски"]="War Paint Gloves"
+M["Перчатки буйного сердца"]="Feralheart Gloves"
 M["Перчатки буяна"]="Brawler Gloves"
 M["Перчатки в золотую крапинку"]="Gold-flecked Gloves"
 M["Перчатки верховного советника"]="High Councillor's Gloves"
@@ -82663,6 +82696,7 @@ M["Перчатки генерала из драконьей шкуры"]="Gener
 M["Перчатки генерала из ткани Ужаса"]="General's Dreadweave Gloves"
 M["Перчатки генерала из ткани ужаса"]="General's Dreadweave Gloves"
 M["Перчатки геолога"]="Prospector Gloves"
+M["Перчатки героизма"]="Gloves of Heroism"
 M["Перчатки гнолла-заклинателя"]="Gnoll Casting Gloves"
 M["Перчатки гнома-механика"]="Gnomish Mechanic's Gloves"
 M["Перчатки горца"]="Highlander Gloves"
@@ -83800,6 +83834,7 @@ M["Поножи Докеби"]="Dokebi Leggings"
 M["Поножи Ежевики"]="Brambleweed Leggings"
 M["Поножи Жизни"]="Living Leggings"
 M["Поножи Заговорщика"]="Cabalist Leggings"
+M["Поножи Закаленного духа"]="Soulforge Legs"
 M["Поножи Зовущего бурю"]="Stormcaller's Leggings"
 M["Поножи Камнеткача"]="Stoneweaver Leggings"
 M["Поножи Клыка"]="Leggings of the Fang"
@@ -83820,6 +83855,7 @@ M["Поножи Ночной Тени"]="Nightshade Leggings"
 M["Поножи Огненной Гривы"]="Firemane Leggings"
 M["Поножи Огненной чешуи"]="Searingscale Leggings"
 M["Поножи Погружения"]="Leggings of Immersion"
+M["Поножи Покрова Тьмы"]="Darkmantle Legs"
 M["Поножи Покрова духов"]="Spiritshroud Leggings"
 M["Поножи Полководца"]="Warleader's Leggings"
 M["Поножи Праха"]="Necropile Leggings"
@@ -83827,6 +83863,7 @@ M["Поножи Проклятого Призрака"]="Haunting Specter Leggin
 M["Поножи Проклятого Сердца"]="Plagueheart Leggings"
 M["Поножи Пролитого бензина"]="Petrolspill Leggings"
 M["Поножи Противоположности"]="Leggings of Polarity"
+M["Поножи Пяти Громов"]="Legs of The Five Thunders"
 M["Поножи Раздора"]="Warstrife Leggings"
 M["Поножи Разрушения"]="Leggings of Destruction"
 M["Поножи Серебряной раковины"]="Silvershell Leggings"
@@ -83840,7 +83877,7 @@ M["Поножи Темношкуров"]="Shadowhide Leggings"
 M["Поножи Тенеткача"]="Shadow Weaver Leggings"
 M["Поножи Теро-шан"]="Leggings of Thero-shan"
 M["Поножи Троллегубителя"]="Troll's Bane Leggings"
-M["Поножи Тумана смерти"]="Deathmist Leggings"
+M["Поножи Тумана смерти"]={"Deathmist Leggings","Deathmist Legs"}
 M["Поножи Умалишенного"]="Leggings of the Demented Mind"
 M["Поножи Хранителя Чащобы"]="Wildkeeper Leggings"
 M["Поножи Чароскока"]="Spellshock Leggings"
@@ -83858,17 +83895,19 @@ M["Поножи бойца"]="Striker's Leggings"
 M["Поножи болотного черпателя"]="Dredgemire Leggings"
 M["Поножи босяка"]="Vagabond Leggings"
 M["Поножи бродяги"]="Beggar's Leggings"
+M["Поножи буйного сердца"]="Feralheart Legs"
 M["Поножи бури маны"]="Manastorm Leggings"
 M["Поножи верховного рыцаря"]="Leggings of the Grand Crusader"
 M["Поножи веры"]="Leggings of Faith"
 M["Поножи ветерана"]="Veteran Leggings"
 M["Поножи возмездия"]="Nemesis Leggings"
-M["Поножи волшебника"]="Sorcerer's Leggings"
+M["Поножи волшебника"]={"Sorcerer's Leggings","Sorcerer's Legs"}
 M["Поножи всадника"]="Outrider Leggings"
 M["Поножи всадника на волке"]="Wolf Rider's Leggings"
 M["Поножи всадника на грифоне"]="Gryphon Rider's Leggings"
 M["Поножи выносливости"]="Durability Leggings"
 M["Поножи генерала из драконьей шкуры"]="General's Dragonhide Leggings"
+M["Поножи героизма"]="Legs of Heroism"
 M["Поножи героя"]="Hero's Leggings"
 M["Поножи главаря"]="Foreman's Leggings"
 M["Поножи горгульи"]="Gargoyle Leggings"
@@ -83877,6 +83916,7 @@ M["Поножи девизавра"]="Devilsaur Leggings"
 M["Поножи дервиша"]="Dervish Leggings"
 M["Поножи дикости"]="Ferine Leggings"
 M["Поножи для трансмогрификации"]="Transmog UI Legs Item"
+M["Поножи добродетели"]="Virtuous Legs"
 M["Поножи древесной вершины"]="Treetop Leggings"
 M["Поножи дьявозавра"]="Devilsaur Leggings"
 M["Поножи ежевичных зарослей"]="Brambleweed Leggings"
@@ -83949,6 +83989,7 @@ M["Поножи охотника на пантер"]="Panther Hunter Leggings"
 M["Поножи пехотинца"]="Infantry Leggings"
 M["Поножи пламенных недр"]="Flarecore Leggings"
 M["Поножи поборника"]="Defender Leggings"
+M["Поножи повелителя зверей"]="Beastmaster's Legs"
 M["Поножи поселенца"]="Settler's Leggings"
 M["Поножи праведности"]="Righteous Leggings"
 M["Поножи праха"]="Necropile Leggings"
@@ -84038,14 +84079,22 @@ M["Портупея рубаки"]="Grunt's Harness"
 M["Портупея с пряжками"]="Buckled Harness"
 M["Поручи Арены"]="Arena Bands"
 M["Поручи Вожака прайда"]="Pridelord Bands"
+M["Поручи Закаленного духа"]="Soulforge Wrists"
 M["Поручи Колючего Меха"]="Thistlefur Bands"
 M["Поручи Мглистой пещеры"]="Darkmist Bands"
+M["Поручи Покрова Тьмы"]="Darkmantle Wrists"
+M["Поручи Пяти Громов"]="Wrists of The Five Thunders"
 M["Поручи Серракиса"]="Bands of Serra'kis"
+M["Поручи Тумана смерти"]="Deathmist Wrists"
 M["Поручи арены"]="Arena Bands"
+M["Поручи буйного сердца"]="Feralheart Wrists"
+M["Поручи волшебника"]="Sorcerer's Wrists"
 M["Поручи для быстрой перезарядки"]="Reloading Assist Armbands"
+M["Поручи добродетели"]="Virtuous Wrists"
 M["Поручи изменника"]="Abjurer's Bands"
 M["Поручи охотника"]="Huntsman's Bands"
 M["Поручи охотника за головами"]="Headhunter's Bands"
+M["Поручи повелителя зверей"]="Beastmaster's Wrists"
 M["Поручи снайпера"]="Marksman Bands"
 M["Порцион скитальца пустыни"]="Wastewanderer Rations"
 M["Порча"]="Corruption"
@@ -84385,6 +84434,7 @@ M["Пояс барда"]="Bard's Belt"
 M["Пояс безмятежности"]="Serenity Belt"
 M["Пояс бойца из Алого ордена"]="Scarlet Uniform Belt"
 M["Пояс борца"]="Grappler's Belt"
+M["Пояс буйного сердца"]="Feralheart Waist"
 M["Пояс великого вождя"]="High Chief's Belt"
 M["Пояс верного Элуне"]="Elunar Belt"
 M["Пояс верховного мага"]="Belt of the Archmage"
@@ -85197,6 +85247,8 @@ M["Размякший глаз василиска"]="Squishy Basilisk Eye"
 M["Разноцветное одеяние"]="Chromatic Robe"
 M["Разноцветные рукавицы"]="Chromatic Gauntlets"
 M["Разноцветные сапоги"]="Chromatic Boots"
+end)()
+;(function() local M = WoWBY_RU.items
 M["Разноцветный десерт"]="Versicolor Treat"
 M["Разноцветный меч"]="Chromatic Sword"
 M["Разноцветный плащ"]="Chromatic Cloak"
@@ -85245,8 +85297,6 @@ M["Раскалывающий череп арбалет"]="Skull Splitting Cross
 M["Раскачаем этот Свет"]="The Light and How to Swing It"
 M["Расколотая доска"]="Splintered Board"
 M["Расколотое бревно"]="Splintered Log"
-end)()
-;(function() local M = WoWBY_RU.items
 M["Расколотое наплечье Ривендера"]="Shattered Pauldron of Rivendare"
 M["Расколотый знак различия"]="Fractured Insignia"
 M["Раскопные сапоги археолога"]="Archaeologist's Quarry Boots"
@@ -85433,6 +85483,7 @@ M["Ремень Нетающего Льда"]="Unmelting Ice Girdle"
 M["Ремень Ночной Тени"]="Nightshade Girdle"
 M["Ремень Осквернителя из шкуры ящерицы"]="Defiler's Lizardhide Girdle"
 M["Ремень Павшего Брата"]="Girdle of the Fallen Crusader"
+M["Ремень Покрова Тьмы"]="Darkmantle Waist"
 M["Ремень Прозрения"]="Girdle of Insight"
 M["Ремень Рассвета"]="Girdle of the Dawn"
 M["Ремень Сердца Древа"]="Heartwood Girdle"
@@ -86624,6 +86675,7 @@ M["Сапоги Таинства"]="Enigma Boots"
 M["Сапоги Темного Убийцы"]="Darkstalker Boots"
 M["Сапоги Темного пламени"]="Boots of the Shadow Flame"
 M["Сапоги Теро-шан"]="Boots of Thero-shan"
+M["Сапоги Тумана смерти"]="Deathmist Boots"
 M["Сапоги Тьмы"]="Boots of Darkness"
 M["Сапоги Фьюрена"]="Furen's Boots"
 M["Сапоги Черного Копья"]="Darkspear Boots"
@@ -86645,6 +86697,7 @@ M["Сапоги боевого горна"]="Battleforge Boots"
 M["Сапоги браконьера"]="Poacher Boots"
 M["Сапоги бродяги"]="Rambling Boots"
 M["Сапоги бродящего под дождем"]="Rainwalker Boots"
+M["Сапоги буйного сердца"]="Feralheart Boots"
 M["Сапоги буяна"]="Brawler's Boots"
 M["Сапоги быстроты"]="Swift Boots"
 M["Сапоги верховного советника"]="High Councillor's Boots"
@@ -86675,6 +86728,7 @@ M["Сапоги дикого сердца"]="Wildheart Boots"
 M["Сапоги для трансмогрификации"]="Transmog UI Feet Item"
 M["Сапоги для тундры"]="Tundra Boots"
 M["Сапоги доблести"]="Boots of Valor"
+M["Сапоги добродетели"]="Virtuous Boots"
 M["Сапоги драконьего всадника"]="Dragonrider Boots"
 M["Сапоги дыбогривов"]="Bristlebark Boots"
 M["Сапоги дюнного следопыта"]="Dunestalker's Boots"
@@ -89195,6 +89249,8 @@ M["Тотем грома"]="Totem of Thunder"
 M["Тотем жизни"]="Totem of Life"
 M["Тотем заряженного пламени"]="Totem of Charged Flames"
 M["Тотем защиты предков"]="Totem of Ancestral Protection"
+end)()
+;(function() local M = WoWBY_RU.items
 M["Тотем земли"]="Earth Totem"
 M["Тотем огненной бури"]="Firestorm Totem"
 M["Тотем огня"]="Fire Totem"
@@ -89247,8 +89303,6 @@ M["Треснувший ветрокамень"]="Cracked Windstone"
 M["Треснувший горшок"]="Cracked Pottery"
 M["Треснувший камень силы"]="Flawed Power Stone"
 M["Треснувший клык"]="Fractured Canine"
-end)()
-;(function() local M = WoWBY_RU.items
 M["Треснувший клюв"]="Cracked Bill"
 M["Треснувший короткий лук"]="Cracked Shortbow"
 M["Треснувший кристалл средоточия чар"]="Cracked Arcane Focusing Crystal"
@@ -91418,6 +91472,7 @@ M["Чертеж: оплечье убежденности"]="Pattern: Mantle of C
 M["Чертеж: оплечье хранителя рощи"]="Pattern: Grovekeeper Mantle"
 M["Чертеж: опора кровореза"]="Plans: Goregasher Support"
 M["Чертеж: опора хозяина кладки."]="Plans: Clutchlord's Support"
+M["Чертеж: орочьи боевые поножи"]="Plans: Orcish War Leggings"
 M["Чертеж: ослепительная мифриловая рапира"]="Plans: Dazzling Mithril Rapier"
 M["Чертеж: отличная арканитовая винтовка"]="Schematic: Flawless Arcanite Rifle"
 M["Чертеж: отполированный арканитовый жнец"]="Plans: Refined Arcanite Reaper"
@@ -92035,22 +92090,27 @@ M["Шлем Настороженности"]="Helm of Awareness"
 M["Шлем Небесной Ярости"]="Skyfury Helm"
 M["Шлем Охранителя"]="Conservator Helm"
 M["Шлем Пламени дракона"]="Drakefire Headguard"
+M["Шлем Покрова Тьмы"]="Darkmantle Helm"
 M["Шлем Ползущей лозы"]="Creeping Vine Helm"
 M["Шлем Пылкости"]="Fervent Helm"
+M["Шлем Пяти Громов"]="Helm of The Five Thunders"
 M["Шлем Священного мстителя"]="Helm of the Holy Avenger"
 M["Шлем Скрытой силы"]="Helm of Latent Power"
 M["Шлем Смертоносца"]="Deathdealer's Helm"
 M["Шлем Соколиного Глаза"]="Hawkeye's Helm"
 M["Шлем Соленого камня"]="Saltstone Helm"
+M["Шлем Тумана смерти"]="Deathmist Helm"
 M["Шлем Южноветра"]="Southwind Helm"
 M["Шлем Яростного Когтя"]="Rageclaw Helm"
 M["Шлем ал'акетского фанатика"]="Al'Aketh Zealot's Helm"
 M["Шлем бесконечной ярости"]="Helm of Endless Rage"
 M["Шлем бивня"]="Tusken Helm"
 M["Шлем боевого медведя"]="Warbear Helm"
+M["Шлем буйного сердца"]="Feralheart Helm"
 M["Шлем великого вождя"]="Helm of the Great Chief"
 M["Шлем верховного рыцаря"]="Grand Crusader's Helm"
 M["Шлем возобновления"]="Helm of Regrowth"
+M["Шлем волшебника"]="Sorcerer's Helm"
 M["Шлем героизма"]="Helm of Heroism"
 M["Шлем гита"]="Gyth's Skull"
 M["Шлем глиняной гряды"]="Clayridge Helm"
@@ -92061,6 +92121,7 @@ M["Шлем господства"]="Helm of Domination"
 M["Шлем дарующего жизнь"]="Helm of the Lifegiver"
 M["Шлем деспота"]="Tyrant's Helm"
 M["Шлем доблести"]="Helm of Valor"
+M["Шлем добродетели"]="Virtuous Helm"
 M["Шлем драконоборца"]="Dragonslayer's Helm"
 M["Шлем дубравы"]="Backwood Helm"
 M["Шлем закаленного духа"]="Soulforge Helm"
@@ -92092,6 +92153,7 @@ M["Шлем огня"]="Helm of Fire"
 M["Шлем охотника на драконов"]="Dragonstalker's Helm"
 M["Шлем палача"]="Helm of the Executioner"
 M["Шлем пламени дракона"]="Drakefire Headguard"
+M["Шлем повелителя зверей"]="Beastmaster's Helm"
 M["Шлем ползущей лозы"]="Creeping Vine Helm"
 M["Шлем путника"]="Traveler's Helm"
 M["Шлем пылкости"]="Fervent Helm"
@@ -120002,1736 +120064,1738 @@ F[2766]={"^Пункт назначения: (.-)%.$",{"You are bound in ",1,"."}
 X["назначения"]=X["назначения"] or {}; X["назначения"][#X["назначения"]+1]=2766
 F[2767]={"^Размещенный декор: (%-?[%d,%.]+)/(%-?[%d,%.]+)$",{"Placed Decor: ",1,"/",2}}
 X["Размещенный"]=X["Размещенный"] or {}; X["Размещенный"][#X["Размещенный"]+1]=2767
-F[2768]={"^Скрыто (%-?[%d,%.]+) событи[ейя]-$",{1," |4event:events; hidden"}}
-X["Скрыто"]=X["Скрыто"] or {}; X["Скрыто"][#X["Скрыто"]+1]=2768
-F[2769]={"^Событие \"(.-)\" началось!$",{1," has started!"}}
-X["началось"]=X["началось"] or {}; X["началось"][#X["началось"]+1]=2769
-F[2770]={"^Статус: |cffffffff(.-)|r$",{"Status: |cffffffff",1,"|r"}}
-X["Статус"]=X["Статус"] or {}; X["Статус"][#X["Статус"]+1]=2770
-F[2771]={"^Торговец: (.-) в зоне (.-)%.$",{"Vendor: ",1," in ",2}}
-X["Торговец"]=X["Торговец"] or {}; X["Торговец"][#X["Торговец"]+1]=2771
-F[2772]={"^Требуется (.-) [дейнья]+$",{1," |4day:days; required"}}
-X["Требуется"]=X["Требуется"] or {}; X["Требуется"][#X["Требуется"]+1]=2772
-F[2773]={"^Требуется (.-) час[аво]-$",{1," |4hour:hours; required"}}
+F[2768]={"^Рыбацкая приманка %+(.-)$",{"Fishing Lure +",1}}
+X["Рыбацкая"]=X["Рыбацкая"] or {}; X["Рыбацкая"][#X["Рыбацкая"]+1]=2768
+F[2769]={"^Скрыто (%-?[%d,%.]+) событи[ейя]-$",{1," |4event:events; hidden"}}
+X["Скрыто"]=X["Скрыто"] or {}; X["Скрыто"][#X["Скрыто"]+1]=2769
+F[2770]={"^Событие \"(.-)\" началось!$",{1," has started!"}}
+X["началось"]=X["началось"] or {}; X["началось"][#X["началось"]+1]=2770
+F[2771]={"^Статус: |cffffffff(.-)|r$",{"Status: |cffffffff",1,"|r"}}
+X["Статус"]=X["Статус"] or {}; X["Статус"][#X["Статус"]+1]=2771
+F[2772]={"^Торговец: (.-) в зоне (.-)%.$",{"Vendor: ",1," in ",2}}
+X["Торговец"]=X["Торговец"] or {}; X["Торговец"][#X["Торговец"]+1]=2772
+F[2773]={"^Требуется (.-) [дейнья]+$",{1," |4day:days; required"}}
 X["Требуется"]=X["Требуется"] or {}; X["Требуется"][#X["Требуется"]+1]=2773
-F[2774]={"^Требуется защитник: (.-)$",{"Required Champion: ",1}}
+F[2774]={"^Требуется (.-) час[аво]-$",{1," |4hour:hours; required"}}
 X["Требуется"]=X["Требуется"] or {}; X["Требуется"][#X["Требуется"]+1]=2774
-F[2775]={"^Ур%. PvP%-предмета: (%-?[%d,%.]+)$",{"PvP Item Level ",1}}
-X["предмета"]=X["предмета"] or {}; X["предмета"][#X["предмета"]+1]=2775
-F[2776]={"^Уровень |cffff2020(%-?[%d,%.]+)|r$",{"Level |cffff2020",1,"|r"}}
-X["Уровень"]=X["Уровень"] or {}; X["Уровень"][#X["Уровень"]+1]=2776
-F[2777]={"^Уровень лояльности: (%-?[%d,%.]+)$",{"Loyalty Level ",1}}
-X["лояльности"]=X["лояльности"] or {}; X["лояльности"][#X["лояльности"]+1]=2777
-F[2778]={"^Уровень улучшения: (%-?[%d,%.]+)/(%-?[%d,%.]+)$",{"Upgrade Level: ",1,"/",2}}
-X["улучшения"]=X["улучшения"] or {}; X["улучшения"][#X["улучшения"]+1]=2778
-F[2779]={"^Уровень улучшения: (.-)/(.-)$",{"Upgrade Level: ",1,"/",2}}
+F[2775]={"^Требуется защитник: (.-)$",{"Required Champion: ",1}}
+X["Требуется"]=X["Требуется"] or {}; X["Требуется"][#X["Требуется"]+1]=2775
+F[2776]={"^Ур%. PvP%-предмета: (%-?[%d,%.]+)$",{"PvP Item Level ",1}}
+X["предмета"]=X["предмета"] or {}; X["предмета"][#X["предмета"]+1]=2776
+F[2777]={"^Уровень |cffff2020(%-?[%d,%.]+)|r$",{"Level |cffff2020",1,"|r"}}
+X["Уровень"]=X["Уровень"] or {}; X["Уровень"][#X["Уровень"]+1]=2777
+F[2778]={"^Уровень лояльности: (%-?[%d,%.]+)$",{"Loyalty Level ",1}}
+X["лояльности"]=X["лояльности"] or {}; X["лояльности"][#X["лояльности"]+1]=2778
+F[2779]={"^Уровень улучшения: (%-?[%d,%.]+)/(%-?[%d,%.]+)$",{"Upgrade Level: ",1,"/",2}}
 X["улучшения"]=X["улучшения"] or {}; X["улучшения"][#X["улучшения"]+1]=2779
-F[2780]={"^Эпохальный уровень: (%-?[%d,%.]+)$",{"Mythic Level ",1}}
-X["Эпохальный"]=X["Эпохальный"] or {}; X["Эпохальный"][#X["Эпохальный"]+1]=2780
-F[2781]={"^Я часто скучаю по (.-)%.$",{"First thing yesterday I bonked ",1," on the head."}}
-X["скучаю"]=X["скучаю"] or {}; X["скучаю"][#X["скучаю"]+1]=2781
-F[2782]={"^Ячейка %(уровень: (%-?[%d,%.]+)%)$",{"Level ",1," Socket"}}
-X["уровень"]=X["уровень"] or {}; X["уровень"][#X["уровень"]+1]=2782
-F[2783]={"^больше (.-), чем (.-) камней$",{"more ",1," gems than ",2," gems"}}
-X["больше"]=X["больше"] or {}; X["больше"][#X["больше"]+1]=2783
-F[2784]={"^негативный параметр (%-?[%d,%.]+)$",{"negative ",1}}
-X["негативный"]=X["негативный"] or {}; X["негативный"][#X["негативный"]+1]=2784
-F[2785]={"^%(заблокировано: (%-?[%d,%.]+)%)$",{" (",1," blocked)"}}
-X["заблокировано"]=X["заблокировано"] or {}; X["заблокировано"][#X["заблокировано"]+1]=2785
-F[2786]={"^%+(%-?[%d,%.]+) к силе артефакта$",{"+",1," Artifact Power"}}
-X["артефакта"]=X["артефакта"] or {}; X["артефакта"][#X["артефакта"]+1]=2786
-F[2787]={"^%+(.-) к рейтингу блока$",{"+",1," Block"}}
-X["рейтингу"]=X["рейтингу"] or {}; X["рейтингу"][#X["рейтингу"]+1]=2787
-F[2788]={"^%[(%-?[%d,%.]+)%. Разговор%]:\\32$",{"[",1,". Conversation]:\\32"}}
-X["Разговор"]=X["Разговор"] or {}; X["Разговор"][#X["Разговор"]+1]=2788
-F[2789]={"^(%-?[%d,%.]+) игрок[ Аавлносья]-$",{1," Alliance |4Player:Players;"}}
-X["Альянса"]=X["Альянса"] or {}; X["Альянса"][#X["Альянса"]+1]=2789
-X["игроков"]=X["игроков"] or {}; X["игроков"][#X["игроков"]+1]=2789
-F[2790]={"^(.-) ед%. урона от огня$",{1," Fire Damage"}}
-X["урона"]=X["урона"] or {}; X["урона"][#X["урона"]+1]=2790
-F[2791]={"^(.-) ед%. энергии Света$",{1," Holy Power"}}
-X["энергии"]=X["энергии"] or {}; X["энергии"][#X["энергии"]+1]=2791
-F[2792]={"^(.-) к вам равнодушны%.$",{"You are now Neutral with ",1,"."}}
-X["равнодушны"]=X["равнодушны"] or {}; X["равнодушны"][#X["равнодушны"]+1]=2792
-F[2793]={"^(.-) не попадает по (.-) (.-)%.$",{1," missed ",2," ",3,"."}}
-X["попадает"]=X["попадает"] or {}; X["попадает"][#X["попадает"]+1]=2793
-F[2794]={"^(.-) отклоняет атаку (.-)%.$",{2," attack was deflected by ",1,"."}}
-X["отклоняет"]=X["отклоняет"] or {}; X["отклоняет"][#X["отклоняет"]+1]=2794
-F[2795]={"^(.-) переделывает (.-) в (.-)%.$",{1,"'s ",2," was recrafted to ",3,"."}}
-X["переделывает"]=X["переделывает"] or {}; X["переделывает"][#X["переделывает"]+1]=2795
-F[2796]={"^(.-) пока не до этого%.$",{1," is busy right now."}}
-X["этого"]=X["этого"] or {}; X["этого"][#X["этого"]+1]=2796
-F[2797]={"^(.-) покидает гильдию%.$",{1," has left the guild."},{1," leaves the guild"}}
-X["покидает"]=X["покидает"] or {}; X["покидает"][#X["покидает"]+1]=2797
-F[2798]={"^(.-) рассеивается на (.-)%.$",{1," dissipates from ",2,"."}}
-X["рассеивается"]=X["рассеивается"] or {}; X["рассеивается"][#X["рассеивается"]+1]=2798
-F[2799]={"^(.-) уже игнорируется%.$",{1," is already being ignored."}}
-X["игнорируется"]=X["игнорируется"] or {}; X["игнорируется"][#X["игнорируется"]+1]=2799
-F[2800]={"^(.-)%-й уровень, (.-), |c(%x%x%x%x%x%x%x%x)(.-)|r$",{"Level ",1," ",2," |c",3,4,"|r"}}
-X["уровень"]=X["уровень"] or {}; X["уровень"][#X["уровень"]+1]=2800
-F[2801]={"^(.-)(.-) блокирует атаку (.-)%.$",{3," attack was blocked by ",1,".",2}}
-X["блокирует"]=X["блокирует"] or {}; X["блокирует"][#X["блокирует"]+1]=2801
-F[2802]={"^(.-), (.-)|nНовая фракция: (.-)$",{1,", ",2,"|nFaction change to ",3}}
-X["фракция"]=X["фракция"] or {}; X["фракция"][#X["фракция"]+1]=2802
-F[2803]={"^(.-): мертвый противник$",{"dead enemy ",1}}
-X["противник"]=X["противник"] or {}; X["противник"][#X["противник"]+1]=2803
-F[2804]={"^([%+%-])(.-) к здоровью$",{1,2," Health"}}
-X["здоровью"]=X["здоровью"] or {}; X["здоровью"][#X["здоровью"]+1]=2804
-F[2805]={"^([%+%-])(.-) к ловкости$",{1,2," Agility"}}
-X["ловкости"]=X["ловкости"] or {}; X["ловкости"][#X["ловкости"]+1]=2805
-F[2806]={"^|cFF7F7F7FЯчейка (%-?[%d,%.]+)|r$",{"|cFF7F7F7FSlot ",1,"|r"}}
-X["Ячейка"]=X["Ячейка"] or {}; X["Ячейка"][#X["Ячейка"]+1]=2806
-F[2807]={"^Аукцион отменен: (.-)%.$",{"Auction canceled: ",1}}
-X["Аукцион"]=X["Аукцион"] or {}; X["Аукцион"][#X["Аукцион"]+1]=2807
-F[2808]={"^Аукцион состоялся: (.-)$",{"Auction successful: ",1}}
-X["состоялся"]=X["состоялся"] or {}; X["состоялся"][#X["состоялся"]+1]=2808
-F[2809]={"^Блиц по полям боя: (.-)$",{"Battleground Blitz: ",1}}
-X["полям"]=X["полям"] or {}; X["полям"][#X["полям"]+1]=2809
-F[2810]={"^Боссы подземелья \"(.-)\"$",{1," Boss List"}}
-X["подземелья"]=X["подземелья"] or {}; X["подземелья"][#X["подземелья"]+1]=2810
-F[2811]={"^Вас исключили из (.-)%.$",{"You have been removed from ",1,"."}}
-X["исключили"]=X["исключили"] or {}; X["исключили"][#X["исключили"]+1]=2811
-F[2812]={"^Вероятность блока: (.-)$",{1," Block"}}
-X["Вероятность"]=X["Вероятность"] or {}; X["Вероятность"][#X["Вероятность"]+1]=2812
-F[2813]={"^Взрывное отражение (.-)$",{1,"'s Erupting Reflection"}}
-X["отражение"]=X["отражение"] or {}; X["отражение"][#X["отражение"]+1]=2813
-F[2814]={"^Воскрешение через (%-?[%d,%.]+) (.-)$",{"Resurrection in ",1," ",2}}
-X["Воскрешение"]=X["Воскрешение"] or {}; X["Воскрешение"][#X["Воскрешение"]+1]=2814
-F[2815]={"^Всего в коллекции: (%-?[%d,%.]+)$",{"Total Owned: ",1}}
-X["коллекции"]=X["коллекции"] or {}; X["коллекции"][#X["коллекции"]+1]=2815
-F[2816]={"^Вы выиграли торги: (.-)$",{"Auction won: ",1}}
-X["выиграли"]=X["выиграли"] or {}; X["выиграли"][#X["выиграли"]+1]=2816
-F[2817]={"^Выполнение заказа: (.-)$",{"Order Filled: ",1}}
-X["Выполнение"]=X["Выполнение"] or {}; X["Выполнение"][#X["Выполнение"]+1]=2817
-F[2818]={"^Гильдейский навык: (.-)$",{"Guild ",1}}
-X["Гильдейский"]=X["Гильдейский"] or {}; X["Гильдейский"][#X["Гильдейский"]+1]=2818
-F[2819]={"^Жалобное отражение (.-)$",{1,"'s Wailing Reflection"}}
-X["отражение"]=X["отражение"] or {}; X["отражение"][#X["отражение"]+1]=2819
-F[2820]={"^Защитник гильдии \"(.-)\"$",{"Guardian of ",1}}
-X["Защитник"]=X["Защитник"] or {}; X["Защитник"][#X["Защитник"]+1]=2820
-F[2821]={"^Исчезнет через (%-?[%d,%.]+) д%.$",{"Duration: ",1," |4day:days;"}}
-X["Исчезнет"]=X["Исчезнет"] or {}; X["Исчезнет"][#X["Исчезнет"]+1]=2821
-F[2822]={"^Исчезнет через (%-?[%d,%.]+) ч%.$",{"Duration: ",1," |4hour:hrs;"}}
+F[2780]={"^Уровень улучшения: (.-)/(.-)$",{"Upgrade Level: ",1,"/",2}}
+X["улучшения"]=X["улучшения"] or {}; X["улучшения"][#X["улучшения"]+1]=2780
+F[2781]={"^Эпохальный уровень: (%-?[%d,%.]+)$",{"Mythic Level ",1}}
+X["Эпохальный"]=X["Эпохальный"] or {}; X["Эпохальный"][#X["Эпохальный"]+1]=2781
+F[2782]={"^Я часто скучаю по (.-)%.$",{"First thing yesterday I bonked ",1," on the head."}}
+X["скучаю"]=X["скучаю"] or {}; X["скучаю"][#X["скучаю"]+1]=2782
+F[2783]={"^Ячейка %(уровень: (%-?[%d,%.]+)%)$",{"Level ",1," Socket"}}
+X["уровень"]=X["уровень"] or {}; X["уровень"][#X["уровень"]+1]=2783
+F[2784]={"^больше (.-), чем (.-) камней$",{"more ",1," gems than ",2," gems"}}
+X["больше"]=X["больше"] or {}; X["больше"][#X["больше"]+1]=2784
+F[2785]={"^негативный параметр (%-?[%d,%.]+)$",{"negative ",1}}
+X["негативный"]=X["негативный"] or {}; X["негативный"][#X["негативный"]+1]=2785
+F[2786]={"^%(заблокировано: (%-?[%d,%.]+)%)$",{" (",1," blocked)"}}
+X["заблокировано"]=X["заблокировано"] or {}; X["заблокировано"][#X["заблокировано"]+1]=2786
+F[2787]={"^%+(%-?[%d,%.]+) к силе артефакта$",{"+",1," Artifact Power"}}
+X["артефакта"]=X["артефакта"] or {}; X["артефакта"][#X["артефакта"]+1]=2787
+F[2788]={"^%+(.-) к рейтингу блока$",{"+",1," Block"}}
+X["рейтингу"]=X["рейтингу"] or {}; X["рейтингу"][#X["рейтингу"]+1]=2788
+F[2789]={"^%[(%-?[%d,%.]+)%. Разговор%]:\\32$",{"[",1,". Conversation]:\\32"}}
+X["Разговор"]=X["Разговор"] or {}; X["Разговор"][#X["Разговор"]+1]=2789
+F[2790]={"^(%-?[%d,%.]+) игрок[ Аавлносья]-$",{1," Alliance |4Player:Players;"}}
+X["Альянса"]=X["Альянса"] or {}; X["Альянса"][#X["Альянса"]+1]=2790
+X["игроков"]=X["игроков"] or {}; X["игроков"][#X["игроков"]+1]=2790
+F[2791]={"^(.-) ед%. урона от огня$",{1," Fire Damage"}}
+X["урона"]=X["урона"] or {}; X["урона"][#X["урона"]+1]=2791
+F[2792]={"^(.-) ед%. энергии Света$",{1," Holy Power"}}
+X["энергии"]=X["энергии"] or {}; X["энергии"][#X["энергии"]+1]=2792
+F[2793]={"^(.-) к вам равнодушны%.$",{"You are now Neutral with ",1,"."}}
+X["равнодушны"]=X["равнодушны"] or {}; X["равнодушны"][#X["равнодушны"]+1]=2793
+F[2794]={"^(.-) не попадает по (.-) (.-)%.$",{1," missed ",2," ",3,"."}}
+X["попадает"]=X["попадает"] or {}; X["попадает"][#X["попадает"]+1]=2794
+F[2795]={"^(.-) отклоняет атаку (.-)%.$",{2," attack was deflected by ",1,"."}}
+X["отклоняет"]=X["отклоняет"] or {}; X["отклоняет"][#X["отклоняет"]+1]=2795
+F[2796]={"^(.-) переделывает (.-) в (.-)%.$",{1,"'s ",2," was recrafted to ",3,"."}}
+X["переделывает"]=X["переделывает"] or {}; X["переделывает"][#X["переделывает"]+1]=2796
+F[2797]={"^(.-) пока не до этого%.$",{1," is busy right now."}}
+X["этого"]=X["этого"] or {}; X["этого"][#X["этого"]+1]=2797
+F[2798]={"^(.-) покидает гильдию%.$",{1," has left the guild."},{1," leaves the guild"}}
+X["покидает"]=X["покидает"] or {}; X["покидает"][#X["покидает"]+1]=2798
+F[2799]={"^(.-) рассеивается на (.-)%.$",{1," dissipates from ",2,"."}}
+X["рассеивается"]=X["рассеивается"] or {}; X["рассеивается"][#X["рассеивается"]+1]=2799
+F[2800]={"^(.-) уже игнорируется%.$",{1," is already being ignored."}}
+X["игнорируется"]=X["игнорируется"] or {}; X["игнорируется"][#X["игнорируется"]+1]=2800
+F[2801]={"^(.-)%-й уровень, (.-), |c(%x%x%x%x%x%x%x%x)(.-)|r$",{"Level ",1," ",2," |c",3,4,"|r"}}
+X["уровень"]=X["уровень"] or {}; X["уровень"][#X["уровень"]+1]=2801
+F[2802]={"^(.-)(.-) блокирует атаку (.-)%.$",{3," attack was blocked by ",1,".",2}}
+X["блокирует"]=X["блокирует"] or {}; X["блокирует"][#X["блокирует"]+1]=2802
+F[2803]={"^(.-), (.-)|nНовая фракция: (.-)$",{1,", ",2,"|nFaction change to ",3}}
+X["фракция"]=X["фракция"] or {}; X["фракция"][#X["фракция"]+1]=2803
+F[2804]={"^(.-): мертвый противник$",{"dead enemy ",1}}
+X["противник"]=X["противник"] or {}; X["противник"][#X["противник"]+1]=2804
+F[2805]={"^([%+%-])(.-) к здоровью$",{1,2," Health"}}
+X["здоровью"]=X["здоровью"] or {}; X["здоровью"][#X["здоровью"]+1]=2805
+F[2806]={"^([%+%-])(.-) к ловкости$",{1,2," Agility"}}
+X["ловкости"]=X["ловкости"] or {}; X["ловкости"][#X["ловкости"]+1]=2806
+F[2807]={"^|cFF7F7F7FЯчейка (%-?[%d,%.]+)|r$",{"|cFF7F7F7FSlot ",1,"|r"}}
+X["Ячейка"]=X["Ячейка"] or {}; X["Ячейка"][#X["Ячейка"]+1]=2807
+F[2808]={"^Аукцион отменен: (.-)%.$",{"Auction canceled: ",1}}
+X["Аукцион"]=X["Аукцион"] or {}; X["Аукцион"][#X["Аукцион"]+1]=2808
+F[2809]={"^Аукцион состоялся: (.-)$",{"Auction successful: ",1}}
+X["состоялся"]=X["состоялся"] or {}; X["состоялся"][#X["состоялся"]+1]=2809
+F[2810]={"^Блиц по полям боя: (.-)$",{"Battleground Blitz: ",1}}
+X["полям"]=X["полям"] or {}; X["полям"][#X["полям"]+1]=2810
+F[2811]={"^Боссы подземелья \"(.-)\"$",{1," Boss List"}}
+X["подземелья"]=X["подземелья"] or {}; X["подземелья"][#X["подземелья"]+1]=2811
+F[2812]={"^Вас исключили из (.-)%.$",{"You have been removed from ",1,"."}}
+X["исключили"]=X["исключили"] or {}; X["исключили"][#X["исключили"]+1]=2812
+F[2813]={"^Вероятность блока: (.-)$",{1," Block"}}
+X["Вероятность"]=X["Вероятность"] or {}; X["Вероятность"][#X["Вероятность"]+1]=2813
+F[2814]={"^Взрывное отражение (.-)$",{1,"'s Erupting Reflection"}}
+X["отражение"]=X["отражение"] or {}; X["отражение"][#X["отражение"]+1]=2814
+F[2815]={"^Воскрешение через (%-?[%d,%.]+) (.-)$",{"Resurrection in ",1," ",2}}
+X["Воскрешение"]=X["Воскрешение"] or {}; X["Воскрешение"][#X["Воскрешение"]+1]=2815
+F[2816]={"^Всего в коллекции: (%-?[%d,%.]+)$",{"Total Owned: ",1}}
+X["коллекции"]=X["коллекции"] or {}; X["коллекции"][#X["коллекции"]+1]=2816
+F[2817]={"^Вы выиграли торги: (.-)$",{"Auction won: ",1}}
+X["выиграли"]=X["выиграли"] or {}; X["выиграли"][#X["выиграли"]+1]=2817
+F[2818]={"^Выполнение заказа: (.-)$",{"Order Filled: ",1}}
+X["Выполнение"]=X["Выполнение"] or {}; X["Выполнение"][#X["Выполнение"]+1]=2818
+F[2819]={"^Гильдейский навык: (.-)$",{"Guild ",1}}
+X["Гильдейский"]=X["Гильдейский"] or {}; X["Гильдейский"][#X["Гильдейский"]+1]=2819
+F[2820]={"^Жалобное отражение (.-)$",{1,"'s Wailing Reflection"}}
+X["отражение"]=X["отражение"] or {}; X["отражение"][#X["отражение"]+1]=2820
+F[2821]={"^Защитник гильдии \"(.-)\"$",{"Guardian of ",1}}
+X["Защитник"]=X["Защитник"] or {}; X["Защитник"][#X["Защитник"]+1]=2821
+F[2822]={"^Исчезнет через (%-?[%d,%.]+) д%.$",{"Duration: ",1," |4day:days;"}}
 X["Исчезнет"]=X["Исчезнет"] or {}; X["Исчезнет"][#X["Исчезнет"]+1]=2822
-F[2823]={"^Качество реагента: (.-)$",{"Reagent Quality:",1}}
-X["Качество"]=X["Качество"] or {}; X["Качество"][#X["Качество"]+1]=2823
-F[2824]={"^Корабль \"(.-)\" списан%.$",{1," has been decommissioned."}}
-X["Корабль"]=X["Корабль"] or {}; X["Корабль"][#X["Корабль"]+1]=2824
-F[2825]={"^Лидер: |cffffffff(.-)|r$",{"Leader: |cffffffff",1,"|r"}}
-X["Лидер"]=X["Лидер"] or {}; X["Лидер"][#X["Лидер"]+1]=2825
-F[2826]={"^Наложенный платеж: (.-)$",{"COD Payment: ",1}}
-X["Наложенный"]=X["Наложенный"] or {}; X["Наложенный"][#X["Наложенный"]+1]=2826
-F[2827]={"^Общее время: (.-) сек%.$",{"Total time ",1," seconds"}}
-X["Общее"]=X["Общее"] or {}; X["Общее"][#X["Общее"]+1]=2827
-F[2828]={"^Озвучивать ресурс: (.-)$",{"Say Your ",1}}
-X["Озвучивать"]=X["Озвучивать"] or {}; X["Озвучивать"][#X["Озвучивать"]+1]=2828
-F[2829]={"^Осталось (%-?[%d,%.]+) [дейнья]+$",{1," |4day:days; remaining"},{1," |4day:days; left"}}
-X["Осталось"]=X["Осталось"] or {}; X["Осталось"][#X["Осталось"]+1]=2829
-F[2830]={"^Осталось (%-?[%d,%.]+) час[аво]-$",{1," |4hour:hours; remaining"}}
+F[2823]={"^Исчезнет через (%-?[%d,%.]+) ч%.$",{"Duration: ",1," |4hour:hrs;"}}
+X["Исчезнет"]=X["Исчезнет"] or {}; X["Исчезнет"][#X["Исчезнет"]+1]=2823
+F[2824]={"^Качество реагента: (.-)$",{"Reagent Quality:",1}}
+X["Качество"]=X["Качество"] or {}; X["Качество"][#X["Качество"]+1]=2824
+F[2825]={"^Корабль \"(.-)\" списан%.$",{1," has been decommissioned."}}
+X["Корабль"]=X["Корабль"] or {}; X["Корабль"][#X["Корабль"]+1]=2825
+F[2826]={"^Лидер: |cffffffff(.-)|r$",{"Leader: |cffffffff",1,"|r"}}
+X["Лидер"]=X["Лидер"] or {}; X["Лидер"][#X["Лидер"]+1]=2826
+F[2827]={"^Наложенный платеж: (.-)$",{"COD Payment: ",1}}
+X["Наложенный"]=X["Наложенный"] or {}; X["Наложенный"][#X["Наложенный"]+1]=2827
+F[2828]={"^Общее время: (.-) сек%.$",{"Total time ",1," seconds"}}
+X["Общее"]=X["Общее"] or {}; X["Общее"][#X["Общее"]+1]=2828
+F[2829]={"^Озвучивать ресурс: (.-)$",{"Say Your ",1}}
+X["Озвучивать"]=X["Озвучивать"] or {}; X["Озвучивать"][#X["Озвучивать"]+1]=2829
+F[2830]={"^Осталось (%-?[%d,%.]+) [дейнья]+$",{1," |4day:days; remaining"},{1," |4day:days; left"}}
 X["Осталось"]=X["Осталось"] or {}; X["Осталось"][#X["Осталось"]+1]=2830
-F[2831]={"^Осталось запросов: (%-?[%d,%.]+)$",{"Requests left: ",1}}
+F[2831]={"^Осталось (%-?[%d,%.]+) час[аво]-$",{1," |4hour:hours; remaining"}}
 X["Осталось"]=X["Осталось"] or {}; X["Осталось"][#X["Осталось"]+1]=2831
-F[2832]={"^Открыт новый рейд: (.-)$",{"New raid unlocked: ",1}}
-X["Открыт"]=X["Открыт"] or {}; X["Открыт"][#X["Открыт"]+1]=2832
-F[2833]={"^Пагубное отражение (.-)$",{1,"'s Malignant Reflection"}}
-X["отражение"]=X["отражение"] or {}; X["отражение"][#X["отражение"]+1]=2833
-F[2834]={"^Получен предмет: (.-)%.$",{1," received."}}
-X["Получен"]=X["Получен"] or {}; X["Получен"][#X["Получен"]+1]=2834
-F[2835]={"^Получено рейтинга: (.-)$",{"Rating Gained: ",1}}
-X["Получено"]=X["Получено"] or {}; X["Получено"][#X["Получено"]+1]=2835
-F[2836]={"^Предложить обмен (.-)%?$",{"Trade with ",1,"?"}}
-X["Предложить"]=X["Предложить"] or {}; X["Предложить"][#X["Предложить"]+1]=2836
-F[2837]={"^Призвать друга %((.-)%)$",{"Summon Friend (",1,")"}}
-X["Призвать"]=X["Призвать"] or {}; X["Призвать"][#X["Призвать"]+1]=2837
-F[2838]={"^Скорость полета: (%-?[%d,%.]+)%%$",{"Flight Speed: ",1,"%"}}
-X["Скорость"]=X["Скорость"] or {}; X["Скорость"][#X["Скорость"]+1]=2838
-F[2839]={"^Следующая награда: (.-)$",{"Next Earn Date: ",1}}
-X["Следующая"]=X["Следующая"] or {}; X["Следующая"][#X["Следующая"]+1]=2839
-F[2840]={"^Сообщество WoW %((.-)%)$",{"WoW Community (",1,")"}}
-X["Сообщество"]=X["Сообщество"] or {}; X["Сообщество"][#X["Сообщество"]+1]=2840
-F[2841]={"^Сюжетная линия %((.-)%)$",{"Storyline (",1,")"}}
-X["Сюжетная"]=X["Сюжетная"] or {}; X["Сюжетная"][#X["Сюжетная"]+1]=2841
-F[2842]={"^Тонус: (.-) плюс (.-)/сек%.$",{1," Focus, plus ",2," per sec"}}
-X["Тонус"]=X["Тонус"] or {}; X["Тонус"][#X["Тонус"]+1]=2842
-F[2843]={"^Торговец: (.-)%. Цена: (%-?[%d,%.]+)$",{"Vendor: ",1,". Costs ",2}}
-X["Торговец"]=X["Торговец"] or {}; X["Торговец"][#X["Торговец"]+1]=2843
-F[2844]={"^Уровень артефакта: (%-?[%d,%.]+)$",{"Artifact Level: ",1}}
-X["артефакта"]=X["артефакта"] or {}; X["артефакта"][#X["артефакта"]+1]=2844
-F[2845]={"^Чертеж \"(.-)\" сохранен!$",{1," Saved!"}}
-X["сохранен"]=X["сохранен"] or {}; X["сохранен"][#X["сохранен"]+1]=2845
-F[2846]={"^Шаблон персонажа \"(.-)\"$",{1," Specific"}}
-X["персонажа"]=X["персонажа"] or {}; X["персонажа"][#X["персонажа"]+1]=2846
-F[2847]={"^Шепнуть игроку (.-):\\32$",{"Tell ",1,":\\32"}}
-X["Шепнуть"]=X["Шепнуть"] or {}; X["Шепнуть"][#X["Шепнуть"]+1]=2847
-F[2848]={"^\"(.-)\" – специализации$",{1," Specializations"}}
-X["специализации"]=X["специализации"] or {}; X["специализации"][#X["специализации"]+1]=2848
-F[2849]={"^%+ (.-) %- (.-) ед%. урона$",{"+ ",1," - ",2," Damage"}}
-X["урона"]=X["урона"] or {}; X["урона"][#X["урона"]+1]=2849
-F[2850]={"^%+(.-) ед%. урона %((.-)%)$",{"+",1," ",2," Damage"}}
+F[2832]={"^Осталось запросов: (%-?[%d,%.]+)$",{"Requests left: ",1}}
+X["Осталось"]=X["Осталось"] or {}; X["Осталось"][#X["Осталось"]+1]=2832
+F[2833]={"^Открыт новый рейд: (.-)$",{"New raid unlocked: ",1}}
+X["Открыт"]=X["Открыт"] or {}; X["Открыт"][#X["Открыт"]+1]=2833
+F[2834]={"^Пагубное отражение (.-)$",{1,"'s Malignant Reflection"}}
+X["отражение"]=X["отражение"] or {}; X["отражение"][#X["отражение"]+1]=2834
+F[2835]={"^Получен предмет: (.-)%.$",{1," received."}}
+X["Получен"]=X["Получен"] or {}; X["Получен"][#X["Получен"]+1]=2835
+F[2836]={"^Получено рейтинга: (.-)$",{"Rating Gained: ",1}}
+X["Получено"]=X["Получено"] or {}; X["Получено"][#X["Получено"]+1]=2836
+F[2837]={"^Предложить обмен (.-)%?$",{"Trade with ",1,"?"}}
+X["Предложить"]=X["Предложить"] or {}; X["Предложить"][#X["Предложить"]+1]=2837
+F[2838]={"^Призвать друга %((.-)%)$",{"Summon Friend (",1,")"}}
+X["Призвать"]=X["Призвать"] or {}; X["Призвать"][#X["Призвать"]+1]=2838
+F[2839]={"^Скорость полета: (%-?[%d,%.]+)%%$",{"Flight Speed: ",1,"%"}}
+X["Скорость"]=X["Скорость"] or {}; X["Скорость"][#X["Скорость"]+1]=2839
+F[2840]={"^Следующая награда: (.-)$",{"Next Earn Date: ",1}}
+X["Следующая"]=X["Следующая"] or {}; X["Следующая"][#X["Следующая"]+1]=2840
+F[2841]={"^Сообщество WoW %((.-)%)$",{"WoW Community (",1,")"}}
+X["Сообщество"]=X["Сообщество"] or {}; X["Сообщество"][#X["Сообщество"]+1]=2841
+F[2842]={"^Сюжетная линия %((.-)%)$",{"Storyline (",1,")"}}
+X["Сюжетная"]=X["Сюжетная"] or {}; X["Сюжетная"][#X["Сюжетная"]+1]=2842
+F[2843]={"^Тонус: (.-) плюс (.-)/сек%.$",{1," Focus, plus ",2," per sec"}}
+X["Тонус"]=X["Тонус"] or {}; X["Тонус"][#X["Тонус"]+1]=2843
+F[2844]={"^Торговец: (.-)%. Цена: (%-?[%d,%.]+)$",{"Vendor: ",1,". Costs ",2}}
+X["Торговец"]=X["Торговец"] or {}; X["Торговец"][#X["Торговец"]+1]=2844
+F[2845]={"^Уровень артефакта: (%-?[%d,%.]+)$",{"Artifact Level: ",1}}
+X["артефакта"]=X["артефакта"] or {}; X["артефакта"][#X["артефакта"]+1]=2845
+F[2846]={"^Чертеж \"(.-)\" сохранен!$",{1," Saved!"}}
+X["сохранен"]=X["сохранен"] or {}; X["сохранен"][#X["сохранен"]+1]=2846
+F[2847]={"^Шаблон персонажа \"(.-)\"$",{1," Specific"}}
+X["персонажа"]=X["персонажа"] or {}; X["персонажа"][#X["персонажа"]+1]=2847
+F[2848]={"^Шепнуть игроку (.-):\\32$",{"Tell ",1,":\\32"}}
+X["Шепнуть"]=X["Шепнуть"] or {}; X["Шепнуть"][#X["Шепнуть"]+1]=2848
+F[2849]={"^\"(.-)\" – специализации$",{1," Specializations"}}
+X["специализации"]=X["специализации"] or {}; X["специализации"][#X["специализации"]+1]=2849
+F[2850]={"^%+ (.-) %- (.-) ед%. урона$",{"+ ",1," - ",2," Damage"}}
 X["урона"]=X["урона"] or {}; X["урона"][#X["урона"]+1]=2850
-F[2851]={"^%+(.-) к награбленному$",{"+",1," Plunder"}}
-X["награбленному"]=X["награбленному"] or {}; X["награбленному"][#X["награбленному"]+1]=2851
-F[2852]={"^(%-?[%d,%.]+) медн[ аемнотхыя]-$",{1," Copper"}}
-X["медная"]=X["медная"] or {}; X["медная"][#X["медная"]+1]=2852
-X["медные"]=X["медные"] or {}; X["медные"][#X["медные"]+1]=2852
-X["медных"]=X["медных"] or {}; X["медных"][#X["медных"]+1]=2852
-F[2853]={"^(.-) %(необязательно%)$",{1," (Optional)"}}
-X["необязательно"]=X["необязательно"] or {}; X["необязательно"][#X["необязательно"]+1]=2853
-F[2854]={"^(.-) %(труп союзника%)$",{"dead friendly ",1}}
-X["союзника"]=X["союзника"] or {}; X["союзника"][#X["союзника"]+1]=2854
-F[2855]={"^(.-) Настройки Discord$",{1," Discord Settings"}}
-X["Настройки"]=X["Настройки"] or {}; X["Настройки"][#X["Настройки"]+1]=2855
-F[2856]={"^(.-) вас превозносят%.$",{"You are now Exalted with ",1,"."}}
-X["превозносят"]=X["превозносят"] or {}; X["превозносят"][#X["превозносят"]+1]=2856
-F[2857]={"^(.-) ед%. светлой силы$",{1," Light Force"}}
-X["светлой"]=X["светлой"] or {}; X["светлой"][#X["светлой"]+1]=2857
-F[2858]={"^(.-) на этой неделе: (%-?[%d,%.]+)/(%-?[%d,%.]+)$",{1," This Week: ",2,"/",3}}
-X["неделе"]=X["неделе"] or {}; X["неделе"][#X["неделе"]+1]=2858
-F[2859]={"^(.-) не попадает по (.-)%.$",{1," attack misses ",2,"."},{1," shot misses ",2,"."}}
-X["попадает"]=X["попадает"] or {}; X["попадает"][#X["попадает"]+1]=2859
-F[2860]={"^(.-) оскол[авко]- души$",{1," Soul |4Shard:Shards;"}}
-X["души"]=X["души"] or {}; X["души"][#X["души"]+1]=2860
-F[2861]={"^(.-) осматривает вас%.$",{1," is inspecting you."}}
-X["осматривает"]=X["осматривает"] or {}; X["осматривает"][#X["осматривает"]+1]=2861
-F[2862]={"^(.-) парирует атаку (.-)%.$",{2," attack was parried by ",1,"."}}
-X["парирует"]=X["парирует"] or {}; X["парирует"][#X["парирует"]+1]=2862
-F[2863]={"^(.-) покидает группу%.$",{1," leaves the party."}}
-X["покидает"]=X["покидает"] or {}; X["покидает"][#X["покидает"]+1]=2863
-F[2864]={"^(.-) прием[аво]- серии$",{1," Combo |4Point:Points;"}}
-X["серии"]=X["серии"] or {}; X["серии"][#X["серии"]+1]=2864
-F[2865]={"^(.-) – ДОСТУПНО ОЧКОВ:$",{1," POINTS AVAILABLE"}}
-X["ДОСТУПНО"]=X["ДОСТУПНО"] or {}; X["ДОСТУПНО"][#X["ДОСТУПНО"]+1]=2865
-F[2866]={"^(.-), служитель Н'Зота$",{1,", Servant of N'Zoth"}}
-X["служитель"]=X["служитель"] or {}; X["служитель"][#X["служитель"]+1]=2866
-F[2867]={"^(.-): переместить выше$",{"Move ",1," Up In List"}}
-X["переместить"]=X["переместить"] or {}; X["переместить"][#X["переместить"]+1]=2867
-F[2868]={"^(.-): переместить ниже$",{"Move ",1," Down In List"}}
+F[2851]={"^%+(.-) ед%. урона %((.-)%)$",{"+",1," ",2," Damage"}}
+X["урона"]=X["урона"] or {}; X["урона"][#X["урона"]+1]=2851
+F[2852]={"^%+(.-) к награбленному$",{"+",1," Plunder"}}
+X["награбленному"]=X["награбленному"] or {}; X["награбленному"][#X["награбленному"]+1]=2852
+F[2853]={"^(%-?[%d,%.]+) медн[ аемнотхыя]-$",{1," Copper"}}
+X["медная"]=X["медная"] or {}; X["медная"][#X["медная"]+1]=2853
+X["медные"]=X["медные"] or {}; X["медные"][#X["медные"]+1]=2853
+X["медных"]=X["медных"] or {}; X["медных"][#X["медных"]+1]=2853
+F[2854]={"^(.-) %(необязательно%)$",{1," (Optional)"}}
+X["необязательно"]=X["необязательно"] or {}; X["необязательно"][#X["необязательно"]+1]=2854
+F[2855]={"^(.-) %(труп союзника%)$",{"dead friendly ",1}}
+X["союзника"]=X["союзника"] or {}; X["союзника"][#X["союзника"]+1]=2855
+F[2856]={"^(.-) Настройки Discord$",{1," Discord Settings"}}
+X["Настройки"]=X["Настройки"] or {}; X["Настройки"][#X["Настройки"]+1]=2856
+F[2857]={"^(.-) вас превозносят%.$",{"You are now Exalted with ",1,"."}}
+X["превозносят"]=X["превозносят"] or {}; X["превозносят"][#X["превозносят"]+1]=2857
+F[2858]={"^(.-) ед%. светлой силы$",{1," Light Force"}}
+X["светлой"]=X["светлой"] or {}; X["светлой"][#X["светлой"]+1]=2858
+F[2859]={"^(.-) на этой неделе: (%-?[%d,%.]+)/(%-?[%d,%.]+)$",{1," This Week: ",2,"/",3}}
+X["неделе"]=X["неделе"] or {}; X["неделе"][#X["неделе"]+1]=2859
+F[2860]={"^(.-) не попадает по (.-)%.$",{1," attack misses ",2,"."},{1," shot misses ",2,"."}}
+X["попадает"]=X["попадает"] or {}; X["попадает"][#X["попадает"]+1]=2860
+F[2861]={"^(.-) оскол[авко]- души$",{1," Soul |4Shard:Shards;"}}
+X["души"]=X["души"] or {}; X["души"][#X["души"]+1]=2861
+F[2862]={"^(.-) осматривает вас%.$",{1," is inspecting you."}}
+X["осматривает"]=X["осматривает"] or {}; X["осматривает"][#X["осматривает"]+1]=2862
+F[2863]={"^(.-) парирует атаку (.-)%.$",{2," attack was parried by ",1,"."}}
+X["парирует"]=X["парирует"] or {}; X["парирует"][#X["парирует"]+1]=2863
+F[2864]={"^(.-) покидает группу%.$",{1," leaves the party."}}
+X["покидает"]=X["покидает"] or {}; X["покидает"][#X["покидает"]+1]=2864
+F[2865]={"^(.-) прием[аво]- серии$",{1," Combo |4Point:Points;"}}
+X["серии"]=X["серии"] or {}; X["серии"][#X["серии"]+1]=2865
+F[2866]={"^(.-) – ДОСТУПНО ОЧКОВ:$",{1," POINTS AVAILABLE"}}
+X["ДОСТУПНО"]=X["ДОСТУПНО"] or {}; X["ДОСТУПНО"][#X["ДОСТУПНО"]+1]=2866
+F[2867]={"^(.-), служитель Н'Зота$",{1,", Servant of N'Zoth"}}
+X["служитель"]=X["служитель"] or {}; X["служитель"][#X["служитель"]+1]=2867
+F[2868]={"^(.-): переместить выше$",{"Move ",1," Up In List"}}
 X["переместить"]=X["переместить"] or {}; X["переместить"][#X["переместить"]+1]=2868
-F[2869]={"^|c(%x%x%x%x%x%x%x%x)(.-), (.-) (%-?[%d,%.]+)%-го уровня|r$",{"|c",1,2,", ",4," ",3,"|r"}}
-X["уровня"]=X["уровня"] or {}; X["уровня"][#X["уровня"]+1]=2869
-F[2870]={"^|cffffd200Время:|r(.-)$",{"|cffffd200Time:|r",1}}
-X["Время"]=X["Время"] or {}; X["Время"][#X["Время"]+1]=2870
-F[2871]={"^|cffffd200Опыт:|r (%-?[%d,%.]+)$",{"|cffffd200XP:|r ",1}}
-X["Опыт"]=X["Опыт"] or {}; X["Опыт"][#X["Опыт"]+1]=2871
-F[2872]={"^Английский голос: (%-?[%d,%.]+)$",{"English Voice ",1}}
-X["Английский"]=X["Английский"] or {}; X["Английский"][#X["Английский"]+1]=2872
-F[2873]={"^Босс: (.-) и остальные$",{"Boss: ",1," and others"}}
-X["остальные"]=X["остальные"] or {}; X["остальные"][#X["остальные"]+1]=2873
-F[2874]={"^Будет получено: (.-)%.$",{"Will receive ",1,"."}}
-X["получено"]=X["получено"] or {}; X["получено"][#X["получено"]+1]=2874
-F[2875]={"^Вас приглашают в|n(.-)$",{"You've been invited to|n",1}}
-X["приглашают"]=X["приглашают"] or {}; X["приглашают"][#X["приглашают"]+1]=2875
-F[2876]={"^Ваш новый дом – (.-)%.$",{1," is now your home."}}
-X["новый"]=X["новый"] or {}; X["новый"][#X["новый"]+1]=2876
-F[2877]={"^Ветеран гильдии \"(.-)\"$",{"Veteran of ",1}}
-X["Ветеран"]=X["Ветеран"] or {}; X["Ветеран"][#X["Ветеран"]+1]=2877
-F[2878]={"^Время на возврат: (.-)$",{"Time remaining to refund: ",1}}
-X["возврат"]=X["возврат"] or {}; X["возврат"][#X["возврат"]+1]=2878
-F[2879]={"^Вы уже знаете \"(.-)\"%.$",{"You already know ",1,"."}}
-X["знаете"]=X["знаете"] or {}; X["знаете"][#X["знаете"]+1]=2879
-F[2880]={"^До начала сезона: (.-)$",{"Season begins in: ",1}}
-X["начала"]=X["начала"] or {}; X["начала"][#X["начала"]+1]=2880
-F[2881]={"^Доступно заданий: (%-?[%d,%.]+)$",{"Quests Available: ",1},{"Missions Available: ",1}}
-X["Доступно"]=X["Доступно"] or {}; X["Доступно"][#X["Доступно"]+1]=2881
-F[2882]={"^Краткое название|n(.-)$",{"Short Name|n",1}}
-X["название"]=X["название"] or {}; X["название"][#X["название"]+1]=2882
-F[2883]={"^Мана: (.-) плюс (.-)/сек%.$",{1," Mana, plus ",2," per sec"}}
-X["Мана"]=X["Мана"] or {}; X["Мана"][#X["Мана"]+1]=2883
-F[2884]={"^НП должен быть <= (%-?[%d,%.]+)(.-)$",{"C.O.D. must be <= ",1,2}}
-X["должен"]=X["должен"] or {}; X["должен"][#X["должен"]+1]=2884
-F[2885]={"^Название гильдии: (.-)$",{"Guild Name: ",1}}
-X["Название"]=X["Название"] or {}; X["Название"][#X["Название"]+1]=2885
-F[2886]={"^Недостаточно (.-) и (.-)%.$",{"Not enough ",1," and ",2,"."}}
-X["Недостаточно"]=X["Недостаточно"] or {}; X["Недостаточно"][#X["Недостаточно"]+1]=2886
-F[2887]={"^Новое достижение: (.-)$",{"Achievement Earned: ",1}}
-X["достижение"]=X["достижение"] or {}; X["достижение"][#X["достижение"]+1]=2887
-F[2888]={"^Новое свойство: \"(.-)\"$",{"New Seasonal Affix: ",1}}
-X["свойство"]=X["свойство"] or {}; X["свойство"][#X["свойство"]+1]=2888
-F[2889]={"^Новый соратник: (.-)%.$",{1," recruited."}}
-X["соратник"]=X["соратник"] or {}; X["соратник"][#X["соратник"]+1]=2889
-F[2890]={"^Общее время игры: (.-)$",{"Total time played: ",1}}
-X["Общее"]=X["Общее"] or {}; X["Общее"][#X["Общее"]+1]=2890
-F[2891]={"^Ожидается оплата: (.-)$",{"Sale Pending: ",1}}
-X["Ожидается"]=X["Ожидается"] or {}; X["Ожидается"][#X["Ожидается"]+1]=2891
-F[2892]={"^Опыт рецепта ур%. (.-)$",{"Rank ",1," Experience"}}
-X["рецепта"]=X["рецепта"] or {}; X["рецепта"][#X["рецепта"]+1]=2892
-F[2893]={"^Осталось времени: (.-)$",{"Time remaining: ",1}}
-X["Осталось"]=X["Осталось"] or {}; X["Осталось"][#X["Осталось"]+1]=2893
-F[2894]={"^Осталось заказов: (.-)$",{"Orders Remaining: ",1}}
+F[2869]={"^(.-): переместить ниже$",{"Move ",1," Down In List"}}
+X["переместить"]=X["переместить"] or {}; X["переместить"][#X["переместить"]+1]=2869
+F[2870]={"^|c(%x%x%x%x%x%x%x%x)(.-), (.-) (%-?[%d,%.]+)%-го уровня|r$",{"|c",1,2,", ",4," ",3,"|r"}}
+X["уровня"]=X["уровня"] or {}; X["уровня"][#X["уровня"]+1]=2870
+F[2871]={"^|cffffd200Время:|r(.-)$",{"|cffffd200Time:|r",1}}
+X["Время"]=X["Время"] or {}; X["Время"][#X["Время"]+1]=2871
+F[2872]={"^|cffffd200Опыт:|r (%-?[%d,%.]+)$",{"|cffffd200XP:|r ",1}}
+X["Опыт"]=X["Опыт"] or {}; X["Опыт"][#X["Опыт"]+1]=2872
+F[2873]={"^Английский голос: (%-?[%d,%.]+)$",{"English Voice ",1}}
+X["Английский"]=X["Английский"] or {}; X["Английский"][#X["Английский"]+1]=2873
+F[2874]={"^Босс: (.-) и остальные$",{"Boss: ",1," and others"}}
+X["остальные"]=X["остальные"] or {}; X["остальные"][#X["остальные"]+1]=2874
+F[2875]={"^Будет получено: (.-)%.$",{"Will receive ",1,"."}}
+X["получено"]=X["получено"] or {}; X["получено"][#X["получено"]+1]=2875
+F[2876]={"^Вас приглашают в|n(.-)$",{"You've been invited to|n",1}}
+X["приглашают"]=X["приглашают"] or {}; X["приглашают"][#X["приглашают"]+1]=2876
+F[2877]={"^Ваш новый дом – (.-)%.$",{1," is now your home."}}
+X["новый"]=X["новый"] or {}; X["новый"][#X["новый"]+1]=2877
+F[2878]={"^Ветеран гильдии \"(.-)\"$",{"Veteran of ",1}}
+X["Ветеран"]=X["Ветеран"] or {}; X["Ветеран"][#X["Ветеран"]+1]=2878
+F[2879]={"^Время на возврат: (.-)$",{"Time remaining to refund: ",1}}
+X["возврат"]=X["возврат"] or {}; X["возврат"][#X["возврат"]+1]=2879
+F[2880]={"^Вы уже знаете \"(.-)\"%.$",{"You already know ",1,"."}}
+X["знаете"]=X["знаете"] or {}; X["знаете"][#X["знаете"]+1]=2880
+F[2881]={"^До начала сезона: (.-)$",{"Season begins in: ",1}}
+X["начала"]=X["начала"] or {}; X["начала"][#X["начала"]+1]=2881
+F[2882]={"^Доступно заданий: (%-?[%d,%.]+)$",{"Quests Available: ",1},{"Missions Available: ",1}}
+X["Доступно"]=X["Доступно"] or {}; X["Доступно"][#X["Доступно"]+1]=2882
+F[2883]={"^Краткое название|n(.-)$",{"Short Name|n",1}}
+X["название"]=X["название"] or {}; X["название"][#X["название"]+1]=2883
+F[2884]={"^Мана: (.-) плюс (.-)/сек%.$",{1," Mana, plus ",2," per sec"}}
+X["Мана"]=X["Мана"] or {}; X["Мана"][#X["Мана"]+1]=2884
+F[2885]={"^НП должен быть <= (%-?[%d,%.]+)(.-)$",{"C.O.D. must be <= ",1,2}}
+X["должен"]=X["должен"] or {}; X["должен"][#X["должен"]+1]=2885
+F[2886]={"^Название гильдии: (.-)$",{"Guild Name: ",1}}
+X["Название"]=X["Название"] or {}; X["Название"][#X["Название"]+1]=2886
+F[2887]={"^Недостаточно (.-) и (.-)%.$",{"Not enough ",1," and ",2,"."}}
+X["Недостаточно"]=X["Недостаточно"] or {}; X["Недостаточно"][#X["Недостаточно"]+1]=2887
+F[2888]={"^Новое достижение: (.-)$",{"Achievement Earned: ",1}}
+X["достижение"]=X["достижение"] or {}; X["достижение"][#X["достижение"]+1]=2888
+F[2889]={"^Новое свойство: \"(.-)\"$",{"New Seasonal Affix: ",1}}
+X["свойство"]=X["свойство"] or {}; X["свойство"][#X["свойство"]+1]=2889
+F[2890]={"^Новый соратник: (.-)%.$",{1," recruited."}}
+X["соратник"]=X["соратник"] or {}; X["соратник"][#X["соратник"]+1]=2890
+F[2891]={"^Общее время игры: (.-)$",{"Total time played: ",1}}
+X["Общее"]=X["Общее"] or {}; X["Общее"][#X["Общее"]+1]=2891
+F[2892]={"^Ожидается оплата: (.-)$",{"Sale Pending: ",1}}
+X["Ожидается"]=X["Ожидается"] or {}; X["Ожидается"][#X["Ожидается"]+1]=2892
+F[2893]={"^Опыт рецепта ур%. (.-)$",{"Rank ",1," Experience"}}
+X["рецепта"]=X["рецепта"] or {}; X["рецепта"][#X["рецепта"]+1]=2893
+F[2894]={"^Осталось времени: (.-)$",{"Time remaining: ",1}}
 X["Осталось"]=X["Осталось"] or {}; X["Осталось"][#X["Осталось"]+1]=2894
-F[2895]={"^Осталось попыток: (%-?[%d,%.]+)$",{"Rerolls Remaining: ",1}}
+F[2895]={"^Осталось заказов: (.-)$",{"Orders Remaining: ",1}}
 X["Осталось"]=X["Осталось"] or {}; X["Осталось"][#X["Осталось"]+1]=2895
-F[2896]={"^Очков в ветке \"(.-)\": (.-)$",{1," Talents: ",2}}
-X["Очков"]=X["Очков"] or {}; X["Очков"][#X["Очков"]+1]=2896
-F[2897]={"^Передача валюты – (.-)$",{"Transfer Currency - ",1}}
-X["Передача"]=X["Передача"] or {}; X["Передача"][#X["Передача"]+1]=2897
-F[2898]={"^Получено опыта: (%-?[%d,%.]+)%.$",{"Experience gained: ",1,"."}}
-X["Получено"]=X["Получено"] or {}; X["Получено"][#X["Получено"]+1]=2898
-F[2899]={"^При изготовлении: (.-)$",{"When crafting: ",1}}
-X["изготовлении"]=X["изготовлении"] or {}; X["изготовлении"][#X["изготовлении"]+1]=2899
-F[2900]={"^Применение: (.-) мин%.$",{1," min cast"}}
-X["Применение"]=X["Применение"] or {}; X["Применение"][#X["Применение"]+1]=2900
-F[2901]={"^Применение: (.-) сек%.$",{1," sec cast"}}
+F[2896]={"^Осталось попыток: (%-?[%d,%.]+)$",{"Rerolls Remaining: ",1}}
+X["Осталось"]=X["Осталось"] or {}; X["Осталось"][#X["Осталось"]+1]=2896
+F[2897]={"^Очков в ветке \"(.-)\": (.-)$",{1," Talents: ",2}}
+X["Очков"]=X["Очков"] or {}; X["Очков"][#X["Очков"]+1]=2897
+F[2898]={"^Передача валюты – (.-)$",{"Transfer Currency - ",1}}
+X["Передача"]=X["Передача"] or {}; X["Передача"][#X["Передача"]+1]=2898
+F[2899]={"^Получено опыта: (%-?[%d,%.]+)%.$",{"Experience gained: ",1,"."}}
+X["Получено"]=X["Получено"] or {}; X["Получено"][#X["Получено"]+1]=2899
+F[2900]={"^При изготовлении: (.-)$",{"When crafting: ",1}}
+X["изготовлении"]=X["изготовлении"] or {}; X["изготовлении"][#X["изготовлении"]+1]=2900
+F[2901]={"^Применение: (.-) мин%.$",{1," min cast"}}
 X["Применение"]=X["Применение"] or {}; X["Применение"][#X["Применение"]+1]=2901
-F[2902]={"^Процент здоровья: (%-?[%d,%.]+)$",{"Health ",1," percent"}}
-X["здоровья"]=X["здоровья"] or {}; X["здоровья"][#X["здоровья"]+1]=2902
-F[2903]={"^Размещено игроком (.-)$",{"Placed by ",1}}
-X["Размещено"]=X["Размещено"] or {}; X["Размещено"][#X["Размещено"]+1]=2903
-F[2904]={"^Свободное место: (%-?[%d,%.]+)/(%-?[%d,%.]+)$",{"Storage: ",1,"/",2}}
-X["Свободное"]=X["Свободное"] or {}; X["Свободное"][#X["Свободное"]+1]=2904
-F[2905]={"^Сила артефакта (.-) / (.-)$",{"Artifact Power ",1," / ",2}}
-X["артефакта"]=X["артефакта"] or {}; X["артефакта"][#X["артефакта"]+1]=2905
-F[2906]={"^Текущие средства: (.-)$",{"Current Balance: ",1}}
-X["средства"]=X["средства"] or {}; X["средства"][#X["средства"]+1]=2906
-F[2907]={"^Текущий прогресс: (.-)$",{"Current progress: ",1}}
-X["прогресс"]=X["прогресс"] or {}; X["прогресс"][#X["прогресс"]+1]=2907
-F[2908]={"^Удалить макет \"(.-)\"%?$",{"Are you sure you want to delete the loadout ",1,"?"}}
-X["Удалить"]=X["Удалить"] or {}; X["Удалить"][#X["Удалить"]+1]=2908
-F[2909]={"^Уровень предмета: (%-?[%d,%.]+)$",{"Item Level ",1},{"Item Level: ",1}}
-X["предмета"]=X["предмета"] or {}; X["предмета"][#X["предмета"]+1]=2909
-F[2910]={"^Участники группы: (%-?[%d,%.]+)$",{"Party Members: ",1}}
-X["Участники"]=X["Участники"] or {}; X["Участники"][#X["Участники"]+1]=2910
-F[2911]={"^Участников рейда: (%-?[%d,%.]+)$",{1," Raid Members"}}
-X["Участников"]=X["Участников"] or {}; X["Участников"][#X["Участников"]+1]=2911
-F[2912]={"^Фильтр по классу: (.-)$",{"Class Filter: ",1}}
-X["Фильтр"]=X["Фильтр"] or {}; X["Фильтр"][#X["Фильтр"]+1]=2912
-F[2913]={"^Фрагмент сознания (.-)$",{1,"'s Lost Mind"}}
-X["Фрагмент"]=X["Фрагмент"] or {}; X["Фрагмент"][#X["Фрагмент"]+1]=2913
-F[2914]={"^Цвет (%-?[%d,%.]+)x / Глубина (%-?[%d,%.]+)x$",{"Color ",1,"x / Depth ",2,"x"}}
-X["Глубина"]=X["Глубина"] or {}; X["Глубина"][#X["Глубина"]+1]=2914
-F[2915]={"^Цена: |cffffffff(.-)|r$",{"Price: |cffffffff",1,"|r"}}
-X["Цена"]=X["Цена"] or {}; X["Цена"][#X["Цена"]+1]=2915
-F[2916]={"^Чародейская копия (.-)$",{1,"'s Arcane Clone"}}
-X["Чародейская"]=X["Чародейская"] or {}; X["Чародейская"][#X["Чародейская"]+1]=2916
-F[2917]={"^Ярость: (.-) плюс (.-)/сек$",{1," Rage, plus ",2," per sec"}}
-X["Ярость"]=X["Ярость"] or {}; X["Ярость"][#X["Ярость"]+1]=2917
-F[2918]={"^Ячейки чертежей: (%-?[%d,%.]+)/(%-?[%d,%.]+)$",{"Blueprint slots: ",1,"/",2}}
-X["чертежей"]=X["чертежей"] or {}; X["чертежей"][#X["чертежей"]+1]=2918
-F[2919]={"^ %(поглощение: (.-)%)$",{"(",1," Absorbed)"}}
-X["поглощение"]=X["поглощение"] or {}; X["поглощение"][#X["поглощение"]+1]=2919
-F[2920]={"^%(%+(.-) дополнительно%)$",{"(+",1," bonus)"}}
-X["дополнительно"]=X["дополнительно"] or {}; X["дополнительно"][#X["дополнительно"]+1]=2920
-F[2921]={"^%(уязвимость %+(%-?[%d,%.]+)%)$",{" (+",1," vulnerability bonus)"}}
-X["уязвимость"]=X["уязвимость"] or {}; X["уязвимость"][#X["уязвимость"]+1]=2921
-F[2922]={"^%+(%-?[%d,%.]+) очков талантов$",{"+",1," Talent Points"}}
-X["талантов"]=X["талантов"] or {}; X["талантов"][#X["талантов"]+1]=2922
-F[2923]={"^%+(%-?[%d,%.]+) уров[ейнья]-: (.-)$",{"+",1," |4Rank:Ranks;: ",2}}
-X["уровень"]=X["уровень"] or {}; X["уровень"][#X["уровень"]+1]=2923
-X["уровня"]=X["уровня"] or {}; X["уровня"][#X["уровня"]+1]=2923
-X["уровней"]=X["уровней"] or {}; X["уровней"][#X["уровней"]+1]=2923
-F[2924]={"^%+(.-) задани[ейя]-%.$",{"and ",1," more quests"}}
-X["задание"]=X["задание"] or {}; X["задание"][#X["задание"]+1]=2924
-X["задания"]=X["задания"] or {}; X["задания"][#X["задания"]+1]=2924
-X["заданий"]=X["заданий"] or {}; X["заданий"][#X["заданий"]+1]=2924
-F[2925]={"^%+(.-) к выносливости$",{"+",1," Stamina"}}
-X["выносливости"]=X["выносливости"] or {}; X["выносливости"][#X["выносливости"]+1]=2925
-F[2926]={"^(%-?[%d,%.]+) игрок[ Оавдоры]-$",{1," Horde |4Player:Players;"}}
-X["игрок"]=X["игрок"] or {}; X["игрок"][#X["игрок"]+1]=2926
-X["игрока"]=X["игрока"] or {}; X["игрока"][#X["игрока"]+1]=2926
-X["игроков"]=X["игроков"] or {}; X["игроков"][#X["игроков"]+1]=2926
-F[2927]={"^(%-?[%d,%.]+) серебрян[аехыя]-$",{1," Silver"}}
-X["серебряная"]=X["серебряная"] or {}; X["серебряная"][#X["серебряная"]+1]=2927
-X["серебряные"]=X["серебряные"] or {}; X["серебряные"][#X["серебряные"]+1]=2927
-X["серебряных"]=X["серебряных"] or {}; X["серебряных"][#X["серебряных"]+1]=2927
-F[2928]={"^(%-?[%d,%.]+)%% уровень угрозы$",{1,"%"," Threat"}}
-X["уровень"]=X["уровень"] or {}; X["уровень"][#X["уровень"]+1]=2928
-F[2929]={"^(%-?[%d,%.]+)%%%-я вероятность$",{1,"%"," Chance"}}
-X["вероятность"]=X["вероятность"] or {}; X["вероятность"][#X["вероятность"]+1]=2929
-F[2930]={"^(%-?[%d,%.]+)%-й уровень чести$",{"Honor Level ",1}}
-X["уровень"]=X["уровень"] or {}; X["уровень"][#X["уровень"]+1]=2930
-F[2931]={"^(.-) %((%-?[%d,%.]+) яче[аеийк]-%)$",{2," Slot ",1}}
-X["ячейка"]=X["ячейка"] or {}; X["ячейка"][#X["ячейка"]+1]=2931
-X["ячейки"]=X["ячейки"] or {}; X["ячейки"][#X["ячейки"]+1]=2931
-X["ячеек"]=X["ячеек"] or {}; X["ячеек"][#X["ячеек"]+1]=2931
-F[2932]={"^(.-) %(лишнее время%)$",{1," (over time)"}}
-X["лишнее"]=X["лишнее"] or {}; X["лишнее"][#X["лишнее"]+1]=2932
-F[2933]={"^(.-) %(по умолчанию%)$",{1," (Default)"}}
-X["умолчанию"]=X["умолчанию"] or {}; X["умолчанию"][#X["умолчанию"]+1]=2933
-F[2934]={"^(.-) %(сильный удар%)$",{1," (Strong)"}}
-X["сильный"]=X["сильный"] or {}; X["сильный"][#X["сильный"]+1]=2934
-F[2935]={"^(.-) (%-?[%d,%.]+)%-го уровня %((.-)%)$",{"Level ",2," ",1," (",3,")"}}
-X["уровня"]=X["уровня"] or {}; X["уровня"][#X["уровня"]+1]=2935
-F[2936]={"^(.-) (.-) нейтрализует (.-)%.$",{1," ",2," knocks out ",3,"."}}
-X["нейтрализует"]=X["нейтрализует"] or {}; X["нейтрализует"][#X["нейтрализует"]+1]=2936
-F[2937]={"^(.-) (.-)%-го уровня %((.-)%)$",{"Level ",2," ",1," (",3,")"}}
-X["уровня"]=X["уровня"] or {}; X["уровня"][#X["уровня"]+1]=2937
-F[2938]={"^(.-) быть не менее (%-?[%d,%.]+)%.$",{"Requires ",1," ",2}}
-X["менее"]=X["менее"] or {}; X["менее"][#X["менее"]+1]=2938
-F[2939]={"^(.-) вас игнорирует%.$",{1," is ignoring you."}}
-X["игнорирует"]=X["игнорирует"] or {}; X["игнорирует"][#X["игнорирует"]+1]=2939
-F[2940]={"^(.-) вступает в бой%.$",{1," has joined the battle."}}
-X["вступает"]=X["вступает"] or {}; X["вступает"][#X["вступает"]+1]=2940
-F[2941]={"^(.-) выходит из боя%.$",{1," has left the battle"},{1," has left the battle."}}
-X["выходит"]=X["выходит"] or {}; X["выходит"][#X["выходит"]+1]=2941
-F[2942]={"^(.-) ед%. темной силы$",{1," Dark Force"}}
-X["темной"]=X["темной"] or {}; X["темной"][#X["темной"]+1]=2942
-F[2943]={"^(.-) игнорирует вас%.$",{1," is ignoring you."}}
-X["игнорирует"]=X["игнорирует"] or {}; X["игнорирует"][#X["игнорирует"]+1]=2943
-F[2944]={"^(.-) обрабатывается%.$",{"Your ",1," is being processed."}}
-X["обрабатывается"]=X["обрабатывается"] or {}; X["обрабатывается"][#X["обрабатывается"]+1]=2944
-F[2945]={"^(.-) повышается до (%-?[%d,%.]+)%.$",{"Your skill in ",1," has increased to ",2,"."}}
-X["повышается"]=X["повышается"] or {}; X["повышается"][#X["повышается"]+1]=2945
-F[2946]={"^(.-) поглощает атаку (.-)(.-)$",{2," attack was absorbed by ",1,".",3}}
-X["поглощает"]=X["поглощает"] or {}; X["поглощает"][#X["поглощает"]+1]=2946
-F[2947]={"^(.-) покидает канал%.$",{1," left channel."}}
-X["покидает"]=X["покидает"] or {}; X["покидает"][#X["покидает"]+1]=2947
-F[2948]={"^(.-) покидает район%.$",{1," has left the Neighborhood."}}
+F[2902]={"^Применение: (.-) сек%.$",{1," sec cast"}}
+X["Применение"]=X["Применение"] or {}; X["Применение"][#X["Применение"]+1]=2902
+F[2903]={"^Процент здоровья: (%-?[%d,%.]+)$",{"Health ",1," percent"}}
+X["здоровья"]=X["здоровья"] or {}; X["здоровья"][#X["здоровья"]+1]=2903
+F[2904]={"^Размещено игроком (.-)$",{"Placed by ",1}}
+X["Размещено"]=X["Размещено"] or {}; X["Размещено"][#X["Размещено"]+1]=2904
+F[2905]={"^Свободное место: (%-?[%d,%.]+)/(%-?[%d,%.]+)$",{"Storage: ",1,"/",2}}
+X["Свободное"]=X["Свободное"] or {}; X["Свободное"][#X["Свободное"]+1]=2905
+F[2906]={"^Сила артефакта (.-) / (.-)$",{"Artifact Power ",1," / ",2}}
+X["артефакта"]=X["артефакта"] or {}; X["артефакта"][#X["артефакта"]+1]=2906
+F[2907]={"^Текущие средства: (.-)$",{"Current Balance: ",1}}
+X["средства"]=X["средства"] or {}; X["средства"][#X["средства"]+1]=2907
+F[2908]={"^Текущий прогресс: (.-)$",{"Current progress: ",1}}
+X["прогресс"]=X["прогресс"] or {}; X["прогресс"][#X["прогресс"]+1]=2908
+F[2909]={"^Удалить макет \"(.-)\"%?$",{"Are you sure you want to delete the loadout ",1,"?"}}
+X["Удалить"]=X["Удалить"] or {}; X["Удалить"][#X["Удалить"]+1]=2909
+F[2910]={"^Уровень предмета: (%-?[%d,%.]+)$",{"Item Level ",1},{"Item Level: ",1}}
+X["предмета"]=X["предмета"] or {}; X["предмета"][#X["предмета"]+1]=2910
+F[2911]={"^Участники группы: (%-?[%d,%.]+)$",{"Party Members: ",1}}
+X["Участники"]=X["Участники"] or {}; X["Участники"][#X["Участники"]+1]=2911
+F[2912]={"^Участников рейда: (%-?[%d,%.]+)$",{1," Raid Members"}}
+X["Участников"]=X["Участников"] or {}; X["Участников"][#X["Участников"]+1]=2912
+F[2913]={"^Фильтр по классу: (.-)$",{"Class Filter: ",1}}
+X["Фильтр"]=X["Фильтр"] or {}; X["Фильтр"][#X["Фильтр"]+1]=2913
+F[2914]={"^Фрагмент сознания (.-)$",{1,"'s Lost Mind"}}
+X["Фрагмент"]=X["Фрагмент"] or {}; X["Фрагмент"][#X["Фрагмент"]+1]=2914
+F[2915]={"^Цвет (%-?[%d,%.]+)x / Глубина (%-?[%d,%.]+)x$",{"Color ",1,"x / Depth ",2,"x"}}
+X["Глубина"]=X["Глубина"] or {}; X["Глубина"][#X["Глубина"]+1]=2915
+F[2916]={"^Цена: |cffffffff(.-)|r$",{"Price: |cffffffff",1,"|r"}}
+X["Цена"]=X["Цена"] or {}; X["Цена"][#X["Цена"]+1]=2916
+F[2917]={"^Чародейская копия (.-)$",{1,"'s Arcane Clone"}}
+X["Чародейская"]=X["Чародейская"] or {}; X["Чародейская"][#X["Чародейская"]+1]=2917
+F[2918]={"^Ярость: (.-) плюс (.-)/сек$",{1," Rage, plus ",2," per sec"}}
+X["Ярость"]=X["Ярость"] or {}; X["Ярость"][#X["Ярость"]+1]=2918
+F[2919]={"^Ячейки чертежей: (%-?[%d,%.]+)/(%-?[%d,%.]+)$",{"Blueprint slots: ",1,"/",2}}
+X["чертежей"]=X["чертежей"] or {}; X["чертежей"][#X["чертежей"]+1]=2919
+F[2920]={"^ %(поглощение: (.-)%)$",{"(",1," Absorbed)"}}
+X["поглощение"]=X["поглощение"] or {}; X["поглощение"][#X["поглощение"]+1]=2920
+F[2921]={"^%(%+(.-) дополнительно%)$",{"(+",1," bonus)"}}
+X["дополнительно"]=X["дополнительно"] or {}; X["дополнительно"][#X["дополнительно"]+1]=2921
+F[2922]={"^%(уязвимость %+(%-?[%d,%.]+)%)$",{" (+",1," vulnerability bonus)"}}
+X["уязвимость"]=X["уязвимость"] or {}; X["уязвимость"][#X["уязвимость"]+1]=2922
+F[2923]={"^%+(%-?[%d,%.]+) очков талантов$",{"+",1," Talent Points"}}
+X["талантов"]=X["талантов"] or {}; X["талантов"][#X["талантов"]+1]=2923
+F[2924]={"^%+(%-?[%d,%.]+) уров[ейнья]-: (.-)$",{"+",1," |4Rank:Ranks;: ",2}}
+X["уровень"]=X["уровень"] or {}; X["уровень"][#X["уровень"]+1]=2924
+X["уровня"]=X["уровня"] or {}; X["уровня"][#X["уровня"]+1]=2924
+X["уровней"]=X["уровней"] or {}; X["уровней"][#X["уровней"]+1]=2924
+F[2925]={"^%+(.-) задани[ейя]-%.$",{"and ",1," more quests"}}
+X["задание"]=X["задание"] or {}; X["задание"][#X["задание"]+1]=2925
+X["задания"]=X["задания"] or {}; X["задания"][#X["задания"]+1]=2925
+X["заданий"]=X["заданий"] or {}; X["заданий"][#X["заданий"]+1]=2925
+F[2926]={"^%+(.-) к выносливости$",{"+",1," Stamina"}}
+X["выносливости"]=X["выносливости"] or {}; X["выносливости"][#X["выносливости"]+1]=2926
+F[2927]={"^(%-?[%d,%.]+) игрок[ Оавдоры]-$",{1," Horde |4Player:Players;"}}
+X["игрок"]=X["игрок"] or {}; X["игрок"][#X["игрок"]+1]=2927
+X["игрока"]=X["игрока"] or {}; X["игрока"][#X["игрока"]+1]=2927
+X["игроков"]=X["игроков"] or {}; X["игроков"][#X["игроков"]+1]=2927
+F[2928]={"^(%-?[%d,%.]+) серебрян[аехыя]-$",{1," Silver"}}
+X["серебряная"]=X["серебряная"] or {}; X["серебряная"][#X["серебряная"]+1]=2928
+X["серебряные"]=X["серебряные"] or {}; X["серебряные"][#X["серебряные"]+1]=2928
+X["серебряных"]=X["серебряных"] or {}; X["серебряных"][#X["серебряных"]+1]=2928
+F[2929]={"^(%-?[%d,%.]+)%% уровень угрозы$",{1,"%"," Threat"}}
+X["уровень"]=X["уровень"] or {}; X["уровень"][#X["уровень"]+1]=2929
+F[2930]={"^(%-?[%d,%.]+)%%%-я вероятность$",{1,"%"," Chance"}}
+X["вероятность"]=X["вероятность"] or {}; X["вероятность"][#X["вероятность"]+1]=2930
+F[2931]={"^(%-?[%d,%.]+)%-й уровень чести$",{"Honor Level ",1}}
+X["уровень"]=X["уровень"] or {}; X["уровень"][#X["уровень"]+1]=2931
+F[2932]={"^(.-) %((%-?[%d,%.]+) яче[аеийк]-%)$",{2," Slot ",1}}
+X["ячейка"]=X["ячейка"] or {}; X["ячейка"][#X["ячейка"]+1]=2932
+X["ячейки"]=X["ячейки"] or {}; X["ячейки"][#X["ячейки"]+1]=2932
+X["ячеек"]=X["ячеек"] or {}; X["ячеек"][#X["ячеек"]+1]=2932
+F[2933]={"^(.-) %(лишнее время%)$",{1," (over time)"}}
+X["лишнее"]=X["лишнее"] or {}; X["лишнее"][#X["лишнее"]+1]=2933
+F[2934]={"^(.-) %(по умолчанию%)$",{1," (Default)"}}
+X["умолчанию"]=X["умолчанию"] or {}; X["умолчанию"][#X["умолчанию"]+1]=2934
+F[2935]={"^(.-) %(сильный удар%)$",{1," (Strong)"}}
+X["сильный"]=X["сильный"] or {}; X["сильный"][#X["сильный"]+1]=2935
+F[2936]={"^(.-) (%-?[%d,%.]+)%-го уровня %((.-)%)$",{"Level ",2," ",1," (",3,")"}}
+X["уровня"]=X["уровня"] or {}; X["уровня"][#X["уровня"]+1]=2936
+F[2937]={"^(.-) (.-) нейтрализует (.-)%.$",{1," ",2," knocks out ",3,"."}}
+X["нейтрализует"]=X["нейтрализует"] or {}; X["нейтрализует"][#X["нейтрализует"]+1]=2937
+F[2938]={"^(.-) (.-)%-го уровня %((.-)%)$",{"Level ",2," ",1," (",3,")"}}
+X["уровня"]=X["уровня"] or {}; X["уровня"][#X["уровня"]+1]=2938
+F[2939]={"^(.-) быть не менее (%-?[%d,%.]+)%.$",{"Requires ",1," ",2}}
+X["менее"]=X["менее"] or {}; X["менее"][#X["менее"]+1]=2939
+F[2940]={"^(.-) вас игнорирует%.$",{1," is ignoring you."}}
+X["игнорирует"]=X["игнорирует"] or {}; X["игнорирует"][#X["игнорирует"]+1]=2940
+F[2941]={"^(.-) вступает в бой%.$",{1," has joined the battle."}}
+X["вступает"]=X["вступает"] or {}; X["вступает"][#X["вступает"]+1]=2941
+F[2942]={"^(.-) выходит из боя%.$",{1," has left the battle"},{1," has left the battle."}}
+X["выходит"]=X["выходит"] or {}; X["выходит"][#X["выходит"]+1]=2942
+F[2943]={"^(.-) ед%. темной силы$",{1," Dark Force"}}
+X["темной"]=X["темной"] or {}; X["темной"][#X["темной"]+1]=2943
+F[2944]={"^(.-) игнорирует вас%.$",{1," is ignoring you."}}
+X["игнорирует"]=X["игнорирует"] or {}; X["игнорирует"][#X["игнорирует"]+1]=2944
+F[2945]={"^(.-) обрабатывается%.$",{"Your ",1," is being processed."}}
+X["обрабатывается"]=X["обрабатывается"] or {}; X["обрабатывается"][#X["обрабатывается"]+1]=2945
+F[2946]={"^(.-) повышается до (%-?[%d,%.]+)%.$",{"Your skill in ",1," has increased to ",2,"."}}
+X["повышается"]=X["повышается"] or {}; X["повышается"][#X["повышается"]+1]=2946
+F[2947]={"^(.-) поглощает атаку (.-)(.-)$",{2," attack was absorbed by ",1,".",3}}
+X["поглощает"]=X["поглощает"] or {}; X["поглощает"][#X["поглощает"]+1]=2947
+F[2948]={"^(.-) покидает канал%.$",{1," left channel."}}
 X["покидает"]=X["покидает"] or {}; X["покидает"][#X["покидает"]+1]=2948
-F[2949]={"^(.-) получает (.-) %((.-)%)%.$",{1," gains ",2," (",3,")."}}
-X["получает"]=X["получает"] or {}; X["получает"][#X["получает"]+1]=2949
-F[2950]={"^(.-) превращает (.-) в (.-)%.$",{1,"'s ",2," was changed to ",3,"."}}
-X["превращает"]=X["превращает"] or {}; X["превращает"][#X["превращает"]+1]=2950
-F[2951]={"^|cffffd200Тип:|r (.-)$",{"|cffffd200Type:|r ",1}}
-X["Тип"]=X["Тип"] or {}; X["Тип"][#X["Тип"]+1]=2951
-F[2952]={"^Ваша добыча: (.-) %(%+(.-)%)$",{"You loot ",1," (+",2,")"}}
-X["добыча"]=X["добыча"] or {}; X["добыча"][#X["добыча"]+1]=2952
-F[2953]={"^Внутренний демон (.-)$",{1,"'s Inner Demon"}}
-X["Внутренний"]=X["Внутренний"] or {}; X["Внутренний"][#X["Внутренний"]+1]=2953
-F[2954]={"^Вы игнорируете (.-)%.$",{1," is now being ignored."}}
-X["игнорируете"]=X["игнорируете"] or {}; X["игнорируете"][#X["игнорируете"]+1]=2954
-F[2955]={"^Вы подписаны %((.-)%)$",{"Signed up (",1,")"}}
-X["подписаны"]=X["подписаны"] or {}; X["подписаны"][#X["подписаны"]+1]=2955
-F[2956]={"^Вы следуете за (.-)%.$",{"Following ",1,"."}}
-X["следуете"]=X["следуете"] or {}; X["следуете"][#X["следуете"]+1]=2956
-F[2957]={"^Выселение через: (.-)$",{"Moving out in: ",1}}
-X["Выселение"]=X["Выселение"] or {}; X["Выселение"][#X["Выселение"]+1]=2957
-F[2958]={"^График событий – (.-)$",{"Event Schedule - ",1}}
-X["событий"]=X["событий"] or {}; X["событий"][#X["событий"]+1]=2958
-F[2959]={"^До воскрешения: (%-?[%d,%.]+) (.-)$",{1," ",2," until resurrection"}}
-X["воскрешения"]=X["воскрешения"] or {}; X["воскрешения"][#X["воскрешения"]+1]=2959
-F[2960]={"^До конца сезона: (.-)$",{"Season ends in: ",1}}
-X["сезона"]=X["сезона"] or {}; X["сезона"][#X["сезона"]+1]=2960
-F[2961]={"^Заказ отправлен: (.-)$",{"Order Sent: ",1}}
-X["отправлен"]=X["отправлен"] or {}; X["отправлен"][#X["отправлен"]+1]=2961
-F[2962]={"^Заказов готово: (%-?[%d,%.]+)/(%-?[%d,%.]+)$",{1,"/",2," Ready for pickup"}}
-X["Заказов"]=X["Заказов"] or {}; X["Заказов"][#X["Заказов"]+1]=2962
-F[2963]={"^Затраты: (%-?[%d,%.]+) |T(.-):14|t$",{"Cost: ",1," |T",2,":14|t"}}
-X["Затраты"]=X["Затраты"] or {}; X["Затраты"][#X["Затраты"]+1]=2963
-F[2964]={"^Игрок из фракции (.-)$",{1," Player"}}
-X["фракции"]=X["фракции"] or {}; X["фракции"][#X["фракции"]+1]=2964
-F[2965]={"^Изучен чертеж: (.-)%.$",{1," blueprint learned."}}
-X["Изучен"]=X["Изучен"] or {}; X["Изучен"][#X["Изучен"]+1]=2965
-F[2966]={"^Искаженный образ (.-)$",{"Twisted Image of ",1}}
-X["Искаженный"]=X["Искаженный"] or {}; X["Искаженный"][#X["Искаженный"]+1]=2966
-F[2967]={"^Макет \"(.-)\" загружен$",{"Edit Mode layout '",1,"' applied"}}
-X["загружен"]=X["загружен"] or {}; X["загружен"][#X["загружен"]+1]=2967
-F[2968]={"^Место в очереди: (%-?[%d,%.]+)$",{"Position in Queue: ",1}}
-X["очереди"]=X["очереди"] or {}; X["очереди"][#X["очереди"]+1]=2968
-F[2969]={"^Местонахождение: (.-)$",{"Location: ",1}}
-X["Местонахождение"]=X["Местонахождение"] or {}; X["Местонахождение"][#X["Местонахождение"]+1]=2969
-F[2970]={"^Найдено игроков: (%-?[%d,%.]+)$",{1," |4Person:People; Found"}}
-X["Найдено"]=X["Найдено"] or {}; X["Найдено"][#X["Найдено"]+1]=2970
-F[2971]={"^Отголосок игрока (.-)$",{"Echo of ",1}}
-X["Отголосок"]=X["Отголосок"] or {}; X["Отголосок"][#X["Отголосок"]+1]=2971
-F[2972]={"^Отказ от заказа: (.-)$",{"Order Declined: ",1}}
-X["заказа"]=X["заказа"] or {}; X["заказа"][#X["заказа"]+1]=2972
-F[2973]={"^Отправлено (.-) назад$",{"Sent ",1," ago"}}
-X["Отправлено"]=X["Отправлено"] or {}; X["Отправлено"][#X["Отправлено"]+1]=2973
-F[2974]={"^Очки завоевания: (.-)$",{1," Conquest"}}
-X["завоевания"]=X["завоевания"] or {}; X["завоевания"][#X["завоевания"]+1]=2974
-F[2975]={"^Предмет \"(.-)\" готов!$",{1," is ready!"}}
-X["Предмет"]=X["Предмет"] or {}; X["Предмет"][#X["Предмет"]+1]=2975
-F[2976]={"^Призыв к оружию: (.-)$",{"Call To Arms: ",1}}
-X["Призыв"]=X["Призыв"] or {}; X["Призыв"][#X["Призыв"]+1]=2976
-F[2977]={"^Проиграть звук: (%-?[%d,%.]+) (.-)$",{"Playing Sound: ",1," ",2}}
-X["Проиграть"]=X["Проиграть"] or {}; X["Проиграть"][#X["Проиграть"]+1]=2977
-F[2978]={"^Распределение: (%-?[%d,%.]+)(.-) (%-?[%d,%.]+)(.-) (%-?[%d,%.]+)(.-)$",{"Allocations: ",1,2," ",3,4," ",5,6}}
-X["Распределение"]=X["Распределение"] or {}; X["Распределение"][#X["Распределение"]+1]=2978
-F[2979]={"^Рекрут гильдии \"(.-)\"$",{"Recruit of ",1}}
-X["гильдии"]=X["гильдии"] or {}; X["гильдии"][#X["гильдии"]+1]=2979
-F[2980]={"^Свободное место: (%-?[%d,%.]+)$",{"Storage: ",1}}
-X["Свободное"]=X["Свободное"] or {}; X["Свободное"][#X["Свободное"]+1]=2980
-F[2981]={"^Скорость бега: (%-?[%d,%.]+)%%$",{"Run Speed: ",1,"%"}}
-X["Скорость"]=X["Скорость"] or {}; X["Скорость"][#X["Скорость"]+1]=2981
-F[2982]={"^Скорость: (%-?[%d,%.]+) Мбит/с$",{"Bandwidth ",1," Mbps"}}
+F[2949]={"^(.-) покидает район%.$",{1," has left the Neighborhood."}}
+X["покидает"]=X["покидает"] or {}; X["покидает"][#X["покидает"]+1]=2949
+F[2950]={"^(.-) получает (.-) %((.-)%)%.$",{1," gains ",2," (",3,")."}}
+X["получает"]=X["получает"] or {}; X["получает"][#X["получает"]+1]=2950
+F[2951]={"^(.-) превращает (.-) в (.-)%.$",{1,"'s ",2," was changed to ",3,"."}}
+X["превращает"]=X["превращает"] or {}; X["превращает"][#X["превращает"]+1]=2951
+F[2952]={"^|cffffd200Тип:|r (.-)$",{"|cffffd200Type:|r ",1}}
+X["Тип"]=X["Тип"] or {}; X["Тип"][#X["Тип"]+1]=2952
+F[2953]={"^Ваша добыча: (.-) %(%+(.-)%)$",{"You loot ",1," (+",2,")"}}
+X["добыча"]=X["добыча"] or {}; X["добыча"][#X["добыча"]+1]=2953
+F[2954]={"^Внутренний демон (.-)$",{1,"'s Inner Demon"}}
+X["Внутренний"]=X["Внутренний"] or {}; X["Внутренний"][#X["Внутренний"]+1]=2954
+F[2955]={"^Вы игнорируете (.-)%.$",{1," is now being ignored."}}
+X["игнорируете"]=X["игнорируете"] or {}; X["игнорируете"][#X["игнорируете"]+1]=2955
+F[2956]={"^Вы подписаны %((.-)%)$",{"Signed up (",1,")"}}
+X["подписаны"]=X["подписаны"] or {}; X["подписаны"][#X["подписаны"]+1]=2956
+F[2957]={"^Вы следуете за (.-)%.$",{"Following ",1,"."}}
+X["следуете"]=X["следуете"] or {}; X["следуете"][#X["следуете"]+1]=2957
+F[2958]={"^Выселение через: (.-)$",{"Moving out in: ",1}}
+X["Выселение"]=X["Выселение"] or {}; X["Выселение"][#X["Выселение"]+1]=2958
+F[2959]={"^График событий – (.-)$",{"Event Schedule - ",1}}
+X["событий"]=X["событий"] or {}; X["событий"][#X["событий"]+1]=2959
+F[2960]={"^До воскрешения: (%-?[%d,%.]+) (.-)$",{1," ",2," until resurrection"}}
+X["воскрешения"]=X["воскрешения"] or {}; X["воскрешения"][#X["воскрешения"]+1]=2960
+F[2961]={"^До конца сезона: (.-)$",{"Season ends in: ",1}}
+X["сезона"]=X["сезона"] or {}; X["сезона"][#X["сезона"]+1]=2961
+F[2962]={"^Заказ отправлен: (.-)$",{"Order Sent: ",1}}
+X["отправлен"]=X["отправлен"] or {}; X["отправлен"][#X["отправлен"]+1]=2962
+F[2963]={"^Заказов готово: (%-?[%d,%.]+)/(%-?[%d,%.]+)$",{1,"/",2," Ready for pickup"}}
+X["Заказов"]=X["Заказов"] or {}; X["Заказов"][#X["Заказов"]+1]=2963
+F[2964]={"^Затраты: (%-?[%d,%.]+) |T(.-):14|t$",{"Cost: ",1," |T",2,":14|t"}}
+X["Затраты"]=X["Затраты"] or {}; X["Затраты"][#X["Затраты"]+1]=2964
+F[2965]={"^Игрок из фракции (.-)$",{1," Player"}}
+X["фракции"]=X["фракции"] or {}; X["фракции"][#X["фракции"]+1]=2965
+F[2966]={"^Изучен чертеж: (.-)%.$",{1," blueprint learned."}}
+X["Изучен"]=X["Изучен"] or {}; X["Изучен"][#X["Изучен"]+1]=2966
+F[2967]={"^Искаженный образ (.-)$",{"Twisted Image of ",1}}
+X["Искаженный"]=X["Искаженный"] or {}; X["Искаженный"][#X["Искаженный"]+1]=2967
+F[2968]={"^Макет \"(.-)\" загружен$",{"Edit Mode layout '",1,"' applied"}}
+X["загружен"]=X["загружен"] or {}; X["загружен"][#X["загружен"]+1]=2968
+F[2969]={"^Место в очереди: (%-?[%d,%.]+)$",{"Position in Queue: ",1}}
+X["очереди"]=X["очереди"] or {}; X["очереди"][#X["очереди"]+1]=2969
+F[2970]={"^Местонахождение: (.-)$",{"Location: ",1}}
+X["Местонахождение"]=X["Местонахождение"] or {}; X["Местонахождение"][#X["Местонахождение"]+1]=2970
+F[2971]={"^Найдено игроков: (%-?[%d,%.]+)$",{1," |4Person:People; Found"}}
+X["Найдено"]=X["Найдено"] or {}; X["Найдено"][#X["Найдено"]+1]=2971
+F[2972]={"^Отголосок игрока (.-)$",{"Echo of ",1}}
+X["Отголосок"]=X["Отголосок"] or {}; X["Отголосок"][#X["Отголосок"]+1]=2972
+F[2973]={"^Отказ от заказа: (.-)$",{"Order Declined: ",1}}
+X["заказа"]=X["заказа"] or {}; X["заказа"][#X["заказа"]+1]=2973
+F[2974]={"^Отправлено (.-) назад$",{"Sent ",1," ago"}}
+X["Отправлено"]=X["Отправлено"] or {}; X["Отправлено"][#X["Отправлено"]+1]=2974
+F[2975]={"^Очки завоевания: (.-)$",{1," Conquest"}}
+X["завоевания"]=X["завоевания"] or {}; X["завоевания"][#X["завоевания"]+1]=2975
+F[2976]={"^Предмет \"(.-)\" готов!$",{1," is ready!"}}
+X["Предмет"]=X["Предмет"] or {}; X["Предмет"][#X["Предмет"]+1]=2976
+F[2977]={"^Призыв к оружию: (.-)$",{"Call To Arms: ",1}}
+X["Призыв"]=X["Призыв"] or {}; X["Призыв"][#X["Призыв"]+1]=2977
+F[2978]={"^Проиграть звук: (%-?[%d,%.]+) (.-)$",{"Playing Sound: ",1," ",2}}
+X["Проиграть"]=X["Проиграть"] or {}; X["Проиграть"][#X["Проиграть"]+1]=2978
+F[2979]={"^Распределение: (%-?[%d,%.]+)(.-) (%-?[%d,%.]+)(.-) (%-?[%d,%.]+)(.-)$",{"Allocations: ",1,2," ",3,4," ",5,6}}
+X["Распределение"]=X["Распределение"] or {}; X["Распределение"][#X["Распределение"]+1]=2979
+F[2980]={"^Рекрут гильдии \"(.-)\"$",{"Recruit of ",1}}
+X["гильдии"]=X["гильдии"] or {}; X["гильдии"][#X["гильдии"]+1]=2980
+F[2981]={"^Свободное место: (%-?[%d,%.]+)$",{"Storage: ",1}}
+X["Свободное"]=X["Свободное"] or {}; X["Свободное"][#X["Свободное"]+1]=2981
+F[2982]={"^Скорость бега: (%-?[%d,%.]+)%%$",{"Run Speed: ",1,"%"}}
 X["Скорость"]=X["Скорость"] or {}; X["Скорость"][#X["Скорость"]+1]=2982
-F[2983]={"^Снимаем эффекты: (.-)$",{"Cleanse ",1}}
-X["Снимаем"]=X["Снимаем"] or {}; X["Снимаем"][#X["Снимаем"]+1]=2983
-F[2984]={"^Сообщение дня: \"(.-)\"$",{"Message of the Day: \"",1,"\""}}
-X["Сообщение"]=X["Сообщение"] or {}; X["Сообщение"][#X["Сообщение"]+1]=2984
-F[2985]={"^Текущая палитра: (%-?[%d,%.]+)$",{"Current Dye Scheme: ",1}}
-X["Текущая"]=X["Текущая"] or {}; X["Текущая"][#X["Текущая"]+1]=2985
-F[2986]={"^Текущий питомец: (.-)$",{"Current Pet: ",1}}
-X["Текущий"]=X["Текущий"] or {}; X["Текущий"][#X["Текущий"]+1]=2986
-F[2987]={"^Текущий рейтинг: (.-)$",{"Current Rating: ",1}}
+F[2983]={"^Скорость: (%-?[%d,%.]+) Мбит/с$",{"Bandwidth ",1," Mbps"}}
+X["Скорость"]=X["Скорость"] or {}; X["Скорость"][#X["Скорость"]+1]=2983
+F[2984]={"^Снимаем эффекты: (.-)$",{"Cleanse ",1}}
+X["Снимаем"]=X["Снимаем"] or {}; X["Снимаем"][#X["Снимаем"]+1]=2984
+F[2985]={"^Сообщение дня: \"(.-)\"$",{"Message of the Day: \"",1,"\""}}
+X["Сообщение"]=X["Сообщение"] or {}; X["Сообщение"][#X["Сообщение"]+1]=2985
+F[2986]={"^Текущая палитра: (%-?[%d,%.]+)$",{"Current Dye Scheme: ",1}}
+X["Текущая"]=X["Текущая"] or {}; X["Текущая"][#X["Текущая"]+1]=2986
+F[2987]={"^Текущий питомец: (.-)$",{"Current Pet: ",1}}
 X["Текущий"]=X["Текущий"] or {}; X["Текущий"][#X["Текущий"]+1]=2987
-F[2988]={"^У вас перекупили (.-)$",{"Outbid on ",1}}
-X["перекупили"]=X["перекупили"] or {}; X["перекупили"][#X["перекупили"]+1]=2988
-F[2989]={"^Уникальный: (.-) %((%-?[%d,%.]+)%)$",{"Unique: ",1," (",2,")"}}
-X["Уникальный"]=X["Уникальный"] or {}; X["Уникальный"][#X["Уникальный"]+1]=2989
-F[2990]={"^Уровень гильдии: (%-?[%d,%.]+)$",{"Guild Level ",1}}
-X["Уровень"]=X["Уровень"] or {}; X["Уровень"][#X["Уровень"]+1]=2990
-F[2991]={"^Хартия гильдии \"(.-)\"$",{1," Guild Charter"}}
-X["гильдии"]=X["гильдии"] or {}; X["гильдии"][#X["гильдии"]+1]=2991
-F[2992]={"^Цель достигнута: (.-)$",{1," (Complete)"}}
-X["достигнута"]=X["достигнута"] or {}; X["достигнута"][#X["достигнута"]+1]=2992
-F[2993]={"^Цель провокации: (.-)$",{"Get aggro on ",1}}
-X["провокации"]=X["провокации"] or {}; X["провокации"][#X["провокации"]+1]=2993
-F[2994]={"^\"(.-)\" (.-) поглощается (.-)(.-)$",{2," ",1," was absorbed by ",3,".",4}}
-X["поглощается"]=X["поглощается"] or {}; X["поглощается"][#X["поглощается"]+1]=2994
-F[2995]={"^\"(.-)\" (.-) призывает (.-)(.-)%.$",{2," ",1," summons ",3,".",4}}
-X["призывает"]=X["призывает"] or {}; X["призывает"][#X["призывает"]+1]=2995
-F[2996]={"^%(Код ошибки: (%-?[%d,%.]+)%)$",{"(VoiceError: ",1,")"}}
-X["ошибки"]=X["ошибки"] or {}; X["ошибки"][#X["ошибки"]+1]=2996
-F[2997]={"^%+(.-) %(Поглощено%)$",{"+",1," (Absorb)"}}
-X["Поглощено"]=X["Поглощено"] or {}; X["Поглощено"][#X["Поглощено"]+1]=2997
-F[2998]={"^%- (.-) приобретает (.-)$",{"- ",1," purchased ",2}}
-X["приобретает"]=X["приобретает"] or {}; X["приобретает"][#X["приобретает"]+1]=2998
-F[2999]={"^%- Уровень (%-?[%d,%.]+) %((%-?[%d,%.]+)%)$",{"- Tier ",1," (",2,")"}}
-X["Уровень"]=X["Уровень"] or {}; X["Уровень"][#X["Уровень"]+1]=2999
-F[3000]={"^%[Сообщество: (.-)%]$",{"[Community: ",1,"]"}}
-X["Сообщество"]=X["Сообщество"] or {}; X["Сообщество"][#X["Сообщество"]+1]=3000
+F[2988]={"^Текущий рейтинг: (.-)$",{"Current Rating: ",1}}
+X["Текущий"]=X["Текущий"] or {}; X["Текущий"][#X["Текущий"]+1]=2988
+F[2989]={"^У вас перекупили (.-)$",{"Outbid on ",1}}
+X["перекупили"]=X["перекупили"] or {}; X["перекупили"][#X["перекупили"]+1]=2989
+F[2990]={"^Уникальный: (.-) %((%-?[%d,%.]+)%)$",{"Unique: ",1," (",2,")"}}
+X["Уникальный"]=X["Уникальный"] or {}; X["Уникальный"][#X["Уникальный"]+1]=2990
+F[2991]={"^Уровень гильдии: (%-?[%d,%.]+)$",{"Guild Level ",1}}
+X["Уровень"]=X["Уровень"] or {}; X["Уровень"][#X["Уровень"]+1]=2991
+F[2992]={"^Хартия гильдии \"(.-)\"$",{1," Guild Charter"}}
+X["гильдии"]=X["гильдии"] or {}; X["гильдии"][#X["гильдии"]+1]=2992
+F[2993]={"^Цель достигнута: (.-)$",{1," (Complete)"}}
+X["достигнута"]=X["достигнута"] or {}; X["достигнута"][#X["достигнута"]+1]=2993
+F[2994]={"^Цель провокации: (.-)$",{"Get aggro on ",1}}
+X["провокации"]=X["провокации"] or {}; X["провокации"][#X["провокации"]+1]=2994
+F[2995]={"^\"(.-)\" (.-) поглощается (.-)(.-)$",{2," ",1," was absorbed by ",3,".",4}}
+X["поглощается"]=X["поглощается"] or {}; X["поглощается"][#X["поглощается"]+1]=2995
+F[2996]={"^\"(.-)\" (.-) призывает (.-)(.-)%.$",{2," ",1," summons ",3,".",4}}
+X["призывает"]=X["призывает"] or {}; X["призывает"][#X["призывает"]+1]=2996
+F[2997]={"^%(Код ошибки: (%-?[%d,%.]+)%)$",{"(VoiceError: ",1,")"}}
+X["ошибки"]=X["ошибки"] or {}; X["ошибки"][#X["ошибки"]+1]=2997
+F[2998]={"^%+(.-) %(Поглощено%)$",{"+",1," (Absorb)"}}
+X["Поглощено"]=X["Поглощено"] or {}; X["Поглощено"][#X["Поглощено"]+1]=2998
+F[2999]={"^%- (.-) приобретает (.-)$",{"- ",1," purchased ",2}}
+X["приобретает"]=X["приобретает"] or {}; X["приобретает"][#X["приобретает"]+1]=2999
+F[3000]={"^%- Уровень (%-?[%d,%.]+) %((%-?[%d,%.]+)%)$",{"- Tier ",1," (",2,")"}}
+X["Уровень"]=X["Уровень"] or {}; X["Уровень"][#X["Уровень"]+1]=3000
 end)()
 ;(function() local F, X = WoWBY_RUF, WoWBY_RUFX
-F[3001]={"^(%-?[%d,%.]+) очк[ авеиостч]-$",{1," Honor"}}
-X["чести"]=X["чести"] or {}; X["чести"][#X["чести"]+1]=3001
-X["очков"]=X["очков"] or {}; X["очков"][#X["очков"]+1]=3001
-F[3002]={"^(%-?[%d,%.]+)%-й уровень %((%-?[%d,%.]+)%)$",{"Level ",1," (",2,")"}}
-X["уровень"]=X["уровень"] or {}; X["уровень"][#X["уровень"]+1]=3002
-F[3003]={"^(.-) %((%-?[%d,%.]+) ед%. порчи%)$",{1," (",2," Corruption)"}}
-X["порчи"]=X["порчи"] or {}; X["порчи"][#X["порчи"]+1]=3003
-F[3004]={"^(.-) %((%-?[%d,%.]+)%-й уровень%)$",{1," (Rank ",2,")"},{1," Rank ",2}}
-X["уровень"]=X["уровень"] or {}; X["уровень"][#X["уровень"]+1]=3004
-F[3005]={"^(.-) %((.-), (.-)%-й сезон%)$",{1," (",2," Season ",3,")"}}
-X["сезон"]=X["сезон"] or {}; X["сезон"][#X["сезон"]+1]=3005
-F[3006]={"^(.-) %(слабый удар%)$",{1," (Weak)"}}
-X["слабый"]=X["слабый"] or {}; X["слабый"][#X["слабый"]+1]=3006
-F[3007]={"^(.-) %- завершено (%-?[%d,%.]+)%%$",{1," - ",2,"%"," Complete"}}
-X["завершено"]=X["завершено"] or {}; X["завершено"][#X["завершено"]+1]=3007
-F[3008]={"^(.-) вас ненавидят%.$",{"You are now Hated with ",1,"."}}
-X["ненавидят"]=X["ненавидят"] or {}; X["ненавидят"][#X["ненавидят"]+1]=3008
-F[3009]={"^(.-) ед%. энергии ци$",{1," Chi"}}
-X["энергии"]=X["энергии"] or {}; X["энергии"][#X["энергии"]+1]=3009
-F[3010]={"^(.-) кладет на счет (.-)$",{1," deposited ",2}}
-X["кладет"]=X["кладет"] or {}; X["кладет"][#X["кладет"]+1]=3010
-F[3011]={"^(.-) не модерируется$",{1," is not moderated"}}
-X["модерируется"]=X["модерируется"] or {}; X["модерируется"][#X["модерируется"]+1]=3011
-F[3012]={"^(.-) нейтрализует (.-)%.$",{1," knocks out ",2,"."}}
-X["нейтрализует"]=X["нейтрализует"] or {}; X["нейтрализует"][#X["нейтрализует"]+1]=3012
-F[3013]={"^(.-) рун[аы]- смерти$",{1," Death"}}
-X["смерти"]=X["смерти"] or {}; X["смерти"][#X["смерти"]+1]=3013
-F[3014]={"^(.-) – конфигурация:$",{1," Config:"}}
-X["конфигурация"]=X["конфигурация"] or {}; X["конфигурация"][#X["конфигурация"]+1]=3014
-F[3015]={"^(.-), (.-)|nПеренос на: (.-)$",{1,", ",2,"|nTransfer to: ",3}}
-X["Перенос"]=X["Перенос"] or {}; X["Перенос"][#X["Перенос"]+1]=3015
-F[3016]={"^(.-): (.-), (.-) (.-)%-го уровня$",{1,", ",4," ",2," ",3}}
-X["уровня"]=X["уровня"] or {}; X["уровня"][#X["уровня"]+1]=3016
-F[3017]={"^(.-): без сортировки$",{1,", Not Sorted"}}
-X["сортировки"]=X["сортировки"] or {}; X["сортировки"][#X["сортировки"]+1]=3017
-F[3018]={"^|c(%x%x%x%x%x%x%x%x)(.-)|r (.-)%-го уровня$",{"Level ",3," |c",1,2,"|r"}}
-X["уровня"]=X["уровня"] or {}; X["уровня"][#X["уровня"]+1]=3018
-F[3019]={"^Боевой питомец: (.-)$",{"Battle Pet: ",1}}
-X["питомец"]=X["питомец"] or {}; X["питомец"][#X["питомец"]+1]=3019
-F[3020]={"^В приключении – (.-)$",{"On Adventure - ",1}}
-X["приключении"]=X["приключении"] or {}; X["приключении"][#X["приключении"]+1]=3020
-F[3021]={"^Ваша добыча: (.-)x(%-?[%d,%.]+)%.$",{"You receive loot: ",1,"x",2}}
-X["добыча"]=X["добыча"] or {}; X["добыча"][#X["добыча"]+1]=3021
-F[3022]={"^Восстановление: (.-)$",{"Recharging: ",1}}
-X["Восстановление"]=X["Восстановление"] or {}; X["Восстановление"][#X["Восстановление"]+1]=3022
-F[3023]={"^Время действия: (.-)$",{"Lasts ",1}}
-X["действия"]=X["действия"] or {}; X["действия"][#X["действия"]+1]=3023
-F[3024]={"^Время ожидания: (.-)$",{"Time In Queue: ",1},{"Time in Queue: ",1}}
-X["ожидания"]=X["ожидания"] or {}; X["ожидания"][#X["ожидания"]+1]=3024
-F[3025]={"^Вы отпускаете (.-)%.$",{"Your ",1," is dismissed."}}
-X["отпускаете"]=X["отпускаете"] or {}; X["отпускаете"][#X["отпускаете"]+1]=3025
-F[3026]={"^Вы создаете: (.-)x(%-?[%d,%.]+)%.$",{"You create: ",1,"x",2,"."}}
-X["создаете"]=X["создаете"] or {}; X["создаете"][#X["создаете"]+1]=3026
-F[3027]={"^Герой гильдии \"(.-)\"$",{"Champion of ",1}}
-X["гильдии"]=X["гильдии"] or {}; X["гильдии"][#X["гильдии"]+1]=3027
-F[3028]={"^Добыча с босса: (.-)$",{"Boss Drop: ",1}}
-X["Добыча"]=X["Добыча"] or {}; X["Добыча"][#X["Добыча"]+1]=3028
-F[3029]={"^Доставка через: (.-)$",{1," Until Delivery"}}
-X["Доставка"]=X["Доставка"] or {}; X["Доставка"][#X["Доставка"]+1]=3029
-F[3030]={"^Заказов готово: (%-?[%d,%.]+)$",{1," Ready for pickup"}}
-X["Заказов"]=X["Заказов"] or {}; X["Заказов"][#X["Заказов"]+1]=3030
-F[3031]={"^Заявка команды: (.-)$",{1," Team Petition"}}
-X["команды"]=X["команды"] or {}; X["команды"][#X["команды"]+1]=3031
-F[3032]={"^Каналы сервера (.-):$",{"Channels for server ",1,":"}}
-X["сервера"]=X["сервера"] or {}; X["сервера"][#X["сервера"]+1]=3032
-F[3033]={"^Мана: (.-) плюс (.-)/сек$",{1," Mana, plus ",2," per sec"}}
-X["Мана"]=X["Мана"] or {}; X["Мана"][#X["Мана"]+1]=3033
-F[3034]={"^Назначить сюда: (.-)$",{"Assign to ",1}}
-X["Назначить"]=X["Назначить"] or {}; X["Назначить"][#X["Назначить"]+1]=3034
-F[3035]={"^Не в канале \"(.-)\"%.$",{"Not on channel ",1,"."}}
-X["канале"]=X["канале"] or {}; X["канале"][#X["канале"]+1]=3035
-F[3036]={"^Новый лидер – (.-)%.$",{1," is now the Dungeon Guide."}}
-X["Новый"]=X["Новый"] or {}; X["Новый"][#X["Новый"]+1]=3036
-F[3037]={"^Отремонтирован: (.-)$",{"Repaired by ",1}}
-X["Отремонтирован"]=X["Отремонтирован"] or {}; X["Отремонтирован"][#X["Отремонтирован"]+1]=3037
-F[3038]={"^Пожаловаться на (.-)$",{"Report ",1}}
-X["Пожаловаться"]=X["Пожаловаться"] or {}; X["Пожаловаться"][#X["Пожаловаться"]+1]=3038
-F[3039]={"^Приглашения %((%-?[%d,%.]+)%)$",{"Pending Invites (",1,")"}}
-X["Приглашения"]=X["Приглашения"] or {}; X["Приглашения"][#X["Приглашения"]+1]=3039
-F[3040]={"^Распределение: (%-?[%d,%.]+)(.-) (%-?[%d,%.]+)(.-)$",{"Allocations: ",1,2," ",3,4}}
-X["Распределение"]=X["Распределение"] or {}; X["Распределение"][#X["Распределение"]+1]=3040
-F[3041]={"^Сила артефакта: (.-)$",{"Artifact Power ",1}}
-X["артефакта"]=X["артефакта"] or {}; X["артефакта"][#X["артефакта"]+1]=3041
-F[3042]={"^Следующий ранг: (.-)$",{"Next Rank: ",1}}
-X["Следующий"]=X["Следующий"] or {}; X["Следующий"][#X["Следующий"]+1]=3042
-F[3043]={"^Создать все %[(%-?[%d,%.]+)%]$",{"Create All [",1,"]"}}
-X["Создать"]=X["Создать"] or {}; X["Создать"][#X["Создать"]+1]=3043
-F[3044]={"^Создать команду (.-)$",{"Create ",1," Team"}}
+F[3001]={"^%[Сообщество: (.-)%]$",{"[Community: ",1,"]"}}
+X["Сообщество"]=X["Сообщество"] or {}; X["Сообщество"][#X["Сообщество"]+1]=3001
+F[3002]={"^(%-?[%d,%.]+) очк[ авеиостч]-$",{1," Honor"}}
+X["чести"]=X["чести"] or {}; X["чести"][#X["чести"]+1]=3002
+X["очков"]=X["очков"] or {}; X["очков"][#X["очков"]+1]=3002
+F[3003]={"^(%-?[%d,%.]+)%-й уровень %((%-?[%d,%.]+)%)$",{"Level ",1," (",2,")"}}
+X["уровень"]=X["уровень"] or {}; X["уровень"][#X["уровень"]+1]=3003
+F[3004]={"^(.-) %((%-?[%d,%.]+) ед%. порчи%)$",{1," (",2," Corruption)"}}
+X["порчи"]=X["порчи"] or {}; X["порчи"][#X["порчи"]+1]=3004
+F[3005]={"^(.-) %((%-?[%d,%.]+)%-й уровень%)$",{1," (Rank ",2,")"},{1," Rank ",2}}
+X["уровень"]=X["уровень"] or {}; X["уровень"][#X["уровень"]+1]=3005
+F[3006]={"^(.-) %((.-), (.-)%-й сезон%)$",{1," (",2," Season ",3,")"}}
+X["сезон"]=X["сезон"] or {}; X["сезон"][#X["сезон"]+1]=3006
+F[3007]={"^(.-) %(слабый удар%)$",{1," (Weak)"}}
+X["слабый"]=X["слабый"] or {}; X["слабый"][#X["слабый"]+1]=3007
+F[3008]={"^(.-) %- завершено (%-?[%d,%.]+)%%$",{1," - ",2,"%"," Complete"}}
+X["завершено"]=X["завершено"] or {}; X["завершено"][#X["завершено"]+1]=3008
+F[3009]={"^(.-) вас ненавидят%.$",{"You are now Hated with ",1,"."}}
+X["ненавидят"]=X["ненавидят"] or {}; X["ненавидят"][#X["ненавидят"]+1]=3009
+F[3010]={"^(.-) ед%. энергии ци$",{1," Chi"}}
+X["энергии"]=X["энергии"] or {}; X["энергии"][#X["энергии"]+1]=3010
+F[3011]={"^(.-) кладет на счет (.-)$",{1," deposited ",2}}
+X["кладет"]=X["кладет"] or {}; X["кладет"][#X["кладет"]+1]=3011
+F[3012]={"^(.-) не модерируется$",{1," is not moderated"}}
+X["модерируется"]=X["модерируется"] or {}; X["модерируется"][#X["модерируется"]+1]=3012
+F[3013]={"^(.-) нейтрализует (.-)%.$",{1," knocks out ",2,"."}}
+X["нейтрализует"]=X["нейтрализует"] or {}; X["нейтрализует"][#X["нейтрализует"]+1]=3013
+F[3014]={"^(.-) рун[аы]- смерти$",{1," Death"}}
+X["смерти"]=X["смерти"] or {}; X["смерти"][#X["смерти"]+1]=3014
+F[3015]={"^(.-) – конфигурация:$",{1," Config:"}}
+X["конфигурация"]=X["конфигурация"] or {}; X["конфигурация"][#X["конфигурация"]+1]=3015
+F[3016]={"^(.-), (.-)|nПеренос на: (.-)$",{1,", ",2,"|nTransfer to: ",3}}
+X["Перенос"]=X["Перенос"] or {}; X["Перенос"][#X["Перенос"]+1]=3016
+F[3017]={"^(.-): (.-), (.-) (.-)%-го уровня$",{1,", ",4," ",2," ",3}}
+X["уровня"]=X["уровня"] or {}; X["уровня"][#X["уровня"]+1]=3017
+F[3018]={"^(.-): без сортировки$",{1,", Not Sorted"}}
+X["сортировки"]=X["сортировки"] or {}; X["сортировки"][#X["сортировки"]+1]=3018
+F[3019]={"^|c(%x%x%x%x%x%x%x%x)(.-)|r (.-)%-го уровня$",{"Level ",3," |c",1,2,"|r"}}
+X["уровня"]=X["уровня"] or {}; X["уровня"][#X["уровня"]+1]=3019
+F[3020]={"^Боевой питомец: (.-)$",{"Battle Pet: ",1}}
+X["питомец"]=X["питомец"] or {}; X["питомец"][#X["питомец"]+1]=3020
+F[3021]={"^В приключении – (.-)$",{"On Adventure - ",1}}
+X["приключении"]=X["приключении"] or {}; X["приключении"][#X["приключении"]+1]=3021
+F[3022]={"^Ваша добыча: (.-)x(%-?[%d,%.]+)%.$",{"You receive loot: ",1,"x",2}}
+X["добыча"]=X["добыча"] or {}; X["добыча"][#X["добыча"]+1]=3022
+F[3023]={"^Восстановление: (.-)$",{"Recharging: ",1}}
+X["Восстановление"]=X["Восстановление"] or {}; X["Восстановление"][#X["Восстановление"]+1]=3023
+F[3024]={"^Время действия: (.-)$",{"Lasts ",1}}
+X["действия"]=X["действия"] or {}; X["действия"][#X["действия"]+1]=3024
+F[3025]={"^Время ожидания: (.-)$",{"Time In Queue: ",1},{"Time in Queue: ",1}}
+X["ожидания"]=X["ожидания"] or {}; X["ожидания"][#X["ожидания"]+1]=3025
+F[3026]={"^Вы отпускаете (.-)%.$",{"Your ",1," is dismissed."}}
+X["отпускаете"]=X["отпускаете"] or {}; X["отпускаете"][#X["отпускаете"]+1]=3026
+F[3027]={"^Вы создаете: (.-)x(%-?[%d,%.]+)%.$",{"You create: ",1,"x",2,"."}}
+X["создаете"]=X["создаете"] or {}; X["создаете"][#X["создаете"]+1]=3027
+F[3028]={"^Герой гильдии \"(.-)\"$",{"Champion of ",1}}
+X["гильдии"]=X["гильдии"] or {}; X["гильдии"][#X["гильдии"]+1]=3028
+F[3029]={"^Добыча с босса: (.-)$",{"Boss Drop: ",1}}
+X["Добыча"]=X["Добыча"] or {}; X["Добыча"][#X["Добыча"]+1]=3029
+F[3030]={"^Доставка через: (.-)$",{1," Until Delivery"}}
+X["Доставка"]=X["Доставка"] or {}; X["Доставка"][#X["Доставка"]+1]=3030
+F[3031]={"^Заказов готово: (%-?[%d,%.]+)$",{1," Ready for pickup"}}
+X["Заказов"]=X["Заказов"] or {}; X["Заказов"][#X["Заказов"]+1]=3031
+F[3032]={"^Заявка команды: (.-)$",{1," Team Petition"}}
+X["команды"]=X["команды"] or {}; X["команды"][#X["команды"]+1]=3032
+F[3033]={"^Каналы сервера (.-):$",{"Channels for server ",1,":"}}
+X["сервера"]=X["сервера"] or {}; X["сервера"][#X["сервера"]+1]=3033
+F[3034]={"^Мана: (.-) плюс (.-)/сек$",{1," Mana, plus ",2," per sec"}}
+X["Мана"]=X["Мана"] or {}; X["Мана"][#X["Мана"]+1]=3034
+F[3035]={"^Назначить сюда: (.-)$",{"Assign to ",1}}
+X["Назначить"]=X["Назначить"] or {}; X["Назначить"][#X["Назначить"]+1]=3035
+F[3036]={"^Не в канале \"(.-)\"%.$",{"Not on channel ",1,"."}}
+X["канале"]=X["канале"] or {}; X["канале"][#X["канале"]+1]=3036
+F[3037]={"^Новый лидер – (.-)%.$",{1," is now the Dungeon Guide."}}
+X["Новый"]=X["Новый"] or {}; X["Новый"][#X["Новый"]+1]=3037
+F[3038]={"^Отремонтирован: (.-)$",{"Repaired by ",1}}
+X["Отремонтирован"]=X["Отремонтирован"] or {}; X["Отремонтирован"][#X["Отремонтирован"]+1]=3038
+F[3039]={"^Пожаловаться на (.-)$",{"Report ",1}}
+X["Пожаловаться"]=X["Пожаловаться"] or {}; X["Пожаловаться"][#X["Пожаловаться"]+1]=3039
+F[3040]={"^Приглашения %((%-?[%d,%.]+)%)$",{"Pending Invites (",1,")"}}
+X["Приглашения"]=X["Приглашения"] or {}; X["Приглашения"][#X["Приглашения"]+1]=3040
+F[3041]={"^Распределение: (%-?[%d,%.]+)(.-) (%-?[%d,%.]+)(.-)$",{"Allocations: ",1,2," ",3,4}}
+X["Распределение"]=X["Распределение"] or {}; X["Распределение"][#X["Распределение"]+1]=3041
+F[3042]={"^Сила артефакта: (.-)$",{"Artifact Power ",1}}
+X["артефакта"]=X["артефакта"] or {}; X["артефакта"][#X["артефакта"]+1]=3042
+F[3043]={"^Следующий ранг: (.-)$",{"Next Rank: ",1}}
+X["Следующий"]=X["Следующий"] or {}; X["Следующий"][#X["Следующий"]+1]=3043
+F[3044]={"^Создать все %[(%-?[%d,%.]+)%]$",{"Create All [",1,"]"}}
 X["Создать"]=X["Создать"] or {}; X["Создать"][#X["Создать"]+1]=3044
-F[3045]={"^Соло%-суматоха: (.-)$",{"Solo Shuffle: ",1}}
-X["суматоха"]=X["суматоха"] or {}; X["суматоха"][#X["суматоха"]+1]=3045
-F[3046]={"^Список друзей: (%-?[%d,%.]+)/(%-?[%d,%.]+)$",{"Friends List ",1,"/",2}}
-X["Список"]=X["Список"] or {}; X["Список"][#X["Список"]+1]=3046
-F[3047]={"^Статей: (%-?[%d,%.]+) %- (%-?[%d,%.]+) из (%-?[%d,%.]+)$",{1," - ",2," of ",3," articles"}}
-X["Статей"]=X["Статей"] or {}; X["Статей"][#X["Статей"]+1]=3047
-F[3048]={"^Требуется (.-) мин%.$",{1," min required"}}
-X["Требуется"]=X["Требуется"] or {}; X["Требуется"][#X["Требуется"]+1]=3048
-F[3049]={"^Требуется (.-) сек%.$",{1," sec required"}}
+F[3045]={"^Создать команду (.-)$",{"Create ",1," Team"}}
+X["Создать"]=X["Создать"] or {}; X["Создать"][#X["Создать"]+1]=3045
+F[3046]={"^Соло%-суматоха: (.-)$",{"Solo Shuffle: ",1}}
+X["суматоха"]=X["суматоха"] or {}; X["суматоха"][#X["суматоха"]+1]=3046
+F[3047]={"^Список друзей: (%-?[%d,%.]+)/(%-?[%d,%.]+)$",{"Friends List ",1,"/",2}}
+X["Список"]=X["Список"] or {}; X["Список"][#X["Список"]+1]=3047
+F[3048]={"^Статей: (%-?[%d,%.]+) %- (%-?[%d,%.]+) из (%-?[%d,%.]+)$",{1," - ",2," of ",3," articles"}}
+X["Статей"]=X["Статей"] or {}; X["Статей"][#X["Статей"]+1]=3048
+F[3049]={"^Требуется (.-) мин%.$",{1," min required"}}
 X["Требуется"]=X["Требуется"] or {}; X["Требуется"][#X["Требуется"]+1]=3049
-F[3050]={"^Требуется 100%% (.-)$",{"Uses 100% ",1}}
+F[3050]={"^Требуется (.-) сек%.$",{1," sec required"}}
 X["Требуется"]=X["Требуется"] or {}; X["Требуется"][#X["Требуется"]+1]=3050
-F[3051]={"^Требуется: (.-) %((%-?[%d,%.]+)%)$",{"Requires ",1," (",2,")"},{"Requires ",2," ",1}}
+F[3051]={"^Требуется 100%% (.-)$",{"Uses 100% ",1}}
 X["Требуется"]=X["Требуется"] or {}; X["Требуется"][#X["Требуется"]+1]=3051
-F[3052]={"^Труп (%-?[%d,%.]+)%-го уровня$",{"Level ",1," Corpse"}}
-X["уровня"]=X["уровня"] or {}; X["уровня"][#X["уровня"]+1]=3052
-F[3053]={"^Убито игроков: (%-?[%d,%.]+)/(%-?[%d,%.]+)$",{"Players slain: ",1,"/",2}}
-X["игроков"]=X["игроков"] or {}; X["игроков"][#X["игроков"]+1]=3053
-F[3054]={"^Усиление: (.-) сек%.$",{1," sec empower"}}
-X["Усиление"]=X["Усиление"] or {}; X["Усиление"][#X["Усиление"]+1]=3054
-F[3055]={"^Цель применила: (.-)$",{"Target cast ",1}}
-X["применила"]=X["применила"] or {}; X["применила"][#X["применила"]+1]=3055
-F[3056]={"^Цель применяет: (.-)$",{"Target casting ",1}}
-X["применяет"]=X["применяет"] or {}; X["применяет"][#X["применяет"]+1]=3056
-F[3057]={"^\"(.-)\" (.-) наносит (.-) (.-)(.-)%.$",{2," ",1," hits ",3," for ",4,".",5},{3," suffers ",4," damage from ",2," ",1,".",5}}
-X["наносит"]=X["наносит"] or {}; X["наносит"][#X["наносит"]+1]=3057
-F[3058]={"^\"(.-)\" создает \"(.-)\"(.-)%.$",{1," creates a ",2,".",3}}
-X["создает"]=X["создает"] or {}; X["создает"][#X["создает"]+1]=3058
-F[3059]={"^%(Территория (.-)%)$",{"(",1," Territory)"}}
-X["Территория"]=X["Территория"] or {}; X["Территория"][#X["Территория"]+1]=3059
-F[3060]={"^%(Требуется: (.-)%)$",{"(Requires ",1,")"}}
-X["Требуется"]=X["Требуется"] or {}; X["Требуется"][#X["Требуется"]+1]=3060
-F[3061]={"^%(поглощено: (%-?[%d,%.]+)%)$",{" (",1," absorbed)"},{" (",1," resisted)"}}
-X["поглощено"]=X["поглощено"] or {}; X["поглощено"][#X["поглощено"]+1]=3061
-F[3062]={"^%+(%-?[%d,%.]+) к навыку \"(.-) \"$",{"+",1," ",2," Skill Points"}}
-X["навыку"]=X["навыку"] or {}; X["навыку"][#X["навыку"]+1]=3062
-F[3063]={"^%+(%-?[%d,%.]+) к опыту дома$",{"House XP increased by ",1}}
-X["опыту"]=X["опыту"] or {}; X["опыту"][#X["опыту"]+1]=3063
-F[3064]={"^%+(.-) ед%. азерита$",{"+",1," Azerite Collected"}}
-X["азерита"]=X["азерита"] or {}; X["азерита"][#X["азерита"]+1]=3064
-F[3065]={"^%+(.-) к интеллекту$",{"Intellect +",1},{"+",1," Intellect"}}
-X["интеллекту"]=X["интеллекту"] or {}; X["интеллекту"][#X["интеллекту"]+1]=3065
-F[3066]={"^%+(.-) к силе атаки$",{"+",1," Attack Power"}}
-X["атаки"]=X["атаки"] or {}; X["атаки"][#X["атаки"]+1]=3066
-F[3067]={"^(%-?[%d,%.]+) кандидат[аво]-$",{1," |4Pending Applicant:Pending Applicants;"}}
-X["кандидат"]=X["кандидат"] or {}; X["кандидат"][#X["кандидат"]+1]=3067
-X["кандидата"]=X["кандидата"] or {}; X["кандидата"][#X["кандидата"]+1]=3067
-X["кандидатов"]=X["кандидатов"] or {}; X["кандидатов"][#X["кандидатов"]+1]=3067
-F[3068]={"^(%-?[%d,%.]+) очк[ авеноры]-$",{1," Arena Points"}}
-X["арены"]=X["арены"] or {}; X["арены"][#X["арены"]+1]=3068
-X["очков"]=X["очков"] or {}; X["очков"][#X["очков"]+1]=3068
-F[3069]={"^(%-?[%d,%.]+) персонаж[аей]-$",{1," |4character:characters;"}}
-X["персонаж"]=X["персонаж"] or {}; X["персонаж"][#X["персонаж"]+1]=3069
-X["персонажа"]=X["персонажа"] or {}; X["персонажа"][#X["персонажа"]+1]=3069
-X["персонажей"]=X["персонажей"] or {}; X["персонажей"][#X["персонажей"]+1]=3069
-F[3070]={"^(%-?[%d,%.]+) продав[авеоц]-$",{1," Sellers"}}
-X["продавец"]=X["продавец"] or {}; X["продавец"][#X["продавец"]+1]=3070
-X["продавца"]=X["продавца"] or {}; X["продавца"][#X["продавца"]+1]=3070
-X["продавцов"]=X["продавцов"] or {}; X["продавцов"][#X["продавцов"]+1]=3070
-F[3071]={"^(%-?[%d,%.]+) серебра, (%-?[%d,%.]+) меди$",{1," Silver, ",2," Copper"}}
-X["серебра"]=X["серебра"] or {}; X["серебра"][#X["серебра"]+1]=3071
-F[3072]={"^(%-?[%d,%.]+) участник[аво]-$",{1," members"},{1," |4Member:Members;"}}
-X["участник"]=X["участник"] or {}; X["участник"][#X["участник"]+1]=3072
-X["участника"]=X["участника"] or {}; X["участника"][#X["участника"]+1]=3072
-X["участников"]=X["участников"] or {}; X["участников"][#X["участников"]+1]=3072
-F[3073]={"^(.-) %((%-?[%d,%.]+) [дейнья]+%)$",{1," (",2," |4day:days;)"}}
-X["день"]=X["день"] or {}; X["день"][#X["день"]+1]=3073
-X["дня"]=X["дня"] or {}; X["дня"][#X["дня"]+1]=3073
-X["дней"]=X["дней"] or {}; X["дней"][#X["дней"]+1]=3073
-F[3074]={"^(.-) %((%-?[%d,%.]+) час[аво]-%)$",{1," (",2," |4hour:hours;)"}}
-X["час"]=X["час"] or {}; X["час"][#X["час"]+1]=3074
-X["часа"]=X["часа"] or {}; X["часа"][#X["часа"]+1]=3074
-X["часов"]=X["часов"] or {}; X["часов"][#X["часов"]+1]=3074
-F[3075]={"^(.-) %(Верность: (%-?[%d,%.]+)%)$",{1," (Loyalty: ",2,")"}}
-X["Верность"]=X["Верность"] or {}; X["Верность"][#X["Верность"]+1]=3075
-F[3076]={"^(.-) %(за работой%)$",{1," (Working)"}}
-X["работой"]=X["работой"] or {}; X["работой"][#X["работой"]+1]=3076
-F[3077]={"^(.-) %(зарядов ­ (%-?[%d,%.]+)%)$",{1," (",2," charges)"}}
-X["зарядов"]=X["зарядов"] or {}; X["зарядов"][#X["зарядов"]+1]=3077
-F[3078]={"^(.-) %(труп врага%)$",{"dead enemy ",1}}
-X["врага"]=X["врага"] or {}; X["врага"][#X["врага"]+1]=3078
-F[3079]={"^(.-) (.-) попадает в (.-)%.$",{3," trapped ",1," ",2,"."}}
-X["попадает"]=X["попадает"] or {}; X["попадает"][#X["попадает"]+1]=3079
-F[3080]={"^(.-) обновится в (.-)%.$",{1," resets at ",2,"."}}
-X["обновится"]=X["обновится"] or {}; X["обновится"][#X["обновится"]+1]=3080
-F[3081]={"^(.-) прекращается%.$",{1," is no longer the weather."}}
-X["прекращается"]=X["прекращается"] or {}; X["прекращается"][#X["прекращается"]+1]=3081
-F[3082]={"^(.-) рассеивается%.$",{1," dissipates."}}
-X["рассеивается"]=X["рассеивается"] or {}; X["рассеивается"][#X["рассеивается"]+1]=3082
-F[3083]={"^(.-) рун[аы]- крови$",{1," Blood"}}
-X["крови"]=X["крови"] or {}; X["крови"][#X["крови"]+1]=3083
-F[3084]={"^(.-) сдает предмет (.-)$",{1," deposited ",2}}
-X["предмет"]=X["предмет"] or {}; X["предмет"][#X["предмет"]+1]=3084
-F[3085]={"^(.-) шепчет вам:\\32$",{1," whispers:\\32"}}
-X["шепчет"]=X["шепчет"] or {}; X["шепчет"][#X["шепчет"]+1]=3085
-F[3086]={"^(.-) – враждебность$",{1," - Enemy"}}
-X["враждебность"]=X["враждебность"] or {}; X["враждебность"][#X["враждебность"]+1]=3086
-F[3087]={"^(.-): в наличии (.-)/(.-)%.$",{"You have ",2,"/",3," ",1,"."}}
-X["наличии"]=X["наличии"] or {}; X["наличии"][#X["наличии"]+1]=3087
-F[3088]={"^(.-): выбор отменен$",{1,", Unchecked"}}
-X["отменен"]=X["отменен"] or {}; X["отменен"][#X["отменен"]+1]=3088
-F[3089]={"^([%+%-])(.-) к духу$",{1,2," Spirit"}}
-X["духу"]=X["духу"] or {}; X["духу"][#X["духу"]+1]=3089
-F[3090]={"^([%+%-])(.-) к мане$",{1,2," Mana"}}
-X["мане"]=X["мане"] or {}; X["мане"][#X["мане"]+1]=3090
-F[3091]={"^([%+%-])(.-) к силе$",{1,2," Strength"}}
-X["силе"]=X["силе"] or {}; X["силе"][#X["силе"]+1]=3091
-F[3092]={"^<(.-)> рассеивается$",{"<",1,"> fades"}}
-X["рассеивается"]=X["рассеивается"] or {}; X["рассеивается"][#X["рассеивается"]+1]=3092
-F[3093]={"^ID заклинания: (%-?[%d,%.]+)$",{"Spell ID: ",1}}
-X["заклинания"]=X["заклинания"] or {}; X["заклинания"][#X["заклинания"]+1]=3093
-F[3094]={"^ID подземелья: (%-?[%d,%.]+)$",{"Instance ID: ",1}}
-X["подземелья"]=X["подземелья"] or {}; X["подземелья"][#X["подземелья"]+1]=3094
-F[3095]={"^|cffffd200Имя: (.-)$",{"|cffffd200Name: ",1}}
-X["Имя"]=X["Имя"] or {}; X["Имя"][#X["Имя"]+1]=3095
-F[3096]={"^Боевой питомец (.-)$",{"Battle Pet   ",1}}
-X["питомец"]=X["питомец"] or {}; X["питомец"][#X["питомец"]+1]=3096
-F[3097]={"^Большой %((%-?[%d,%.]+) МБ%)$",{"Large (",1,"MB)"}}
-X["Большой"]=X["Большой"] or {}; X["Большой"][#X["Большой"]+1]=3097
-F[3098]={"^Ваша добыча: (.-)%.$",{"You receive loot: ",1},{"You loot ",1}}
-X["добыча"]=X["добыча"] or {}; X["добыча"][#X["добыча"]+1]=3098
-F[3099]={"^Всего игроков: (%-?[%d,%.]+)$",{1," |4player:players; total"}}
-X["игроков"]=X["игроков"] or {}; X["игроков"][#X["игроков"]+1]=3099
-F[3100]={"^Вы создаете: (.-)%.$",{"You create: ",1,"."},{"You create ",1,"."}}
-X["создаете"]=X["создаете"] or {}; X["создаете"][#X["создаете"]+1]=3100
-F[3101]={"^Вы шепчете (.-):\\32$",{"To ",1,":\\32"}}
-X["шепчете"]=X["шепчете"] or {}; X["шепчете"][#X["шепчете"]+1]=3101
-F[3102]={"^Вы экономите (%-?[%d,%.]+)%%$",{"You save ",1,"%"}}
-X["экономите"]=X["экономите"] or {}; X["экономите"][#X["экономите"]+1]=3102
-F[3103]={"^Вырезание рун: (.-)$",{"Runecarve on: ",1}}
-X["Вырезание"]=X["Вырезание"] or {}; X["Вырезание"][#X["Вырезание"]+1]=3103
-F[3104]={"^Глава гильдии: (.-)$",{"Guild Master: ",1}}
-X["гильдии"]=X["гильдии"] or {}; X["гильдии"][#X["гильдии"]+1]=3104
-F[3105]={"^Дает свойство: (.-)$",{"Provides the following property: ",1}}
-X["свойство"]=X["свойство"] or {}; X["свойство"][#X["свойство"]+1]=3105
-F[3106]={"^Игроков %((.-)%) x (%-?[%d,%.]+)$",{1," Players x ",2}}
-X["Игроков"]=X["Игроков"] or {}; X["Игроков"][#X["Игроков"]+1]=3106
-F[3107]={"^Использовать \"(.-)\"$",{"Use ",1}}
-X["Использовать"]=X["Использовать"] or {}; X["Использовать"][#X["Использовать"]+1]=3107
-F[3108]={"^Лимит комнат: (%-?[%d,%.]+)/(%-?[%d,%.]+)$",{"Room Limit: ",1,"/",2}}
-X["комнат"]=X["комнат"] or {}; X["комнат"][#X["комнат"]+1]=3108
-F[3109]={"^Недостаточно (.-)%.$",{"Not enough ",1,"."}}
-X["Недостаточно"]=X["Недостаточно"] or {}; X["Недостаточно"][#X["Недостаточно"]+1]=3109
-F[3110]={"^Новый рейтинг: (.-)$",{"New Rating: ",1}}
-X["рейтинг"]=X["рейтинг"] or {}; X["рейтинг"][#X["рейтинг"]+1]=3110
-F[3111]={"^Осталось (%-?[%d,%.]+) сек%.$",{1," sec left"}}
-X["Осталось"]=X["Осталось"] or {}; X["Осталось"][#X["Осталось"]+1]=3111
-F[3112]={"^Отмена заказа: (.-)$",{"Order Canceled: ",1}}
-X["Отмена"]=X["Отмена"] or {}; X["Отмена"][#X["Отмена"]+1]=3112
-F[3113]={"^Очки обучения: (.-)$",{"Training Points: ",1},{1," TP"}}
-X["обучения"]=X["обучения"] or {}; X["обучения"][#X["обучения"]+1]=3113
-F[3114]={"^Очки талантов: (.-)$",{"Unspent Talents: ",1}}
-X["талантов"]=X["талантов"] or {}; X["талантов"][#X["талантов"]+1]=3114
-F[3115]={"^Переделывание: (.-)$",{"Recraft: ",1}}
-X["Переделывание"]=X["Переделывание"] or {}; X["Переделывание"][#X["Переделывание"]+1]=3115
-F[3116]={"^Поглощение %((.-)%)$",{"Absorb (",1,")"}}
-X["Поглощение"]=X["Поглощение"] or {}; X["Поглощение"][#X["Поглощение"]+1]=3116
-F[3117]={"^Пригласить в \"(.-)\"$",{"Invite to ",1}}
-X["Пригласить"]=X["Пригласить"] or {}; X["Пригласить"][#X["Пригласить"]+1]=3117
-F[3118]={"^Продукт готов: (.-)$",{"Your ",1," is Ready!"}}
-X["Продукт"]=X["Продукт"] or {}; X["Продукт"][#X["Продукт"]+1]=3118
-F[3119]={"^Размер шрифта: (%-?[%d,%.]+)$",{1," pt"}}
-X["Размер"]=X["Размер"] or {}; X["Размер"][#X["Размер"]+1]=3119
-F[3120]={"^Ранее изучено: (.-)$",{"Learned early: ",1}}
-X["изучено"]=X["изучено"] or {}; X["изучено"][#X["изучено"]+1]=3120
-F[3121]={"^Рекомендуется: (%-?[%d,%.]+)$",{1," recommended"}}
-X["Рекомендуется"]=X["Рекомендуется"] or {}; X["Рекомендуется"][#X["Рекомендуется"]+1]=3121
-F[3122]={"^Сообщение дня: (.-)$",{"MotD: ",1}}
-X["Сообщение"]=X["Сообщение"] or {}; X["Сообщение"][#X["Сообщение"]+1]=3122
-F[3123]={"^Срок действия: (.-)$",{"Expires in ",1}}
-X["действия"]=X["действия"] or {}; X["действия"][#X["действия"]+1]=3123
-F[3124]={"^Убито боссов: (%-?[%d,%.]+)/(%-?[%d,%.]+)$",{1,"/",2," Bosses Defeated"}}
-X["боссов"]=X["боссов"] or {}; X["боссов"][#X["боссов"]+1]=3124
-F[3125]={"^Уникальный %((%-?[%d,%.]+)%)$",{"Unique (",1,")"}}
-X["Уникальный"]=X["Уникальный"] or {}; X["Уникальный"][#X["Уникальный"]+1]=3125
-F[3126]={"^Уровень чести: (%-?[%d,%.]+)$",{"Honor Level: ",1}}
-X["Уровень"]=X["Уровень"] or {}; X["Уровень"][#X["Уровень"]+1]=3126
-F[3127]={"^– действует до (.-)$",{"- Expires on ",1}}
-X["действует"]=X["действует"] or {}; X["действует"][#X["действует"]+1]=3127
-F[3128]={"^%(Временная%) (.-)$",{"(Temporary) ",1}}
-X["Временная"]=X["Временная"] or {}; X["Временная"][#X["Временная"]+1]=3128
-F[3129]={"^%(надетых – (%-?[%d,%.]+)%)$",{"(Equipped ",1,")"}}
-X["надетых"]=X["надетых"] or {}; X["надетых"][#X["надетых"]+1]=3129
-F[3130]={"^%(показано: (%-?[%d,%.]+)%)$",{"(",1," displayed)"}}
-X["показано"]=X["показано"] or {}; X["показано"][#X["показано"]+1]=3130
-F[3131]={"^%+ (.-) ед%. урона$",{"+ ",1," Damage"}}
-X["урона"]=X["урона"] or {}; X["урона"][#X["урона"]+1]=3131
-F[3132]={"^%[Вступить: (.-)%]$",{"[Join: ",1,"]"}}
-X["Вступить"]=X["Вступить"] or {}; X["Вступить"][#X["Вступить"]+1]=3132
-F[3133]={"^(%-?[%d,%.]+) золот[аехыя]-$",{1," Gold"}}
-X["золотая"]=X["золотая"] or {}; X["золотая"][#X["золотая"]+1]=3133
-X["золотые"]=X["золотые"] or {}; X["золотые"][#X["золотые"]+1]=3133
-X["золотых"]=X["золотых"] or {}; X["золотых"][#X["золотых"]+1]=3133
-F[3134]={"^(%-?[%d,%.]+) подпис[еийь]-$",{1," |4signature:signatures;"}}
-X["подпись"]=X["подпись"] or {}; X["подпись"][#X["подпись"]+1]=3134
-X["подписи"]=X["подписи"] or {}; X["подписи"][#X["подписи"]+1]=3134
-X["подписей"]=X["подписей"] or {}; X["подписей"][#X["подписей"]+1]=3134
-F[3135]={"^(%-?[%d,%.]+) пол[ейя]- боя$",{1," battlegrounds"}}
-X["боя"]=X["боя"] or {}; X["боя"][#X["боя"]+1]=3135
-F[3136]={"^(%-?[%d,%.]+) предмет[аво]-$",{1," |4Item:Items;"}}
-X["предмет"]=X["предмет"] or {}; X["предмет"][#X["предмет"]+1]=3136
-X["предмета"]=X["предмета"] or {}; X["предмета"][#X["предмета"]+1]=3136
-X["предметов"]=X["предметов"] or {}; X["предметов"][#X["предметов"]+1]=3136
-F[3137]={"^(%-?[%d,%.]+) уров[ейнья]-:$",{1," |4Rank:Ranks;:"}}
-X["уровень"]=X["уровень"] or {}; X["уровень"][#X["уровень"]+1]=3137
-X["уровня"]=X["уровня"] or {}; X["уровня"][#X["уровня"]+1]=3137
-X["уровней"]=X["уровней"] or {}; X["уровней"][#X["уровней"]+1]=3137
-F[3138]={"^(%-?[%d,%.]+)/(%-?[%d,%.]+) ед%. азерита$",{1,"/",2," Azerite"}}
-X["азерита"]=X["азерита"] or {}; X["азерита"][#X["азерита"]+1]=3138
-F[3139]={"^(.-) %(Модератор%)$",{1," (Moderator)"}}
-X["Модератор"]=X["Модератор"] or {}; X["Модератор"][#X["Модератор"]+1]=3139
-F[3140]={"^(.-) %(покрашено%)$",{1," (Dyed)"}}
-X["покрашено"]=X["покрашено"] or {}; X["покрашено"][#X["покрашено"]+1]=3140
-F[3141]={"^(.-) %(провалено%)$",{1," - (Failed)"}}
-X["провалено"]=X["провалено"] or {}; X["провалено"][#X["провалено"]+1]=3141
-F[3142]={"^(.-) вас уважают%.$",{"You are now Honored with ",1,"."}}
-X["уважают"]=X["уважают"] or {}; X["уважают"][#X["уважают"]+1]=3142
-F[3143]={"^(.-) воскрешает (.-)(.-)%.$",{1," resurrects ",2,".",3}}
-X["воскрешает"]=X["воскрешает"] or {}; X["воскрешает"][#X["воскрешает"]+1]=3143
-F[3144]={"^(.-) ед%. сущности$",{1," Essence"}}
-X["сущности"]=X["сущности"] or {}; X["сущности"][#X["сущности"]+1]=3144
-F[3145]={"^(.-) за эту неделю$",{1," This Week"}}
-X["неделю"]=X["неделю"] or {}; X["неделю"][#X["неделю"]+1]=3145
-F[3146]={"^(.-) не до этого%.$",{1," is busy."}}
-X["этого"]=X["этого"] or {}; X["этого"][#X["этого"]+1]=3146
-F[3147]={"^(.-) нет в живых%.$",{1," is dead."}}
-X["живых"]=X["живых"] or {}; X["живых"][#X["живых"]+1]=3147
-F[3148]={"^(.-) приглашает (.-)%.$",{1," invites ",2}}
-X["приглашает"]=X["приглашает"] or {}; X["приглашает"][#X["приглашает"]+1]=3148
-F[3149]={"^(.-) рун[аы]- льда$",{1," Frost"}}
-X["льда"]=X["льда"] or {}; X["льда"][#X["льда"]+1]=3149
-F[3150]={"^(.-) убивает вас%.$",{1," has slain you."}}
-X["убивает"]=X["убивает"] or {}; X["убивает"][#X["убивает"]+1]=3150
-F[3151]={"^(.-) уже ждет вас!$",{"Your ",1," is ready!"}}
-X["ждет"]=X["ждет"] or {}; X["ждет"][#X["ждет"]+1]=3151
-F[3152]={"^(.-)(.-): (.-)(%-?[%d,%.]+) очк[аво]-|r$",{1,2,": ",3,4," points|r"}}
-X["очко"]=X["очко"] or {}; X["очко"][#X["очко"]+1]=3152
-X["очка"]=X["очка"] or {}; X["очка"][#X["очка"]+1]=3152
-X["очков"]=X["очков"] or {}; X["очков"][#X["очков"]+1]=3152
-F[3153]={"^(.-), (.-) (%-?[%d,%.]+)%-го уровня$",{1,", ",3," ",2}}
-X["уровня"]=X["уровня"] or {}; X["уровня"][#X["уровня"]+1]=3153
-F[3154]={"^(.-), (.-) (.-)%-го уровня$",{1," - Level ",3," ",2}}
+F[3052]={"^Требуется: (.-) %((%-?[%d,%.]+)%)$",{"Requires ",1," (",2,")"},{"Requires ",2," ",1}}
+X["Требуется"]=X["Требуется"] or {}; X["Требуется"][#X["Требуется"]+1]=3052
+F[3053]={"^Труп (%-?[%d,%.]+)%-го уровня$",{"Level ",1," Corpse"}}
+X["уровня"]=X["уровня"] or {}; X["уровня"][#X["уровня"]+1]=3053
+F[3054]={"^Убито игроков: (%-?[%d,%.]+)/(%-?[%d,%.]+)$",{"Players slain: ",1,"/",2}}
+X["игроков"]=X["игроков"] or {}; X["игроков"][#X["игроков"]+1]=3054
+F[3055]={"^Усиление: (.-) сек%.$",{1," sec empower"}}
+X["Усиление"]=X["Усиление"] or {}; X["Усиление"][#X["Усиление"]+1]=3055
+F[3056]={"^Цель применила: (.-)$",{"Target cast ",1}}
+X["применила"]=X["применила"] or {}; X["применила"][#X["применила"]+1]=3056
+F[3057]={"^Цель применяет: (.-)$",{"Target casting ",1}}
+X["применяет"]=X["применяет"] or {}; X["применяет"][#X["применяет"]+1]=3057
+F[3058]={"^\"(.-)\" (.-) наносит (.-) (.-)(.-)%.$",{2," ",1," hits ",3," for ",4,".",5},{3," suffers ",4," damage from ",2," ",1,".",5}}
+X["наносит"]=X["наносит"] or {}; X["наносит"][#X["наносит"]+1]=3058
+F[3059]={"^\"(.-)\" создает \"(.-)\"(.-)%.$",{1," creates a ",2,".",3}}
+X["создает"]=X["создает"] or {}; X["создает"][#X["создает"]+1]=3059
+F[3060]={"^%(Территория (.-)%)$",{"(",1," Territory)"}}
+X["Территория"]=X["Территория"] or {}; X["Территория"][#X["Территория"]+1]=3060
+F[3061]={"^%(Требуется: (.-)%)$",{"(Requires ",1,")"}}
+X["Требуется"]=X["Требуется"] or {}; X["Требуется"][#X["Требуется"]+1]=3061
+F[3062]={"^%(поглощено: (%-?[%d,%.]+)%)$",{" (",1," absorbed)"},{" (",1," resisted)"}}
+X["поглощено"]=X["поглощено"] or {}; X["поглощено"][#X["поглощено"]+1]=3062
+F[3063]={"^%+(%-?[%d,%.]+) к навыку \"(.-) \"$",{"+",1," ",2," Skill Points"}}
+X["навыку"]=X["навыку"] or {}; X["навыку"][#X["навыку"]+1]=3063
+F[3064]={"^%+(%-?[%d,%.]+) к опыту дома$",{"House XP increased by ",1}}
+X["опыту"]=X["опыту"] or {}; X["опыту"][#X["опыту"]+1]=3064
+F[3065]={"^%+(.-) ед%. азерита$",{"+",1," Azerite Collected"}}
+X["азерита"]=X["азерита"] or {}; X["азерита"][#X["азерита"]+1]=3065
+F[3066]={"^%+(.-) к интеллекту$",{"Intellect +",1},{"+",1," Intellect"}}
+X["интеллекту"]=X["интеллекту"] or {}; X["интеллекту"][#X["интеллекту"]+1]=3066
+F[3067]={"^%+(.-) к силе атаки$",{"+",1," Attack Power"}}
+X["атаки"]=X["атаки"] or {}; X["атаки"][#X["атаки"]+1]=3067
+F[3068]={"^(%-?[%d,%.]+) кандидат[аво]-$",{1," |4Pending Applicant:Pending Applicants;"}}
+X["кандидат"]=X["кандидат"] or {}; X["кандидат"][#X["кандидат"]+1]=3068
+X["кандидата"]=X["кандидата"] or {}; X["кандидата"][#X["кандидата"]+1]=3068
+X["кандидатов"]=X["кандидатов"] or {}; X["кандидатов"][#X["кандидатов"]+1]=3068
+F[3069]={"^(%-?[%d,%.]+) очк[ авеноры]-$",{1," Arena Points"}}
+X["арены"]=X["арены"] or {}; X["арены"][#X["арены"]+1]=3069
+X["очков"]=X["очков"] or {}; X["очков"][#X["очков"]+1]=3069
+F[3070]={"^(%-?[%d,%.]+) персонаж[аей]-$",{1," |4character:characters;"}}
+X["персонаж"]=X["персонаж"] or {}; X["персонаж"][#X["персонаж"]+1]=3070
+X["персонажа"]=X["персонажа"] or {}; X["персонажа"][#X["персонажа"]+1]=3070
+X["персонажей"]=X["персонажей"] or {}; X["персонажей"][#X["персонажей"]+1]=3070
+F[3071]={"^(%-?[%d,%.]+) продав[авеоц]-$",{1," Sellers"}}
+X["продавец"]=X["продавец"] or {}; X["продавец"][#X["продавец"]+1]=3071
+X["продавца"]=X["продавца"] or {}; X["продавца"][#X["продавца"]+1]=3071
+X["продавцов"]=X["продавцов"] or {}; X["продавцов"][#X["продавцов"]+1]=3071
+F[3072]={"^(%-?[%d,%.]+) серебра, (%-?[%d,%.]+) меди$",{1," Silver, ",2," Copper"}}
+X["серебра"]=X["серебра"] or {}; X["серебра"][#X["серебра"]+1]=3072
+F[3073]={"^(%-?[%d,%.]+) участник[аво]-$",{1," members"},{1," |4Member:Members;"}}
+X["участник"]=X["участник"] or {}; X["участник"][#X["участник"]+1]=3073
+X["участника"]=X["участника"] or {}; X["участника"][#X["участника"]+1]=3073
+X["участников"]=X["участников"] or {}; X["участников"][#X["участников"]+1]=3073
+F[3074]={"^(.-) %((%-?[%d,%.]+) [дейнья]+%)$",{1," (",2," |4day:days;)"}}
+X["день"]=X["день"] or {}; X["день"][#X["день"]+1]=3074
+X["дня"]=X["дня"] or {}; X["дня"][#X["дня"]+1]=3074
+X["дней"]=X["дней"] or {}; X["дней"][#X["дней"]+1]=3074
+F[3075]={"^(.-) %((%-?[%d,%.]+) час[аво]-%)$",{1," (",2," |4hour:hours;)"}}
+X["час"]=X["час"] or {}; X["час"][#X["час"]+1]=3075
+X["часа"]=X["часа"] or {}; X["часа"][#X["часа"]+1]=3075
+X["часов"]=X["часов"] or {}; X["часов"][#X["часов"]+1]=3075
+F[3076]={"^(.-) %(Верность: (%-?[%d,%.]+)%)$",{1," (Loyalty: ",2,")"}}
+X["Верность"]=X["Верность"] or {}; X["Верность"][#X["Верность"]+1]=3076
+F[3077]={"^(.-) %(за работой%)$",{1," (Working)"}}
+X["работой"]=X["работой"] or {}; X["работой"][#X["работой"]+1]=3077
+F[3078]={"^(.-) %(зарядов ­ (%-?[%d,%.]+)%)$",{1," (",2," charges)"}}
+X["зарядов"]=X["зарядов"] or {}; X["зарядов"][#X["зарядов"]+1]=3078
+F[3079]={"^(.-) %(труп врага%)$",{"dead enemy ",1}}
+X["врага"]=X["врага"] or {}; X["врага"][#X["врага"]+1]=3079
+F[3080]={"^(.-) (.-) попадает в (.-)%.$",{3," trapped ",1," ",2,"."}}
+X["попадает"]=X["попадает"] or {}; X["попадает"][#X["попадает"]+1]=3080
+F[3081]={"^(.-) обновится в (.-)%.$",{1," resets at ",2,"."}}
+X["обновится"]=X["обновится"] or {}; X["обновится"][#X["обновится"]+1]=3081
+F[3082]={"^(.-) прекращается%.$",{1," is no longer the weather."}}
+X["прекращается"]=X["прекращается"] or {}; X["прекращается"][#X["прекращается"]+1]=3082
+F[3083]={"^(.-) рассеивается%.$",{1," dissipates."}}
+X["рассеивается"]=X["рассеивается"] or {}; X["рассеивается"][#X["рассеивается"]+1]=3083
+F[3084]={"^(.-) рун[аы]- крови$",{1," Blood"}}
+X["крови"]=X["крови"] or {}; X["крови"][#X["крови"]+1]=3084
+F[3085]={"^(.-) сдает предмет (.-)$",{1," deposited ",2}}
+X["предмет"]=X["предмет"] or {}; X["предмет"][#X["предмет"]+1]=3085
+F[3086]={"^(.-) шепчет вам:\\32$",{1," whispers:\\32"}}
+X["шепчет"]=X["шепчет"] or {}; X["шепчет"][#X["шепчет"]+1]=3086
+F[3087]={"^(.-) – враждебность$",{1," - Enemy"}}
+X["враждебность"]=X["враждебность"] or {}; X["враждебность"][#X["враждебность"]+1]=3087
+F[3088]={"^(.-): в наличии (.-)/(.-)%.$",{"You have ",2,"/",3," ",1,"."}}
+X["наличии"]=X["наличии"] or {}; X["наличии"][#X["наличии"]+1]=3088
+F[3089]={"^(.-): выбор отменен$",{1,", Unchecked"}}
+X["отменен"]=X["отменен"] or {}; X["отменен"][#X["отменен"]+1]=3089
+F[3090]={"^([%+%-])(.-) к духу$",{1,2," Spirit"}}
+X["духу"]=X["духу"] or {}; X["духу"][#X["духу"]+1]=3090
+F[3091]={"^([%+%-])(.-) к мане$",{1,2," Mana"}}
+X["мане"]=X["мане"] or {}; X["мане"][#X["мане"]+1]=3091
+F[3092]={"^([%+%-])(.-) к силе$",{1,2," Strength"}}
+X["силе"]=X["силе"] or {}; X["силе"][#X["силе"]+1]=3092
+F[3093]={"^<(.-)> рассеивается$",{"<",1,"> fades"}}
+X["рассеивается"]=X["рассеивается"] or {}; X["рассеивается"][#X["рассеивается"]+1]=3093
+F[3094]={"^ID заклинания: (%-?[%d,%.]+)$",{"Spell ID: ",1}}
+X["заклинания"]=X["заклинания"] or {}; X["заклинания"][#X["заклинания"]+1]=3094
+F[3095]={"^ID подземелья: (%-?[%d,%.]+)$",{"Instance ID: ",1}}
+X["подземелья"]=X["подземелья"] or {}; X["подземелья"][#X["подземелья"]+1]=3095
+F[3096]={"^|cffffd200Имя: (.-)$",{"|cffffd200Name: ",1}}
+X["Имя"]=X["Имя"] or {}; X["Имя"][#X["Имя"]+1]=3096
+F[3097]={"^Боевой питомец (.-)$",{"Battle Pet   ",1}}
+X["питомец"]=X["питомец"] or {}; X["питомец"][#X["питомец"]+1]=3097
+F[3098]={"^Большой %((%-?[%d,%.]+) МБ%)$",{"Large (",1,"MB)"}}
+X["Большой"]=X["Большой"] or {}; X["Большой"][#X["Большой"]+1]=3098
+F[3099]={"^Ваша добыча: (.-)%.$",{"You receive loot: ",1},{"You loot ",1}}
+X["добыча"]=X["добыча"] or {}; X["добыча"][#X["добыча"]+1]=3099
+F[3100]={"^Всего игроков: (%-?[%d,%.]+)$",{1," |4player:players; total"}}
+X["игроков"]=X["игроков"] or {}; X["игроков"][#X["игроков"]+1]=3100
+F[3101]={"^Вы создаете: (.-)%.$",{"You create: ",1,"."},{"You create ",1,"."}}
+X["создаете"]=X["создаете"] or {}; X["создаете"][#X["создаете"]+1]=3101
+F[3102]={"^Вы шепчете (.-):\\32$",{"To ",1,":\\32"}}
+X["шепчете"]=X["шепчете"] or {}; X["шепчете"][#X["шепчете"]+1]=3102
+F[3103]={"^Вы экономите (%-?[%d,%.]+)%%$",{"You save ",1,"%"}}
+X["экономите"]=X["экономите"] or {}; X["экономите"][#X["экономите"]+1]=3103
+F[3104]={"^Вырезание рун: (.-)$",{"Runecarve on: ",1}}
+X["Вырезание"]=X["Вырезание"] or {}; X["Вырезание"][#X["Вырезание"]+1]=3104
+F[3105]={"^Глава гильдии: (.-)$",{"Guild Master: ",1}}
+X["гильдии"]=X["гильдии"] or {}; X["гильдии"][#X["гильдии"]+1]=3105
+F[3106]={"^Дает свойство: (.-)$",{"Provides the following property: ",1}}
+X["свойство"]=X["свойство"] or {}; X["свойство"][#X["свойство"]+1]=3106
+F[3107]={"^Игроков %((.-)%) x (%-?[%d,%.]+)$",{1," Players x ",2}}
+X["Игроков"]=X["Игроков"] or {}; X["Игроков"][#X["Игроков"]+1]=3107
+F[3108]={"^Использовать \"(.-)\"$",{"Use ",1}}
+X["Использовать"]=X["Использовать"] or {}; X["Использовать"][#X["Использовать"]+1]=3108
+F[3109]={"^Лимит комнат: (%-?[%d,%.]+)/(%-?[%d,%.]+)$",{"Room Limit: ",1,"/",2}}
+X["комнат"]=X["комнат"] or {}; X["комнат"][#X["комнат"]+1]=3109
+F[3110]={"^Недостаточно (.-)%.$",{"Not enough ",1,"."}}
+X["Недостаточно"]=X["Недостаточно"] or {}; X["Недостаточно"][#X["Недостаточно"]+1]=3110
+F[3111]={"^Новый рейтинг: (.-)$",{"New Rating: ",1}}
+X["рейтинг"]=X["рейтинг"] or {}; X["рейтинг"][#X["рейтинг"]+1]=3111
+F[3112]={"^Осталось (%-?[%d,%.]+) сек%.$",{1," sec left"}}
+X["Осталось"]=X["Осталось"] or {}; X["Осталось"][#X["Осталось"]+1]=3112
+F[3113]={"^Отмена заказа: (.-)$",{"Order Canceled: ",1}}
+X["Отмена"]=X["Отмена"] or {}; X["Отмена"][#X["Отмена"]+1]=3113
+F[3114]={"^Очки обучения: (.-)$",{"Training Points: ",1},{1," TP"}}
+X["обучения"]=X["обучения"] or {}; X["обучения"][#X["обучения"]+1]=3114
+F[3115]={"^Очки талантов: (.-)$",{"Unspent Talents: ",1}}
+X["талантов"]=X["талантов"] or {}; X["талантов"][#X["талантов"]+1]=3115
+F[3116]={"^Переделывание: (.-)$",{"Recraft: ",1}}
+X["Переделывание"]=X["Переделывание"] or {}; X["Переделывание"][#X["Переделывание"]+1]=3116
+F[3117]={"^Поглощение %((.-)%)$",{"Absorb (",1,")"}}
+X["Поглощение"]=X["Поглощение"] or {}; X["Поглощение"][#X["Поглощение"]+1]=3117
+F[3118]={"^Пригласить в \"(.-)\"$",{"Invite to ",1}}
+X["Пригласить"]=X["Пригласить"] or {}; X["Пригласить"][#X["Пригласить"]+1]=3118
+F[3119]={"^Продукт готов: (.-)$",{"Your ",1," is Ready!"}}
+X["Продукт"]=X["Продукт"] or {}; X["Продукт"][#X["Продукт"]+1]=3119
+F[3120]={"^Размер шрифта: (%-?[%d,%.]+)$",{1," pt"}}
+X["Размер"]=X["Размер"] or {}; X["Размер"][#X["Размер"]+1]=3120
+F[3121]={"^Ранее изучено: (.-)$",{"Learned early: ",1}}
+X["изучено"]=X["изучено"] or {}; X["изучено"][#X["изучено"]+1]=3121
+F[3122]={"^Рекомендуется: (%-?[%d,%.]+)$",{1," recommended"}}
+X["Рекомендуется"]=X["Рекомендуется"] or {}; X["Рекомендуется"][#X["Рекомендуется"]+1]=3122
+F[3123]={"^Сообщение дня: (.-)$",{"MotD: ",1}}
+X["Сообщение"]=X["Сообщение"] or {}; X["Сообщение"][#X["Сообщение"]+1]=3123
+F[3124]={"^Срок действия: (.-)$",{"Expires in ",1}}
+X["действия"]=X["действия"] or {}; X["действия"][#X["действия"]+1]=3124
+F[3125]={"^Убито боссов: (%-?[%d,%.]+)/(%-?[%d,%.]+)$",{1,"/",2," Bosses Defeated"}}
+X["боссов"]=X["боссов"] or {}; X["боссов"][#X["боссов"]+1]=3125
+F[3126]={"^Уникальный %((%-?[%d,%.]+)%)$",{"Unique (",1,")"}}
+X["Уникальный"]=X["Уникальный"] or {}; X["Уникальный"][#X["Уникальный"]+1]=3126
+F[3127]={"^Уровень чести: (%-?[%d,%.]+)$",{"Honor Level: ",1}}
+X["Уровень"]=X["Уровень"] or {}; X["Уровень"][#X["Уровень"]+1]=3127
+F[3128]={"^– действует до (.-)$",{"- Expires on ",1}}
+X["действует"]=X["действует"] or {}; X["действует"][#X["действует"]+1]=3128
+F[3129]={"^%(Временная%) (.-)$",{"(Temporary) ",1}}
+X["Временная"]=X["Временная"] or {}; X["Временная"][#X["Временная"]+1]=3129
+F[3130]={"^%(надетых – (%-?[%d,%.]+)%)$",{"(Equipped ",1,")"}}
+X["надетых"]=X["надетых"] or {}; X["надетых"][#X["надетых"]+1]=3130
+F[3131]={"^%(показано: (%-?[%d,%.]+)%)$",{"(",1," displayed)"}}
+X["показано"]=X["показано"] or {}; X["показано"][#X["показано"]+1]=3131
+F[3132]={"^%+ (.-) ед%. урона$",{"+ ",1," Damage"}}
+X["урона"]=X["урона"] or {}; X["урона"][#X["урона"]+1]=3132
+F[3133]={"^%[Вступить: (.-)%]$",{"[Join: ",1,"]"}}
+X["Вступить"]=X["Вступить"] or {}; X["Вступить"][#X["Вступить"]+1]=3133
+F[3134]={"^(%-?[%d,%.]+) золот[аехыя]-$",{1," Gold"}}
+X["золотая"]=X["золотая"] or {}; X["золотая"][#X["золотая"]+1]=3134
+X["золотые"]=X["золотые"] or {}; X["золотые"][#X["золотые"]+1]=3134
+X["золотых"]=X["золотых"] or {}; X["золотых"][#X["золотых"]+1]=3134
+F[3135]={"^(%-?[%d,%.]+) подпис[еийь]-$",{1," |4signature:signatures;"}}
+X["подпись"]=X["подпись"] or {}; X["подпись"][#X["подпись"]+1]=3135
+X["подписи"]=X["подписи"] or {}; X["подписи"][#X["подписи"]+1]=3135
+X["подписей"]=X["подписей"] or {}; X["подписей"][#X["подписей"]+1]=3135
+F[3136]={"^(%-?[%d,%.]+) пол[ейя]- боя$",{1," battlegrounds"}}
+X["боя"]=X["боя"] or {}; X["боя"][#X["боя"]+1]=3136
+F[3137]={"^(%-?[%d,%.]+) предмет[аво]-$",{1," |4Item:Items;"}}
+X["предмет"]=X["предмет"] or {}; X["предмет"][#X["предмет"]+1]=3137
+X["предмета"]=X["предмета"] or {}; X["предмета"][#X["предмета"]+1]=3137
+X["предметов"]=X["предметов"] or {}; X["предметов"][#X["предметов"]+1]=3137
+F[3138]={"^(%-?[%d,%.]+) уров[ейнья]-:$",{1," |4Rank:Ranks;:"}}
+X["уровень"]=X["уровень"] or {}; X["уровень"][#X["уровень"]+1]=3138
+X["уровня"]=X["уровня"] or {}; X["уровня"][#X["уровня"]+1]=3138
+X["уровней"]=X["уровней"] or {}; X["уровней"][#X["уровней"]+1]=3138
+F[3139]={"^(%-?[%d,%.]+)/(%-?[%d,%.]+) ед%. азерита$",{1,"/",2," Azerite"}}
+X["азерита"]=X["азерита"] or {}; X["азерита"][#X["азерита"]+1]=3139
+F[3140]={"^(.-) %(Модератор%)$",{1," (Moderator)"}}
+X["Модератор"]=X["Модератор"] or {}; X["Модератор"][#X["Модератор"]+1]=3140
+F[3141]={"^(.-) %(покрашено%)$",{1," (Dyed)"}}
+X["покрашено"]=X["покрашено"] or {}; X["покрашено"][#X["покрашено"]+1]=3141
+F[3142]={"^(.-) %(провалено%)$",{1," - (Failed)"}}
+X["провалено"]=X["провалено"] or {}; X["провалено"][#X["провалено"]+1]=3142
+F[3143]={"^(.-) вас уважают%.$",{"You are now Honored with ",1,"."}}
+X["уважают"]=X["уважают"] or {}; X["уважают"][#X["уважают"]+1]=3143
+F[3144]={"^(.-) воскрешает (.-)(.-)%.$",{1," resurrects ",2,".",3}}
+X["воскрешает"]=X["воскрешает"] or {}; X["воскрешает"][#X["воскрешает"]+1]=3144
+F[3145]={"^(.-) ед%. сущности$",{1," Essence"}}
+X["сущности"]=X["сущности"] or {}; X["сущности"][#X["сущности"]+1]=3145
+F[3146]={"^(.-) за эту неделю$",{1," This Week"}}
+X["неделю"]=X["неделю"] or {}; X["неделю"][#X["неделю"]+1]=3146
+F[3147]={"^(.-) не до этого%.$",{1," is busy."}}
+X["этого"]=X["этого"] or {}; X["этого"][#X["этого"]+1]=3147
+F[3148]={"^(.-) нет в живых%.$",{1," is dead."}}
+X["живых"]=X["живых"] or {}; X["живых"][#X["живых"]+1]=3148
+F[3149]={"^(.-) приглашает (.-)%.$",{1," invites ",2}}
+X["приглашает"]=X["приглашает"] or {}; X["приглашает"][#X["приглашает"]+1]=3149
+F[3150]={"^(.-) рун[аы]- льда$",{1," Frost"}}
+X["льда"]=X["льда"] or {}; X["льда"][#X["льда"]+1]=3150
+F[3151]={"^(.-) убивает вас%.$",{1," has slain you."}}
+X["убивает"]=X["убивает"] or {}; X["убивает"][#X["убивает"]+1]=3151
+F[3152]={"^(.-) уже ждет вас!$",{"Your ",1," is ready!"}}
+X["ждет"]=X["ждет"] or {}; X["ждет"][#X["ждет"]+1]=3152
+F[3153]={"^(.-)(.-): (.-)(%-?[%d,%.]+) очк[аво]-|r$",{1,2,": ",3,4," points|r"}}
+X["очко"]=X["очко"] or {}; X["очко"][#X["очко"]+1]=3153
+X["очка"]=X["очка"] or {}; X["очка"][#X["очка"]+1]=3153
+X["очков"]=X["очков"] or {}; X["очков"][#X["очков"]+1]=3153
+F[3154]={"^(.-), (.-) (%-?[%d,%.]+)%-го уровня$",{1,", ",3," ",2}}
 X["уровня"]=X["уровня"] or {}; X["уровня"][#X["уровня"]+1]=3154
-F[3155]={"^(.-): (.-) в секунду%.$",{2," ",1," per sec"}}
-X["секунду"]=X["секунду"] or {}; X["секунду"][#X["секунду"]+1]=3155
-F[3156]={"^Длительность: (.-)$",{"Duration: ",1}}
-X["Длительность"]=X["Длительность"] or {}; X["Длительность"][#X["Длительность"]+1]=3156
-F[3157]={"^Достижение: \"(.-)\"$",{"Achievement: \"",1,"\""}}
-X["Достижение"]=X["Достижение"] or {}; X["Достижение"][#X["Достижение"]+1]=3157
-F[3158]={"^Друзья игрока (.-)$",{"Friends of ",1}}
-X["Друзья"]=X["Друзья"] or {}; X["Друзья"][#X["Друзья"]+1]=3158
-F[3159]={"^Игрок %((.-)%): (%-?[%d,%.]+), (%-?[%d,%.]+)$",{"Player (",1,"): ",2,", ",3}}
-X["Игрок"]=X["Игрок"] or {}; X["Игрок"][#X["Игрок"]+1]=3159
-F[3160]={"^Игрок: (.-), (.-) %((.-)%)$",{"Player: ",1,", ",2," (",3,")"}}
+F[3155]={"^(.-), (.-) (.-)%-го уровня$",{1," - Level ",3," ",2}}
+X["уровня"]=X["уровня"] or {}; X["уровня"][#X["уровня"]+1]=3155
+F[3156]={"^(.-): (.-) в секунду%.$",{2," ",1," per sec"}}
+X["секунду"]=X["секунду"] or {}; X["секунду"][#X["секунду"]+1]=3156
+F[3157]={"^Длительность: (.-)$",{"Duration: ",1}}
+X["Длительность"]=X["Длительность"] or {}; X["Длительность"][#X["Длительность"]+1]=3157
+F[3158]={"^Достижение: \"(.-)\"$",{"Achievement: \"",1,"\""}}
+X["Достижение"]=X["Достижение"] or {}; X["Достижение"][#X["Достижение"]+1]=3158
+F[3159]={"^Друзья игрока (.-)$",{"Friends of ",1}}
+X["Друзья"]=X["Друзья"] or {}; X["Друзья"][#X["Друзья"]+1]=3159
+F[3160]={"^Игрок %((.-)%): (%-?[%d,%.]+), (%-?[%d,%.]+)$",{"Player (",1,"): ",2,", ",3}}
 X["Игрок"]=X["Игрок"] or {}; X["Игрок"][#X["Игрок"]+1]=3160
-F[3161]={"^Колодец Света (.-)$",{1,"'s Lightwell"}}
-X["Колодец"]=X["Колодец"] or {}; X["Колодец"][#X["Колодец"]+1]=3161
-F[3162]={"^Метод оплаты: (.-)$",{"This will be charged to your: ",1}}
-X["оплаты"]=X["оплаты"] or {}; X["оплаты"][#X["оплаты"]+1]=3162
-F[3163]={"^Мы с (.-) друзья%.$",{"Now I am friends with ",1,"."}}
-X["друзья"]=X["друзья"] or {}; X["друзья"][#X["друзья"]+1]=3163
-F[3164]={"^Нейтрализует: (.-)$",{"Counters: ",1}}
-X["Нейтрализует"]=X["Нейтрализует"] or {}; X["Нейтрализует"][#X["Нейтрализует"]+1]=3164
-F[3165]={"^Новое звание: (.-)$",{"New Title: ",1}}
-X["звание"]=X["звание"] or {}; X["звание"][#X["звание"]+1]=3165
-F[3166]={"^Опыт: (%-?[%d,%.]+)/(%-?[%d,%.]+) %((%-?[%d,%.]+)%%%)$",{"XP: ",1,"/",2," (",3,"%",")"}}
-X["Опыт"]=X["Опыт"] or {}; X["Опыт"][#X["Опыт"]+1]=3166
-F[3167]={"^Открытое PvP: (.-)$",{"World PvP: ",1}}
-X["Открытое"]=X["Открытое"] or {}; X["Открытое"][#X["Открытое"]+1]=3167
-F[3168]={"^Очки навыков: (%-?[%d,%.]+)$",{1," SP"}}
-X["навыков"]=X["навыков"] or {}; X["навыков"][#X["навыков"]+1]=3168
-F[3169]={"^Очки победы: (%-?[%d,%.]+)/(%-?[%d,%.]+)$",{"Victory Points: ",1,"/",2}}
-X["победы"]=X["победы"] or {}; X["победы"][#X["победы"]+1]=3169
-F[3170]={"^Панель команд (%-?[%d,%.]+)$",{"Action Bar ",1}}
-X["Панель"]=X["Панель"] or {}; X["Панель"][#X["Панель"]+1]=3170
-F[3171]={"^Парировано: (%-?[%d,%.]+)%.$",{"(",1," Parried)"}}
-X["Парировано"]=X["Парировано"] or {}; X["Парировано"][#X["Парировано"]+1]=3171
-F[3172]={"^Приглашение в (.-)$",{"Invited to ",1}}
-X["Приглашение"]=X["Приглашение"] or {}; X["Приглашение"][#X["Приглашение"]+1]=3172
-F[3173]={"^Процент %((.-)%): (%-?[%d,%.]+)$",{1," ",2," percent"}}
-X["Процент"]=X["Процент"] or {}; X["Процент"][#X["Процент"]+1]=3173
-F[3174]={"^Прочность: (%-?[%d,%.]+) / (%-?[%d,%.]+)$",{"Durability ",1," / ",2}}
-X["Прочность"]=X["Прочность"] or {}; X["Прочность"][#X["Прочность"]+1]=3174
-F[3175]={"^Распорядитель (.-)$",{1,"'s Steward"}}
-X["Распорядитель"]=X["Распорядитель"] or {}; X["Распорядитель"][#X["Распорядитель"]+1]=3175
-F[3176]={"^Рекрут |3%-1(.-)%)$",{1,"'s Recruit"}}
-X["Рекрут"]=X["Рекрут"] or {}; X["Рекрут"][#X["Рекрут"]+1]=3176
-F[3177]={"^Сопровождение (.-)$",{1,"'s Squire"}}
-X["Сопровождение"]=X["Сопровождение"] or {}; X["Сопровождение"][#X["Сопровождение"]+1]=3177
-F[3178]={"^Счет (.-) повышен!$",{"Rating increased for ",1,"!"}}
-X["повышен"]=X["повышен"] or {}; X["повышен"][#X["повышен"]+1]=3178
-F[3179]={"^Телохранитель (.-)$",{1,"'s Bodyguard"}}
-X["Телохранитель"]=X["Телохранитель"] or {}; X["Телохранитель"][#X["Телохранитель"]+1]=3179
-F[3180]={"^Требуется: (.-) (%-?[%d,%.]+)%.$",{"Requires ",2," ",1,"."}}
-X["Требуется"]=X["Требуется"] or {}; X["Требуется"][#X["Требуется"]+1]=3180
-F[3181]={"^Убийца игрока (.-)$",{"Slayer of ",1}}
-X["Убийца"]=X["Убийца"] or {}; X["Убийца"][#X["Убийца"]+1]=3181
-F[3182]={"^Уровень (%-?[%d,%.]+) (.-) %((.-)%)$",{"Level ",1," ",2," (",3,")"}}
-X["Уровень"]=X["Уровень"] or {}; X["Уровень"][#X["Уровень"]+1]=3182
-F[3183]={"^тип созданий: (.-)$",{"all ",1}}
-X["созданий"]=X["созданий"] or {}; X["созданий"][#X["созданий"]+1]=3183
-F[3184]={"^%+(%-?[%d,%.]+) ед%. порчи$",{"+",1," Corruption"}}
-X["порчи"]=X["порчи"] or {}; X["порчи"][#X["порчи"]+1]=3184
-F[3185]={"^%+(%-?[%d,%.]+) к ресурсам$",{"+",1," Resources"}}
-X["ресурсам"]=X["ресурсам"] or {}; X["ресурсам"][#X["ресурсам"]+1]=3185
-F[3186]={"^%+(.-) к здоровью$",{"+",1," HP"}}
-X["здоровью"]=X["здоровью"] or {}; X["здоровью"][#X["здоровью"]+1]=3186
-F[3187]={"^%+(.-) к ловкости$",{"+",1," Agility"},{"Agility +",1}}
-X["ловкости"]=X["ловкости"] or {}; X["ловкости"][#X["ловкости"]+1]=3187
-F[3188]={"^%[Гильдия: (.-)%]$",{"[Guild: ",1,"]"}}
-X["Гильдия"]=X["Гильдия"] or {}; X["Гильдия"][#X["Гильдия"]+1]=3188
-F[3189]={"^(%-?[%d,%.]+) запрос[аво]-$",{"Requests (",1,")"}}
-X["запрос"]=X["запрос"] or {}; X["запрос"][#X["запрос"]+1]=3189
-X["запроса"]=X["запроса"] or {}; X["запроса"][#X["запроса"]+1]=3189
-X["запросов"]=X["запросов"] or {}; X["запросов"][#X["запросов"]+1]=3189
-F[3190]={"^(.-)\n(%-?[%d,%.]+)%-й уровень (.-)$",{1,"\nLevel ",2," ",3}}
-X["уровень"]=X["уровень"] or {}; X["уровень"][#X["уровень"]+1]=3190
-F[3191]={"^(.-) %(в работе%)$",{1," (Pending)"}}
-X["работе"]=X["работе"] or {}; X["работе"][#X["работе"]+1]=3191
-F[3192]={"^(.-) (.-) (%-?[%d,%.]+)%-й уровень$",{"Level ",3,"  ",2,"  ",1}}
-X["уровень"]=X["уровень"] or {}; X["уровень"][#X["уровень"]+1]=3192
-F[3193]={"^(.-) (.-) избегает (.-)%.$",{3," failed to trap ",1," ",2,"."}}
-X["избегает"]=X["избегает"] or {}; X["избегает"][#X["избегает"]+1]=3193
-F[3194]={"^(.-) (.-) наносит (.-) (.-)(.-)%.$",{2," ",1," strikes ",3," for ",4,".",5}}
-X["наносит"]=X["наносит"] or {}; X["наносит"][#X["наносит"]+1]=3194
-F[3195]={"^(.-) боевых монет$",{1," Battle Coins"}}
-X["боевых"]=X["боевых"] or {}; X["боевых"][#X["боевых"]+1]=3195
-F[3196]={"^(.-) ед%. безумия$",{1," Insanity"}}
-X["безумия"]=X["безумия"] or {}; X["безумия"][#X["безумия"]+1]=3196
-F[3197]={"^(.-) единиц[уы]- (.-)$",{1," ",2}}
-X["единицу"]=X["единицу"] or {}; X["единицу"][#X["единицу"]+1]=3197
-X["единицы"]=X["единицы"] or {}; X["единицы"][#X["единицы"]+1]=3197
-X["единиц"]=X["единиц"] or {}; X["единиц"][#X["единиц"]+1]=3197
-F[3198]={"^(.-) отпускает (.-)%.$",{1,"'s ",2," is dismissed."}}
-X["отпускает"]=X["отпускает"] or {}; X["отпускает"][#X["отпускает"]+1]=3198
-F[3199]={"^(.-) отсутствует:$",{1," is Away:"}}
-X["отсутствует"]=X["отсутствует"] or {}; X["отсутствует"][#X["отсутствует"]+1]=3199
-F[3200]={"^(.-) получает: (.-)%.$",{1," loots ",2,"."}}
-X["получает"]=X["получает"] or {}; X["получает"][#X["получает"]+1]=3200
-F[3201]={"^(.-) приобретает (.-)$",{1," purchased ",2}}
-X["приобретает"]=X["приобретает"] or {}; X["приобретает"][#X["приобретает"]+1]=3201
-F[3202]={"^(.-) разблокирует$",{1," Unlocks"}}
-X["разблокирует"]=X["разблокирует"] or {}; X["разблокирует"][#X["разблокирует"]+1]=3202
-F[3203]={"^(.-) создает: (.-)x(%-?[%d,%.]+)%.$",{1," creates: ",2,"x",3,"."}}
-X["создает"]=X["создает"] or {}; X["создает"][#X["создает"]+1]=3203
-F[3204]={"^(.-) – дружелюбие$",{1," - Friendly"}}
-X["дружелюбие"]=X["дружелюбие"] or {}; X["дружелюбие"][#X["дружелюбие"]+1]=3204
-F[3205]={"^(.-) – заклинания$",{1," Spells"}}
-X["заклинания"]=X["заклинания"] or {}; X["заклинания"][#X["заклинания"]+1]=3205
-F[3206]={"^(.-) – обновление$",{1," Resets"}}
-X["обновление"]=X["обновление"] or {}; X["обновление"][#X["обновление"]+1]=3206
-F[3207]={"^(.-) – равнодушие$",{1," - Neutral"}}
-X["равнодушие"]=X["равнодушие"] or {}; X["равнодушие"][#X["равнодушие"]+1]=3207
-F[3208]={"^(.-)|n(%-?[%d,%.]+)%-й уровень$",{1,"|nLevel ",2}}
-X["уровень"]=X["уровень"] or {}; X["уровень"][#X["уровень"]+1]=3208
-F[3209]={"^Боевое знамя (.-)$",{1,"'s War Banner"}}
-X["Боевое"]=X["Боевое"] or {}; X["Боевое"][#X["Боевое"]+1]=3209
-F[3210]={"^Вы поймали (.-) (.-)!$",{"You have captured ",1," ",2,"!"}}
-X["поймали"]=X["поймали"] or {}; X["поймали"][#X["поймали"]+1]=3210
-F[3211]={"^Вы покидаете (.-)$",{"Leave ",1}}
-X["покидаете"]=X["покидаете"] or {}; X["покидаете"][#X["покидаете"]+1]=3211
-F[3212]={"^Вы потеряли (.-)x(%-?[%d,%.]+)$",{"You've lost ",1,"x",2,"."}}
-X["потеряли"]=X["потеряли"] or {}; X["потеряли"][#X["потеряли"]+1]=3212
-F[3213]={"^Выполняется: (%-?[%d,%.]+)$",{"In Progress - ",1}}
-X["Выполняется"]=X["Выполняется"] or {}; X["Выполняется"][#X["Выполняется"]+1]=3213
-F[3214]={"^Гер%. режим: (.-)$",{"Heroic: ",1}}
-X["режим"]=X["режим"] or {}; X["режим"][#X["режим"]+1]=3214
-F[3215]={"^Заклинатель: (.-)$",{"Cast by ",1}}
-X["Заклинатель"]=X["Заклинатель"] or {}; X["Заклинатель"][#X["Заклинатель"]+1]=3215
-F[3216]={"^Закреплено: (%-?[%d,%.]+)/(%-?[%d,%.]+)$",{"Pinned ",1,"/",2}}
-X["Закреплено"]=X["Закреплено"] or {}; X["Закреплено"][#X["Закреплено"]+1]=3216
-F[3217]={"^Злой двойник (.-)$",{1,"'s Evil Twin"}}
-X["двойник"]=X["двойник"] or {}; X["двойник"][#X["двойник"]+1]=3217
-F[3218]={"^Игровой мир: (.-)$",{1," Realm"},{"Realm: ",1}}
-X["Игровой"]=X["Игровой"] or {}; X["Игровой"][#X["Игровой"]+1]=3218
-F[3219]={"^Известность: (%-?[%d,%.]+)$",{"Renown ",1}}
-X["Известность"]=X["Известность"] or {}; X["Известность"][#X["Известность"]+1]=3219
-F[3220]={"^Иллюзия чар: (.-)$",{"Illusion: ",1}}
-X["Иллюзия"]=X["Иллюзия"] or {}; X["Иллюзия"][#X["Иллюзия"]+1]=3220
-F[3221]={"^Малый %((%-?[%d,%.]+) МБ%)$",{"Small (",1,"MB)"}}
-X["Малый"]=X["Малый"] or {}; X["Малый"][#X["Малый"]+1]=3221
-F[3222]={"^На задании – (.-)$",{"On Mission - ",1}}
-X["задании"]=X["задании"] or {}; X["задании"][#X["задании"]+1]=3222
-F[3223]={"^Недостаточно (.-)$",{"Not enough ",1}}
-X["Недостаточно"]=X["Недостаточно"] or {}; X["Недостаточно"][#X["Недостаточно"]+1]=3223
-F[3224]={"^Новый баланс (.-)$",{1,"'s New Balance"}}
-X["баланс"]=X["баланс"] or {}; X["баланс"][#X["баланс"]+1]=3224
-F[3225]={"^Новый макет: (.-)$",{1," New Layout"}}
-X["Новый"]=X["Новый"] or {}; X["Новый"][#X["Новый"]+1]=3225
-F[3226]={"^Ожидание %((%-?[%d,%.]+)%)$",{"Pending (",1,")"}}
-X["Ожидание"]=X["Ожидание"] or {}; X["Ожидание"][#X["Ожидание"]+1]=3226
-F[3227]={"^Получено %((%-?[%d,%.]+)%)$",{"Received (",1,")"}}
-X["Получено"]=X["Получено"] or {}; X["Получено"][#X["Получено"]+1]=3227
-F[3228]={"^Путешествие: (.-)$",{"Travel: ",1}}
-X["Путешествие"]=X["Путешествие"] or {}; X["Путешествие"][#X["Путешествие"]+1]=3228
-F[3229]={"^Символы: (%-?[%d,%.]+)/255$",{1,"/255 Characters Used"}}
-X["Символы"]=X["Символы"] or {}; X["Символы"][#X["Символы"]+1]=3229
-F[3230]={"^Собрано %((%-?[%d,%.]+)/(%-?[%d,%.]+)%)$",{"Collected (",1,"/",2,")"}}
-X["Собрано"]=X["Собрано"] or {}; X["Собрано"][#X["Собрано"]+1]=3230
-F[3231]={"^Страница (.-) из (.-)$",{"Page ",1," of ",2}}
-X["Страница"]=X["Страница"] or {}; X["Страница"][#X["Страница"]+1]=3231
-F[3232]={"^Требуется: (.-)%.$",{"Requires ",1},{"Requires: ",1}}
-X["Требуется"]=X["Требуется"] or {}; X["Требуется"][#X["Требуется"]+1]=3232
-F[3233]={"^Уровень (.-) %((.-)%)$",{"Level ",1," (",2,")"}}
-X["Уровень"]=X["Уровень"] or {}; X["Уровень"][#X["Уровень"]+1]=3233
-F[3234]={"^прошло (%-?[%d,%.]+) мин%.$",{1," min left"}}
-X["прошло"]=X["прошло"] or {}; X["прошло"][#X["прошло"]+1]=3234
-F[3235]={"^труп питомца (.-)$",{"dead ",1," pet"}}
-X["питомца"]=X["питомца"] or {}; X["питомца"][#X["питомца"]+1]=3235
-F[3236]={"^\"(.-)\" (.-) снято (.-)%.$",{3," broke ",1," ",2,"."}}
-X["снято"]=X["снято"] or {}; X["снято"][#X["снято"]+1]=3236
-F[3237]={"^%((%-?[%d,%.]+) против (%-?[%d,%.]+)%)$",{"(",1,"v",2,")"}}
-X["против"]=X["против"] or {}; X["против"][#X["против"]+1]=3237
-F[3238]={"^%(навык %+(.-)%)$",{"(+",1," skill)"}}
-X["навык"]=X["навык"] or {}; X["навык"][#X["навык"]+1]=3238
-F[3239]={"^(%-?[%d,%.]+) заряд[аво]-$",{1," |4Charge:Charges;"}}
-X["заряд"]=X["заряд"] or {}; X["заряд"][#X["заряд"]+1]=3239
-X["заряда"]=X["заряда"] or {}; X["заряда"][#X["заряда"]+1]=3239
-X["зарядов"]=X["зарядов"] or {}; X["зарядов"][#X["зарядов"]+1]=3239
-F[3240]={"^(%-?[%d,%.]+) месяц[аве]-$",{1," |4Month:Months;"}}
-X["месяц"]=X["месяц"] or {}; X["месяц"][#X["месяц"]+1]=3240
-X["месяца"]=X["месяца"] or {}; X["месяца"][#X["месяца"]+1]=3240
-X["месяцев"]=X["месяцев"] or {}; X["месяцев"][#X["месяцев"]+1]=3240
-F[3241]={"^(%-?[%d,%.]+) недел[иья]-$",{1," |4Week:Weeks;"}}
-X["неделя"]=X["неделя"] or {}; X["неделя"][#X["неделя"]+1]=3241
-X["недели"]=X["недели"] or {}; X["недели"][#X["недели"]+1]=3241
-X["недель"]=X["недель"] or {}; X["недель"][#X["недель"]+1]=3241
-F[3242]={"^(%-?[%d,%.]+) раунд[аво]-$",{1," |4Round:Rounds;"}}
-X["раунд"]=X["раунд"] or {}; X["раунд"][#X["раунд"]+1]=3242
-X["раунда"]=X["раунда"] or {}; X["раунда"][#X["раунда"]+1]=3242
-X["раундов"]=X["раундов"] or {}; X["раундов"][#X["раундов"]+1]=3242
-F[3243]={"^(%-?[%d,%.]+) стоп[аико]-$",{1," |4Stack:Stacks;"}}
-X["стопка"]=X["стопка"] or {}; X["стопка"][#X["стопка"]+1]=3243
-X["стопки"]=X["стопки"] or {}; X["стопки"][#X["стопки"]+1]=3243
-X["стопок"]=X["стопок"] or {}; X["стопок"][#X["стопок"]+1]=3243
-F[3244]={"^(%-?[%d,%.]+)%-й уровень (.-)$",{"Level ",1," ",2}}
-X["уровень"]=X["уровень"] or {}; X["уровень"][#X["уровень"]+1]=3244
-F[3245]={"^(.-) %(внешняя%)$",{1," (External)"}}
-X["внешняя"]=X["внешняя"] or {}; X["внешняя"][#X["внешняя"]+1]=3245
-F[3246]={"^(.-) %(ежедн%.%)$",{"Daily ",1}}
-X["ежедн"]=X["ежедн"] or {}; X["ежедн"][#X["ежедн"]+1]=3246
-F[3247]={"^(.-) %(союзник%)$",{"friendly ",1}}
-X["союзник"]=X["союзник"] or {}; X["союзник"][#X["союзник"]+1]=3247
-F[3248]={"^(.-) (%-?[%d,%.]+) – уровень (%-?[%d,%.]+)$",{2," ",1," - Level ",3}}
-X["уровень"]=X["уровень"] or {}; X["уровень"][#X["уровень"]+1]=3248
-F[3249]={"^(.-) (%-?[%d,%.]+)%-го уровня$",{"Level ",2," ",1}}
-X["уровня"]=X["уровня"] or {}; X["уровня"][#X["уровня"]+1]=3249
-F[3250]={"^(.-) (.-) погибает%.$",{1," ",2," died."}}
-X["погибает"]=X["погибает"] or {}; X["погибает"][#X["погибает"]+1]=3250
-F[3251]={"^(.-) (.-)%-го уровня$",{"Level ",2," ",1}}
-X["уровня"]=X["уровня"] or {}; X["уровня"][#X["уровня"]+1]=3251
-F[3252]={"^(.-) говорит:\\32$",{1," says:\\32"}}
-X["говорит"]=X["говорит"] or {}; X["говорит"][#X["говорит"]+1]=3252
-F[3253]={"^(.-) из прошлого$",{1,"'s Past Self"}}
-X["прошлого"]=X["прошлого"] or {}; X["прошлого"][#X["прошлого"]+1]=3253
-F[3254]={"^(.-) не в сети%.$",{1," is not online."}}
-X["сети"]=X["сети"] or {}; X["сети"][#X["сети"]+1]=3254
-F[3255]={"^(.-) обретает (.-)%.$",{1," gains ",2,"."}}
-X["обретает"]=X["обретает"] or {}; X["обретает"][#X["обретает"]+1]=3255
-F[3256]={"^(.-) очков опыта$",{1," XP"}}
-X["очков"]=X["очков"] or {}; X["очков"][#X["очков"]+1]=3256
-F[3257]={"^(.-) создает: (.-)%.$",{1," creates: ",2,"."},{1," creates ",2,"."}}
-X["создает"]=X["создает"] or {}; X["создает"][#X["создает"]+1]=3257
-F[3258]={"^(.-) уровня %?%?$",{"Level ?? ",1}}
-X["уровня"]=X["уровня"] or {}; X["уровня"][#X["уровня"]+1]=3258
-F[3259]={"^(.-) – окончание$",{1," Ends"}}
-X["окончание"]=X["окончание"] or {}; X["окончание"][#X["окончание"]+1]=3259
-F[3260]={"^(.-): (.-) %+ (.-)/сек%.$",{2," ",1,", plus ",3," per sec"}}
-X["сек"]=X["сек"] or {}; X["сек"][#X["сек"]+1]=3260
-F[3261]={"^Воскрешаем: (.-)$",{"Battle rez ",1}}
-X["Воскрешаем"]=X["Воскрешаем"] or {}; X["Воскрешаем"][#X["Воскрешаем"]+1]=3261
-F[3262]={"^Дома игрока (.-)$",{1,"'s Houses"}}
-X["игрока"]=X["игрока"] or {}; X["игрока"][#X["игрока"]+1]=3262
-F[3263]={"^Загрузка: (%-?[%d,%.]+)%%$",{"Downloading: ",1,"%"}}
-X["Загрузка"]=X["Загрузка"] or {}; X["Загрузка"][#X["Загрузка"]+1]=3263
-F[3264]={"^Задания: (%-?[%d,%.]+) / (%-?[%d,%.]+)$",{"Quests: ",1," / ",2}}
-X["Задания"]=X["Задания"] or {}; X["Задания"][#X["Задания"]+1]=3264
-F[3265]={"^Запросы %((%-?[%d,%.]+)%)$",{"Requests (",1,")"}}
-X["Запросы"]=X["Запросы"] or {}; X["Запросы"][#X["Запросы"]+1]=3265
-F[3266]={"^Защитники: (.-)(%-?[%d,%.]+)/(%-?[%d,%.]+)(.-)$",{"Champions: ",1,2,"/",3,4}}
-X["Защитники"]=X["Защитники"] or {}; X["Защитники"][#X["Защитники"]+1]=3266
-F[3267]={"^Избранные: (%-?[%d,%.]+)/(%-?[%d,%.]+)$",{"Favorites ",1,"/",2}}
-X["Избранные"]=X["Избранные"] or {}; X["Избранные"][#X["Избранные"]+1]=3267
-F[3268]={"^Изобретение (.-)$",{1,"'s Invention"}}
-X["Изобретение"]=X["Изобретение"] or {}; X["Изобретение"][#X["Изобретение"]+1]=3268
-F[3269]={"^Искусность: (.-)$",{"Mastery: ",1}}
-X["Искусность"]=X["Искусность"] or {}; X["Искусность"][#X["Искусность"]+1]=3269
-F[3270]={"^Источник: (.-)%.$",{"Learned from ",1,"."}}
-X["Источник"]=X["Источник"] or {}; X["Источник"][#X["Источник"]+1]=3270
-F[3271]={"^Клавиши для (.-)$",{"Key Bindings for ",1}}
-X["Клавиши"]=X["Клавиши"] or {}; X["Клавиши"][#X["Клавиши"]+1]=3271
-F[3272]={"^Минимум (%-?[%d,%.]+) на (%-?[%d,%.]+)$",{"Minimum ",1,"v",2}}
-X["Минимум"]=X["Минимум"] or {}; X["Минимум"][#X["Минимум"]+1]=3272
-F[3273]={"^Наниматель: (.-)$",{"Hired by ",1}}
-X["Наниматель"]=X["Наниматель"] or {}; X["Наниматель"][#X["Наниматель"]+1]=3273
-F[3274]={"^Ор%. навык: (%-?[%d,%.]+)$",{"W.Skill ",1}}
-X["навык"]=X["навык"] or {}; X["навык"][#X["навык"]+1]=3274
-F[3275]={"^Очки чести: (.-)$",{1," Honor"}}
-X["чести"]=X["чести"] or {}; X["чести"][#X["чести"]+1]=3275
-F[3276]={"^Подземелье: (.-)$",{"Queued for ",1},{"Dungeon: ",1}}
-X["Подземелье"]=X["Подземелье"] or {}; X["Подземелье"][#X["Подземелье"]+1]=3276
-F[3277]={"^Покупатель: (.-)$",{"Purchased by ",1}}
-X["Покупатель"]=X["Покупатель"] or {}; X["Покупатель"][#X["Покупатель"]+1]=3277
-F[3278]={"^Получатель: (.-)$",{"Recipient: ",1},{"To ",1}}
-X["Получатель"]=X["Получатель"] or {}; X["Получатель"][#X["Получатель"]+1]=3278
-F[3279]={"^Получено: (.-)%.$",{"Received ",1,"."}}
-X["Получено"]=X["Получено"] or {}; X["Получено"][#X["Получено"]+1]=3279
-F[3280]={"^Послание от (.-)$",{"Message from ",1}}
-X["Послание"]=X["Послание"] or {}; X["Послание"][#X["Послание"]+1]=3280
-F[3281]={"^Применение: (.-)$",{"Casting ",1}}
-X["Применение"]=X["Применение"] or {}; X["Применение"][#X["Применение"]+1]=3281
-F[3282]={"^Результаты: (%-?[%d,%.]+)$",{"Results: ",1}}
-X["Результаты"]=X["Результаты"] or {}; X["Результаты"][#X["Результаты"]+1]=3282
-F[3283]={"^Рейтинг (%-?[%d,%.]+) %- (.-)$",{"Rank ",1," - ",2}}
-X["Рейтинг"]=X["Рейтинг"] or {}; X["Рейтинг"][#X["Рейтинг"]+1]=3283
-F[3284]={"^Семейство \"(.-)\"$",{1," Family"}}
-X["Семейство"]=X["Семейство"] or {}; X["Семейство"][#X["Семейство"]+1]=3284
-F[3285]={"^Соратники: (.-)(%-?[%d,%.]+)/(%-?[%d,%.]+)(.-)$",{"Followers: ",1,2,"/",3,4}}
-X["Соратники"]=X["Соратники"] or {}; X["Соратники"][#X["Соратники"]+1]=3285
-F[3286]={"^Статистика: (.-)$",{1," Stats"}}
-X["Статистика"]=X["Статистика"] or {}; X["Статистика"][#X["Статистика"]+1]=3286
-F[3287]={"^Тип района: (.-)$",{"Neighborhood Type: ",1}}
-X["района"]=X["района"] or {}; X["района"][#X["района"]+1]=3287
-F[3288]={"^Требуется \"(.-)\"$",{"Requires ",1}}
-X["Требуется"]=X["Требуется"] or {}; X["Требуется"][#X["Требуется"]+1]=3288
-F[3289]={"^Требуется (.-)%.$",{"Requires: ",1},{"Requires ",1}}
+F[3161]={"^Игрок: (.-), (.-) %((.-)%)$",{"Player: ",1,", ",2," (",3,")"}}
+X["Игрок"]=X["Игрок"] or {}; X["Игрок"][#X["Игрок"]+1]=3161
+F[3162]={"^Колодец Света (.-)$",{1,"'s Lightwell"}}
+X["Колодец"]=X["Колодец"] or {}; X["Колодец"][#X["Колодец"]+1]=3162
+F[3163]={"^Метод оплаты: (.-)$",{"This will be charged to your: ",1}}
+X["оплаты"]=X["оплаты"] or {}; X["оплаты"][#X["оплаты"]+1]=3163
+F[3164]={"^Мы с (.-) друзья%.$",{"Now I am friends with ",1,"."}}
+X["друзья"]=X["друзья"] or {}; X["друзья"][#X["друзья"]+1]=3164
+F[3165]={"^Нейтрализует: (.-)$",{"Counters: ",1}}
+X["Нейтрализует"]=X["Нейтрализует"] or {}; X["Нейтрализует"][#X["Нейтрализует"]+1]=3165
+F[3166]={"^Новое звание: (.-)$",{"New Title: ",1}}
+X["звание"]=X["звание"] or {}; X["звание"][#X["звание"]+1]=3166
+F[3167]={"^Опыт: (%-?[%d,%.]+)/(%-?[%d,%.]+) %((%-?[%d,%.]+)%%%)$",{"XP: ",1,"/",2," (",3,"%",")"}}
+X["Опыт"]=X["Опыт"] or {}; X["Опыт"][#X["Опыт"]+1]=3167
+F[3168]={"^Открытое PvP: (.-)$",{"World PvP: ",1}}
+X["Открытое"]=X["Открытое"] or {}; X["Открытое"][#X["Открытое"]+1]=3168
+F[3169]={"^Очки навыков: (%-?[%d,%.]+)$",{1," SP"}}
+X["навыков"]=X["навыков"] or {}; X["навыков"][#X["навыков"]+1]=3169
+F[3170]={"^Очки победы: (%-?[%d,%.]+)/(%-?[%d,%.]+)$",{"Victory Points: ",1,"/",2}}
+X["победы"]=X["победы"] or {}; X["победы"][#X["победы"]+1]=3170
+F[3171]={"^Панель команд (%-?[%d,%.]+)$",{"Action Bar ",1}}
+X["Панель"]=X["Панель"] or {}; X["Панель"][#X["Панель"]+1]=3171
+F[3172]={"^Парировано: (%-?[%d,%.]+)%.$",{"(",1," Parried)"}}
+X["Парировано"]=X["Парировано"] or {}; X["Парировано"][#X["Парировано"]+1]=3172
+F[3173]={"^Приглашение в (.-)$",{"Invited to ",1}}
+X["Приглашение"]=X["Приглашение"] or {}; X["Приглашение"][#X["Приглашение"]+1]=3173
+F[3174]={"^Процент %((.-)%): (%-?[%d,%.]+)$",{1," ",2," percent"}}
+X["Процент"]=X["Процент"] or {}; X["Процент"][#X["Процент"]+1]=3174
+F[3175]={"^Прочность: (%-?[%d,%.]+) / (%-?[%d,%.]+)$",{"Durability ",1," / ",2}}
+X["Прочность"]=X["Прочность"] or {}; X["Прочность"][#X["Прочность"]+1]=3175
+F[3176]={"^Распорядитель (.-)$",{1,"'s Steward"}}
+X["Распорядитель"]=X["Распорядитель"] or {}; X["Распорядитель"][#X["Распорядитель"]+1]=3176
+F[3177]={"^Рекрут |3%-1(.-)%)$",{1,"'s Recruit"}}
+X["Рекрут"]=X["Рекрут"] or {}; X["Рекрут"][#X["Рекрут"]+1]=3177
+F[3178]={"^Сопровождение (.-)$",{1,"'s Squire"}}
+X["Сопровождение"]=X["Сопровождение"] or {}; X["Сопровождение"][#X["Сопровождение"]+1]=3178
+F[3179]={"^Счет (.-) повышен!$",{"Rating increased for ",1,"!"}}
+X["повышен"]=X["повышен"] or {}; X["повышен"][#X["повышен"]+1]=3179
+F[3180]={"^Телохранитель (.-)$",{1,"'s Bodyguard"}}
+X["Телохранитель"]=X["Телохранитель"] or {}; X["Телохранитель"][#X["Телохранитель"]+1]=3180
+F[3181]={"^Требуется: (.-) (%-?[%d,%.]+)%.$",{"Requires ",2," ",1,"."}}
+X["Требуется"]=X["Требуется"] or {}; X["Требуется"][#X["Требуется"]+1]=3181
+F[3182]={"^Убийца игрока (.-)$",{"Slayer of ",1}}
+X["Убийца"]=X["Убийца"] or {}; X["Убийца"][#X["Убийца"]+1]=3182
+F[3183]={"^Уровень (%-?[%d,%.]+) (.-) %((.-)%)$",{"Level ",1," ",2," (",3,")"}}
+X["Уровень"]=X["Уровень"] or {}; X["Уровень"][#X["Уровень"]+1]=3183
+F[3184]={"^тип созданий: (.-)$",{"all ",1}}
+X["созданий"]=X["созданий"] or {}; X["созданий"][#X["созданий"]+1]=3184
+F[3185]={"^%+(%-?[%d,%.]+) ед%. порчи$",{"+",1," Corruption"}}
+X["порчи"]=X["порчи"] or {}; X["порчи"][#X["порчи"]+1]=3185
+F[3186]={"^%+(%-?[%d,%.]+) к ресурсам$",{"+",1," Resources"}}
+X["ресурсам"]=X["ресурсам"] or {}; X["ресурсам"][#X["ресурсам"]+1]=3186
+F[3187]={"^%+(.-) к здоровью$",{"+",1," HP"}}
+X["здоровью"]=X["здоровью"] or {}; X["здоровью"][#X["здоровью"]+1]=3187
+F[3188]={"^%+(.-) к ловкости$",{"+",1," Agility"},{"Agility +",1}}
+X["ловкости"]=X["ловкости"] or {}; X["ловкости"][#X["ловкости"]+1]=3188
+F[3189]={"^%[Гильдия: (.-)%]$",{"[Guild: ",1,"]"}}
+X["Гильдия"]=X["Гильдия"] or {}; X["Гильдия"][#X["Гильдия"]+1]=3189
+F[3190]={"^(%-?[%d,%.]+) запрос[аво]-$",{"Requests (",1,")"}}
+X["запрос"]=X["запрос"] or {}; X["запрос"][#X["запрос"]+1]=3190
+X["запроса"]=X["запроса"] or {}; X["запроса"][#X["запроса"]+1]=3190
+X["запросов"]=X["запросов"] or {}; X["запросов"][#X["запросов"]+1]=3190
+F[3191]={"^(.-)\n(%-?[%d,%.]+)%-й уровень (.-)$",{1,"\nLevel ",2," ",3}}
+X["уровень"]=X["уровень"] or {}; X["уровень"][#X["уровень"]+1]=3191
+F[3192]={"^(.-) %(в работе%)$",{1," (Pending)"}}
+X["работе"]=X["работе"] or {}; X["работе"][#X["работе"]+1]=3192
+F[3193]={"^(.-) (.-) (%-?[%d,%.]+)%-й уровень$",{"Level ",3,"  ",2,"  ",1}}
+X["уровень"]=X["уровень"] or {}; X["уровень"][#X["уровень"]+1]=3193
+F[3194]={"^(.-) (.-) избегает (.-)%.$",{3," failed to trap ",1," ",2,"."}}
+X["избегает"]=X["избегает"] or {}; X["избегает"][#X["избегает"]+1]=3194
+F[3195]={"^(.-) (.-) наносит (.-) (.-)(.-)%.$",{2," ",1," strikes ",3," for ",4,".",5}}
+X["наносит"]=X["наносит"] or {}; X["наносит"][#X["наносит"]+1]=3195
+F[3196]={"^(.-) боевых монет$",{1," Battle Coins"}}
+X["боевых"]=X["боевых"] or {}; X["боевых"][#X["боевых"]+1]=3196
+F[3197]={"^(.-) ед%. безумия$",{1," Insanity"}}
+X["безумия"]=X["безумия"] or {}; X["безумия"][#X["безумия"]+1]=3197
+F[3198]={"^(.-) единиц[уы]- (.-)$",{1," ",2}}
+X["единицу"]=X["единицу"] or {}; X["единицу"][#X["единицу"]+1]=3198
+X["единицы"]=X["единицы"] or {}; X["единицы"][#X["единицы"]+1]=3198
+X["единиц"]=X["единиц"] or {}; X["единиц"][#X["единиц"]+1]=3198
+F[3199]={"^(.-) отпускает (.-)%.$",{1,"'s ",2," is dismissed."}}
+X["отпускает"]=X["отпускает"] or {}; X["отпускает"][#X["отпускает"]+1]=3199
+F[3200]={"^(.-) отсутствует:$",{1," is Away:"}}
+X["отсутствует"]=X["отсутствует"] or {}; X["отсутствует"][#X["отсутствует"]+1]=3200
+F[3201]={"^(.-) получает: (.-)%.$",{1," loots ",2,"."}}
+X["получает"]=X["получает"] or {}; X["получает"][#X["получает"]+1]=3201
+F[3202]={"^(.-) приобретает (.-)$",{1," purchased ",2}}
+X["приобретает"]=X["приобретает"] or {}; X["приобретает"][#X["приобретает"]+1]=3202
+F[3203]={"^(.-) разблокирует$",{1," Unlocks"}}
+X["разблокирует"]=X["разблокирует"] or {}; X["разблокирует"][#X["разблокирует"]+1]=3203
+F[3204]={"^(.-) создает: (.-)x(%-?[%d,%.]+)%.$",{1," creates: ",2,"x",3,"."}}
+X["создает"]=X["создает"] or {}; X["создает"][#X["создает"]+1]=3204
+F[3205]={"^(.-) – дружелюбие$",{1," - Friendly"}}
+X["дружелюбие"]=X["дружелюбие"] or {}; X["дружелюбие"][#X["дружелюбие"]+1]=3205
+F[3206]={"^(.-) – заклинания$",{1," Spells"}}
+X["заклинания"]=X["заклинания"] or {}; X["заклинания"][#X["заклинания"]+1]=3206
+F[3207]={"^(.-) – обновление$",{1," Resets"}}
+X["обновление"]=X["обновление"] or {}; X["обновление"][#X["обновление"]+1]=3207
+F[3208]={"^(.-) – равнодушие$",{1," - Neutral"}}
+X["равнодушие"]=X["равнодушие"] or {}; X["равнодушие"][#X["равнодушие"]+1]=3208
+F[3209]={"^(.-)|n(%-?[%d,%.]+)%-й уровень$",{1,"|nLevel ",2}}
+X["уровень"]=X["уровень"] or {}; X["уровень"][#X["уровень"]+1]=3209
+F[3210]={"^Боевое знамя (.-)$",{1,"'s War Banner"}}
+X["Боевое"]=X["Боевое"] or {}; X["Боевое"][#X["Боевое"]+1]=3210
+F[3211]={"^Вы поймали (.-) (.-)!$",{"You have captured ",1," ",2,"!"}}
+X["поймали"]=X["поймали"] or {}; X["поймали"][#X["поймали"]+1]=3211
+F[3212]={"^Вы покидаете (.-)$",{"Leave ",1}}
+X["покидаете"]=X["покидаете"] or {}; X["покидаете"][#X["покидаете"]+1]=3212
+F[3213]={"^Вы потеряли (.-)x(%-?[%d,%.]+)$",{"You've lost ",1,"x",2,"."}}
+X["потеряли"]=X["потеряли"] or {}; X["потеряли"][#X["потеряли"]+1]=3213
+F[3214]={"^Выполняется: (%-?[%d,%.]+)$",{"In Progress - ",1}}
+X["Выполняется"]=X["Выполняется"] or {}; X["Выполняется"][#X["Выполняется"]+1]=3214
+F[3215]={"^Гер%. режим: (.-)$",{"Heroic: ",1}}
+X["режим"]=X["режим"] or {}; X["режим"][#X["режим"]+1]=3215
+F[3216]={"^Заклинатель: (.-)$",{"Cast by ",1}}
+X["Заклинатель"]=X["Заклинатель"] or {}; X["Заклинатель"][#X["Заклинатель"]+1]=3216
+F[3217]={"^Закреплено: (%-?[%d,%.]+)/(%-?[%d,%.]+)$",{"Pinned ",1,"/",2}}
+X["Закреплено"]=X["Закреплено"] or {}; X["Закреплено"][#X["Закреплено"]+1]=3217
+F[3218]={"^Злой двойник (.-)$",{1,"'s Evil Twin"}}
+X["двойник"]=X["двойник"] or {}; X["двойник"][#X["двойник"]+1]=3218
+F[3219]={"^Игровой мир: (.-)$",{1," Realm"},{"Realm: ",1}}
+X["Игровой"]=X["Игровой"] or {}; X["Игровой"][#X["Игровой"]+1]=3219
+F[3220]={"^Известность: (%-?[%d,%.]+)$",{"Renown ",1}}
+X["Известность"]=X["Известность"] or {}; X["Известность"][#X["Известность"]+1]=3220
+F[3221]={"^Иллюзия чар: (.-)$",{"Illusion: ",1}}
+X["Иллюзия"]=X["Иллюзия"] or {}; X["Иллюзия"][#X["Иллюзия"]+1]=3221
+F[3222]={"^Малый %((%-?[%d,%.]+) МБ%)$",{"Small (",1,"MB)"}}
+X["Малый"]=X["Малый"] or {}; X["Малый"][#X["Малый"]+1]=3222
+F[3223]={"^На задании – (.-)$",{"On Mission - ",1}}
+X["задании"]=X["задании"] or {}; X["задании"][#X["задании"]+1]=3223
+F[3224]={"^Недостаточно (.-)$",{"Not enough ",1}}
+X["Недостаточно"]=X["Недостаточно"] or {}; X["Недостаточно"][#X["Недостаточно"]+1]=3224
+F[3225]={"^Новый баланс (.-)$",{1,"'s New Balance"}}
+X["баланс"]=X["баланс"] or {}; X["баланс"][#X["баланс"]+1]=3225
+F[3226]={"^Новый макет: (.-)$",{1," New Layout"}}
+X["Новый"]=X["Новый"] or {}; X["Новый"][#X["Новый"]+1]=3226
+F[3227]={"^Ожидание %((%-?[%d,%.]+)%)$",{"Pending (",1,")"}}
+X["Ожидание"]=X["Ожидание"] or {}; X["Ожидание"][#X["Ожидание"]+1]=3227
+F[3228]={"^Получено %((%-?[%d,%.]+)%)$",{"Received (",1,")"}}
+X["Получено"]=X["Получено"] or {}; X["Получено"][#X["Получено"]+1]=3228
+F[3229]={"^Путешествие: (.-)$",{"Travel: ",1}}
+X["Путешествие"]=X["Путешествие"] or {}; X["Путешествие"][#X["Путешествие"]+1]=3229
+F[3230]={"^Символы: (%-?[%d,%.]+)/255$",{1,"/255 Characters Used"}}
+X["Символы"]=X["Символы"] or {}; X["Символы"][#X["Символы"]+1]=3230
+F[3231]={"^Собрано %((%-?[%d,%.]+)/(%-?[%d,%.]+)%)$",{"Collected (",1,"/",2,")"}}
+X["Собрано"]=X["Собрано"] or {}; X["Собрано"][#X["Собрано"]+1]=3231
+F[3232]={"^Страница (.-) из (.-)$",{"Page ",1," of ",2}}
+X["Страница"]=X["Страница"] or {}; X["Страница"][#X["Страница"]+1]=3232
+F[3233]={"^Требуется: (.-)%.$",{"Requires ",1},{"Requires: ",1}}
+X["Требуется"]=X["Требуется"] or {}; X["Требуется"][#X["Требуется"]+1]=3233
+F[3234]={"^Уровень (.-) %((.-)%)$",{"Level ",1," (",2,")"}}
+X["Уровень"]=X["Уровень"] or {}; X["Уровень"][#X["Уровень"]+1]=3234
+F[3235]={"^прошло (%-?[%d,%.]+) мин%.$",{1," min left"}}
+X["прошло"]=X["прошло"] or {}; X["прошло"][#X["прошло"]+1]=3235
+F[3236]={"^труп питомца (.-)$",{"dead ",1," pet"}}
+X["питомца"]=X["питомца"] or {}; X["питомца"][#X["питомца"]+1]=3236
+F[3237]={"^\"(.-)\" (.-) снято (.-)%.$",{3," broke ",1," ",2,"."}}
+X["снято"]=X["снято"] or {}; X["снято"][#X["снято"]+1]=3237
+F[3238]={"^%((%-?[%d,%.]+) против (%-?[%d,%.]+)%)$",{"(",1,"v",2,")"}}
+X["против"]=X["против"] or {}; X["против"][#X["против"]+1]=3238
+F[3239]={"^%(навык %+(.-)%)$",{"(+",1," skill)"}}
+X["навык"]=X["навык"] or {}; X["навык"][#X["навык"]+1]=3239
+F[3240]={"^(%-?[%d,%.]+) заряд[аво]-$",{1," |4Charge:Charges;"}}
+X["заряд"]=X["заряд"] or {}; X["заряд"][#X["заряд"]+1]=3240
+X["заряда"]=X["заряда"] or {}; X["заряда"][#X["заряда"]+1]=3240
+X["зарядов"]=X["зарядов"] or {}; X["зарядов"][#X["зарядов"]+1]=3240
+F[3241]={"^(%-?[%d,%.]+) месяц[аве]-$",{1," |4Month:Months;"}}
+X["месяц"]=X["месяц"] or {}; X["месяц"][#X["месяц"]+1]=3241
+X["месяца"]=X["месяца"] or {}; X["месяца"][#X["месяца"]+1]=3241
+X["месяцев"]=X["месяцев"] or {}; X["месяцев"][#X["месяцев"]+1]=3241
+F[3242]={"^(%-?[%d,%.]+) недел[иья]-$",{1," |4Week:Weeks;"}}
+X["неделя"]=X["неделя"] or {}; X["неделя"][#X["неделя"]+1]=3242
+X["недели"]=X["недели"] or {}; X["недели"][#X["недели"]+1]=3242
+X["недель"]=X["недель"] or {}; X["недель"][#X["недель"]+1]=3242
+F[3243]={"^(%-?[%d,%.]+) раунд[аво]-$",{1," |4Round:Rounds;"}}
+X["раунд"]=X["раунд"] or {}; X["раунд"][#X["раунд"]+1]=3243
+X["раунда"]=X["раунда"] or {}; X["раунда"][#X["раунда"]+1]=3243
+X["раундов"]=X["раундов"] or {}; X["раундов"][#X["раундов"]+1]=3243
+F[3244]={"^(%-?[%d,%.]+) стоп[аико]-$",{1," |4Stack:Stacks;"}}
+X["стопка"]=X["стопка"] or {}; X["стопка"][#X["стопка"]+1]=3244
+X["стопки"]=X["стопки"] or {}; X["стопки"][#X["стопки"]+1]=3244
+X["стопок"]=X["стопок"] or {}; X["стопок"][#X["стопок"]+1]=3244
+F[3245]={"^(%-?[%d,%.]+)%-й уровень (.-)$",{"Level ",1," ",2}}
+X["уровень"]=X["уровень"] or {}; X["уровень"][#X["уровень"]+1]=3245
+F[3246]={"^(.-) %(внешняя%)$",{1," (External)"}}
+X["внешняя"]=X["внешняя"] or {}; X["внешняя"][#X["внешняя"]+1]=3246
+F[3247]={"^(.-) %(ежедн%.%)$",{"Daily ",1}}
+X["ежедн"]=X["ежедн"] or {}; X["ежедн"][#X["ежедн"]+1]=3247
+F[3248]={"^(.-) %(союзник%)$",{"friendly ",1}}
+X["союзник"]=X["союзник"] or {}; X["союзник"][#X["союзник"]+1]=3248
+F[3249]={"^(.-) (%-?[%d,%.]+) – уровень (%-?[%d,%.]+)$",{2," ",1," - Level ",3}}
+X["уровень"]=X["уровень"] or {}; X["уровень"][#X["уровень"]+1]=3249
+F[3250]={"^(.-) (%-?[%d,%.]+)%-го уровня$",{"Level ",2," ",1}}
+X["уровня"]=X["уровня"] or {}; X["уровня"][#X["уровня"]+1]=3250
+F[3251]={"^(.-) (.-) погибает%.$",{1," ",2," died."}}
+X["погибает"]=X["погибает"] or {}; X["погибает"][#X["погибает"]+1]=3251
+F[3252]={"^(.-) (.-)%-го уровня$",{"Level ",2," ",1}}
+X["уровня"]=X["уровня"] or {}; X["уровня"][#X["уровня"]+1]=3252
+F[3253]={"^(.-) говорит:\\32$",{1," says:\\32"}}
+X["говорит"]=X["говорит"] or {}; X["говорит"][#X["говорит"]+1]=3253
+F[3254]={"^(.-) из прошлого$",{1,"'s Past Self"}}
+X["прошлого"]=X["прошлого"] or {}; X["прошлого"][#X["прошлого"]+1]=3254
+F[3255]={"^(.-) не в сети%.$",{1," is not online."}}
+X["сети"]=X["сети"] or {}; X["сети"][#X["сети"]+1]=3255
+F[3256]={"^(.-) обретает (.-)%.$",{1," gains ",2,"."}}
+X["обретает"]=X["обретает"] or {}; X["обретает"][#X["обретает"]+1]=3256
+F[3257]={"^(.-) очков опыта$",{1," XP"}}
+X["очков"]=X["очков"] or {}; X["очков"][#X["очков"]+1]=3257
+F[3258]={"^(.-) создает: (.-)%.$",{1," creates: ",2,"."},{1," creates ",2,"."}}
+X["создает"]=X["создает"] or {}; X["создает"][#X["создает"]+1]=3258
+F[3259]={"^(.-) уровня %?%?$",{"Level ?? ",1}}
+X["уровня"]=X["уровня"] or {}; X["уровня"][#X["уровня"]+1]=3259
+F[3260]={"^(.-) – окончание$",{1," Ends"}}
+X["окончание"]=X["окончание"] or {}; X["окончание"][#X["окончание"]+1]=3260
+F[3261]={"^(.-): (.-) %+ (.-)/сек%.$",{2," ",1,", plus ",3," per sec"}}
+X["сек"]=X["сек"] or {}; X["сек"][#X["сек"]+1]=3261
+F[3262]={"^Воскрешаем: (.-)$",{"Battle rez ",1}}
+X["Воскрешаем"]=X["Воскрешаем"] or {}; X["Воскрешаем"][#X["Воскрешаем"]+1]=3262
+F[3263]={"^Дома игрока (.-)$",{1,"'s Houses"}}
+X["игрока"]=X["игрока"] or {}; X["игрока"][#X["игрока"]+1]=3263
+F[3264]={"^Загрузка: (%-?[%d,%.]+)%%$",{"Downloading: ",1,"%"}}
+X["Загрузка"]=X["Загрузка"] or {}; X["Загрузка"][#X["Загрузка"]+1]=3264
+F[3265]={"^Задания: (%-?[%d,%.]+) / (%-?[%d,%.]+)$",{"Quests: ",1," / ",2}}
+X["Задания"]=X["Задания"] or {}; X["Задания"][#X["Задания"]+1]=3265
+F[3266]={"^Запросы %((%-?[%d,%.]+)%)$",{"Requests (",1,")"}}
+X["Запросы"]=X["Запросы"] or {}; X["Запросы"][#X["Запросы"]+1]=3266
+F[3267]={"^Защитники: (.-)(%-?[%d,%.]+)/(%-?[%d,%.]+)(.-)$",{"Champions: ",1,2,"/",3,4}}
+X["Защитники"]=X["Защитники"] or {}; X["Защитники"][#X["Защитники"]+1]=3267
+F[3268]={"^Избранные: (%-?[%d,%.]+)/(%-?[%d,%.]+)$",{"Favorites ",1,"/",2}}
+X["Избранные"]=X["Избранные"] or {}; X["Избранные"][#X["Избранные"]+1]=3268
+F[3269]={"^Изобретение (.-)$",{1,"'s Invention"}}
+X["Изобретение"]=X["Изобретение"] or {}; X["Изобретение"][#X["Изобретение"]+1]=3269
+F[3270]={"^Искусность: (.-)$",{"Mastery: ",1}}
+X["Искусность"]=X["Искусность"] or {}; X["Искусность"][#X["Искусность"]+1]=3270
+F[3271]={"^Источник: (.-)%.$",{"Learned from ",1,"."}}
+X["Источник"]=X["Источник"] or {}; X["Источник"][#X["Источник"]+1]=3271
+F[3272]={"^Клавиши для (.-)$",{"Key Bindings for ",1}}
+X["Клавиши"]=X["Клавиши"] or {}; X["Клавиши"][#X["Клавиши"]+1]=3272
+F[3273]={"^Минимум (%-?[%d,%.]+) на (%-?[%d,%.]+)$",{"Minimum ",1,"v",2}}
+X["Минимум"]=X["Минимум"] or {}; X["Минимум"][#X["Минимум"]+1]=3273
+F[3274]={"^Наниматель: (.-)$",{"Hired by ",1}}
+X["Наниматель"]=X["Наниматель"] or {}; X["Наниматель"][#X["Наниматель"]+1]=3274
+F[3275]={"^Ор%. навык: (%-?[%d,%.]+)$",{"W.Skill ",1}}
+X["навык"]=X["навык"] or {}; X["навык"][#X["навык"]+1]=3275
+F[3276]={"^Очки чести: (.-)$",{1," Honor"}}
+X["чести"]=X["чести"] or {}; X["чести"][#X["чести"]+1]=3276
+F[3277]={"^Подземелье: (.-)$",{"Queued for ",1},{"Dungeon: ",1}}
+X["Подземелье"]=X["Подземелье"] or {}; X["Подземелье"][#X["Подземелье"]+1]=3277
+F[3278]={"^Покупатель: (.-)$",{"Purchased by ",1}}
+X["Покупатель"]=X["Покупатель"] or {}; X["Покупатель"][#X["Покупатель"]+1]=3278
+F[3279]={"^Получатель: (.-)$",{"Recipient: ",1},{"To ",1}}
+X["Получатель"]=X["Получатель"] or {}; X["Получатель"][#X["Получатель"]+1]=3279
+F[3280]={"^Получено: (.-)%.$",{"Received ",1,"."}}
+X["Получено"]=X["Получено"] or {}; X["Получено"][#X["Получено"]+1]=3280
+F[3281]={"^Послание от (.-)$",{"Message from ",1}}
+X["Послание"]=X["Послание"] or {}; X["Послание"][#X["Послание"]+1]=3281
+F[3282]={"^Применение: (.-)$",{"Casting ",1}}
+X["Применение"]=X["Применение"] or {}; X["Применение"][#X["Применение"]+1]=3282
+F[3283]={"^Результаты: (%-?[%d,%.]+)$",{"Results: ",1}}
+X["Результаты"]=X["Результаты"] or {}; X["Результаты"][#X["Результаты"]+1]=3283
+F[3284]={"^Рейтинг (%-?[%d,%.]+) %- (.-)$",{"Rank ",1," - ",2}}
+X["Рейтинг"]=X["Рейтинг"] or {}; X["Рейтинг"][#X["Рейтинг"]+1]=3284
+F[3285]={"^Семейство \"(.-)\"$",{1," Family"}}
+X["Семейство"]=X["Семейство"] or {}; X["Семейство"][#X["Семейство"]+1]=3285
+F[3286]={"^Соратники: (.-)(%-?[%d,%.]+)/(%-?[%d,%.]+)(.-)$",{"Followers: ",1,2,"/",3,4}}
+X["Соратники"]=X["Соратники"] or {}; X["Соратники"][#X["Соратники"]+1]=3286
+F[3287]={"^Статистика: (.-)$",{1," Stats"}}
+X["Статистика"]=X["Статистика"] or {}; X["Статистика"][#X["Статистика"]+1]=3287
+F[3288]={"^Тип района: (.-)$",{"Neighborhood Type: ",1}}
+X["района"]=X["района"] or {}; X["района"][#X["района"]+1]=3288
+F[3289]={"^Требуется \"(.-)\"$",{"Requires ",1}}
 X["Требуется"]=X["Требуется"] or {}; X["Требуется"][#X["Требуется"]+1]=3289
-F[3290]={"^Указ %-1%((.-)%)$",{1,"'s Edict"}}
-X["Указ"]=X["Указ"] or {}; X["Указ"][#X["Указ"]+1]=3290
-F[3291]={"^Шепнуть (.-):\\32$",{"Tell ",1,":\\32"}}
-X["Шепнуть"]=X["Шепнуть"] or {}; X["Шепнуть"][#X["Шепнуть"]+1]=3291
-F[3292]={"^и еще (%-?[%d,%.]+)%.%.%.$",{"and ",1," more..."}}
-X["еще"]=X["еще"] or {}; X["еще"][#X["еще"]+1]=3292
-F[3293]={"^ %((.-) назад%)$",{" ( ",1," ago )"}}
-X["назад"]=X["назад"] or {}; X["назад"][#X["назад"]+1]=3293
-F[3294]={"^\"(.-)\" – заказы$",{1," Crafting Orders"}}
-X["заказы"]=X["заказы"] or {}; X["заказы"][#X["заказы"]+1]=3294
-F[3295]={"^%((.-)%) Опыт: (.-)$",{"(",1,") XP: ",2}}
-X["Опыт"]=X["Опыт"] or {}; X["Опыт"][#X["Опыт"]+1]=3295
-F[3296]={"^%+(.-) к защите$",{"Defense +",1}}
-X["защите"]=X["защите"] or {}; X["защите"][#X["защите"]+1]=3296
-F[3297]={"^(%-?[%d,%.]+) [агделот]+$",{1," |4year:years;"}}
-X["год"]=X["год"] or {}; X["год"][#X["год"]+1]=3297
-X["года"]=X["года"] or {}; X["года"][#X["года"]+1]=3297
-X["лет"]=X["лет"] or {}; X["лет"][#X["лет"]+1]=3297
-F[3298]={"^(%-?[%d,%.]+) минут[уы]-$",{1," |4minute:minutes;"}}
-X["минуту"]=X["минуту"] or {}; X["минуту"][#X["минуту"]+1]=3298
-X["минуты"]=X["минуты"] or {}; X["минуты"][#X["минуты"]+1]=3298
-X["минут"]=X["минут"] or {}; X["минут"][#X["минут"]+1]=3298
-F[3299]={"^(%-?[%d,%.]+) ч%. (%-?[%d,%.]+) мин%.$",{1," hr ",2," min"}}
-X["мин"]=X["мин"] or {}; X["мин"][#X["мин"]+1]=3299
-F[3300]={"^(%-?[%d,%.]+)%-го уровня$",{"Level ",1}}
-X["уровня"]=X["уровня"] or {}; X["уровня"][#X["уровня"]+1]=3300
-F[3301]={"^(%-?[%d,%.]+)%-й уровень$",{"Level ",1},{"Tier ",1},{"Rank ",1}}
-X["уровень"]=X["уровень"] or {}; X["уровень"][#X["уровень"]+1]=3301
-F[3302]={"^(%-?[%d,%.]+)%. Разговор$",{1,". Conversation"}}
-X["Разговор"]=X["Разговор"] or {}; X["Разговор"][#X["Разговор"]+1]=3302
-F[3303]={"^(.-) %((%-?[%d,%.]+) заряд%)$",{1," (",2," charge)"}}
-X["заряд"]=X["заряд"] or {}; X["заряд"][#X["заряд"]+1]=3303
-F[3304]={"^(.-) %((%-?[%d,%.]+) мин%.%)$",{1," (",2," min)"}}
-X["мин"]=X["мин"] or {}; X["мин"][#X["мин"]+1]=3304
-F[3305]={"^(.-) %((%-?[%d,%.]+) сек%.%)$",{1," (",2," sec)"}}
-X["сек"]=X["сек"] or {}; X["сек"][#X["сек"]+1]=3305
-F[3306]={"^(.-) %(макрос%)$",{1," (Macro)"}}
-X["макрос"]=X["макрос"] or {}; X["макрос"][#X["макрос"]+1]=3306
-F[3307]={"^(.-) %(победы%)$",{1," Wins"}}
-X["победы"]=X["победы"] or {}; X["победы"][#X["победы"]+1]=3307
-F[3308]={"^(.-) %(удален%)$",{1," (Deleted)"}}
-X["удален"]=X["удален"] or {}; X["удален"][#X["удален"]+1]=3308
-F[3309]={"^(.-) %(шаблон%)$",{1," (Preset)"}}
-X["шаблон"]=X["шаблон"] or {}; X["шаблон"][#X["шаблон"]+1]=3309
-F[3310]={"^(.-) %- только (.-)$",{1," - ",2," Only"}}
-X["только"]=X["только"] or {}; X["только"][#X["только"]+1]=3310
-F[3311]={"^(.-) выбирает: (.-)$",{1," has chosen: ",2}}
-X["выбирает"]=X["выбирает"] or {}; X["выбирает"][#X["выбирает"]+1]=3311
-F[3312]={"^(.-) ед%. гнева$",{1," Fury"}}
-X["гнева"]=X["гнева"] or {}; X["гнева"][#X["гнева"]+1]=3312
-F[3313]={"^(.-) кричит:\\32$",{1," yells:\\32"}}
-X["кричит"]=X["кричит"] or {}; X["кричит"][#X["кричит"]+1]=3313
-F[3314]={"^(.-) побеждает (.-)$",{1," defeated ",2}}
-X["побеждает"]=X["побеждает"] or {}; X["побеждает"][#X["побеждает"]+1]=3314
-F[3315]={"^(.-) побеждает!$",{1," Wins!"}}
+F[3290]={"^Требуется (.-)%.$",{"Requires: ",1},{"Requires ",1}}
+X["Требуется"]=X["Требуется"] or {}; X["Требуется"][#X["Требуется"]+1]=3290
+F[3291]={"^Указ %-1%((.-)%)$",{1,"'s Edict"}}
+X["Указ"]=X["Указ"] or {}; X["Указ"][#X["Указ"]+1]=3291
+F[3292]={"^Шепнуть (.-):\\32$",{"Tell ",1,":\\32"}}
+X["Шепнуть"]=X["Шепнуть"] or {}; X["Шепнуть"][#X["Шепнуть"]+1]=3292
+F[3293]={"^и еще (%-?[%d,%.]+)%.%.%.$",{"and ",1," more..."}}
+X["еще"]=X["еще"] or {}; X["еще"][#X["еще"]+1]=3293
+F[3294]={"^ %((.-) назад%)$",{" ( ",1," ago )"}}
+X["назад"]=X["назад"] or {}; X["назад"][#X["назад"]+1]=3294
+F[3295]={"^\"(.-)\" – заказы$",{1," Crafting Orders"}}
+X["заказы"]=X["заказы"] or {}; X["заказы"][#X["заказы"]+1]=3295
+F[3296]={"^%((.-)%) Опыт: (.-)$",{"(",1,") XP: ",2}}
+X["Опыт"]=X["Опыт"] or {}; X["Опыт"][#X["Опыт"]+1]=3296
+F[3297]={"^%+(.-) к защите$",{"Defense +",1}}
+X["защите"]=X["защите"] or {}; X["защите"][#X["защите"]+1]=3297
+F[3298]={"^(%-?[%d,%.]+) [агделот]+$",{1," |4year:years;"}}
+X["год"]=X["год"] or {}; X["год"][#X["год"]+1]=3298
+X["года"]=X["года"] or {}; X["года"][#X["года"]+1]=3298
+X["лет"]=X["лет"] or {}; X["лет"][#X["лет"]+1]=3298
+F[3299]={"^(%-?[%d,%.]+) минут[уы]-$",{1," |4minute:minutes;"}}
+X["минуту"]=X["минуту"] or {}; X["минуту"][#X["минуту"]+1]=3299
+X["минуты"]=X["минуты"] or {}; X["минуты"][#X["минуты"]+1]=3299
+X["минут"]=X["минут"] or {}; X["минут"][#X["минут"]+1]=3299
+F[3300]={"^(%-?[%d,%.]+) ч%. (%-?[%d,%.]+) мин%.$",{1," hr ",2," min"}}
+X["мин"]=X["мин"] or {}; X["мин"][#X["мин"]+1]=3300
+F[3301]={"^(%-?[%d,%.]+)%-го уровня$",{"Level ",1}}
+X["уровня"]=X["уровня"] or {}; X["уровня"][#X["уровня"]+1]=3301
+F[3302]={"^(%-?[%d,%.]+)%-й уровень$",{"Level ",1},{"Tier ",1},{"Rank ",1}}
+X["уровень"]=X["уровень"] or {}; X["уровень"][#X["уровень"]+1]=3302
+F[3303]={"^(%-?[%d,%.]+)%. Разговор$",{1,". Conversation"}}
+X["Разговор"]=X["Разговор"] or {}; X["Разговор"][#X["Разговор"]+1]=3303
+F[3304]={"^(.-) %((%-?[%d,%.]+) заряд%)$",{1," (",2," charge)"}}
+X["заряд"]=X["заряд"] or {}; X["заряд"][#X["заряд"]+1]=3304
+F[3305]={"^(.-) %((%-?[%d,%.]+) мин%.%)$",{1," (",2," min)"}}
+X["мин"]=X["мин"] or {}; X["мин"][#X["мин"]+1]=3305
+F[3306]={"^(.-) %((%-?[%d,%.]+) сек%.%)$",{1," (",2," sec)"}}
+X["сек"]=X["сек"] or {}; X["сек"][#X["сек"]+1]=3306
+F[3307]={"^(.-) %(макрос%)$",{1," (Macro)"}}
+X["макрос"]=X["макрос"] or {}; X["макрос"][#X["макрос"]+1]=3307
+F[3308]={"^(.-) %(победы%)$",{1," Wins"}}
+X["победы"]=X["победы"] or {}; X["победы"][#X["победы"]+1]=3308
+F[3309]={"^(.-) %(удален%)$",{1," (Deleted)"}}
+X["удален"]=X["удален"] or {}; X["удален"][#X["удален"]+1]=3309
+F[3310]={"^(.-) %(шаблон%)$",{1," (Preset)"}}
+X["шаблон"]=X["шаблон"] or {}; X["шаблон"][#X["шаблон"]+1]=3310
+F[3311]={"^(.-) %- только (.-)$",{1," - ",2," Only"}}
+X["только"]=X["только"] or {}; X["только"][#X["только"]+1]=3311
+F[3312]={"^(.-) выбирает: (.-)$",{1," has chosen: ",2}}
+X["выбирает"]=X["выбирает"] or {}; X["выбирает"][#X["выбирает"]+1]=3312
+F[3313]={"^(.-) ед%. гнева$",{1," Fury"}}
+X["гнева"]=X["гнева"] or {}; X["гнева"][#X["гнева"]+1]=3313
+F[3314]={"^(.-) кричит:\\32$",{1," yells:\\32"}}
+X["кричит"]=X["кричит"] or {}; X["кричит"][#X["кричит"]+1]=3314
+F[3315]={"^(.-) побеждает (.-)$",{1," defeated ",2}}
 X["побеждает"]=X["побеждает"] or {}; X["побеждает"][#X["побеждает"]+1]=3315
-F[3316]={"^(.-) погибает%.$",{1," died."}}
-X["погибает"]=X["погибает"] or {}; X["погибает"][#X["погибает"]+1]=3316
-F[3317]={"^(.-) призывает (.-)(.-)$",{1," summons ",2,".",3}}
-X["призывает"]=X["призывает"] or {}; X["призывает"][#X["призывает"]+1]=3317
-F[3318]={"^(.-) со скидкой$",{1," Discount"}}
-X["скидкой"]=X["скидкой"] or {}; X["скидкой"][#X["скидкой"]+1]=3318
-F[3319]={"^(.-) убивает (.-)%.$",{1," killed ",2,"."}}
-X["убивает"]=X["убивает"] or {}; X["убивает"][#X["убивает"]+1]=3319
-F[3320]={"^(.-) шепчет:\\32$",{1," whispers:\\32"}}
-X["шепчет"]=X["шепчет"] or {}; X["шепчет"][#X["шепчет"]+1]=3320
-F[3321]={"^(.-) – убито: (%-?[%d,%.]+)/(%-?[%d,%.]+)$",{2,"/",3," ",1," slain"},{1," slain: ",2,"/",3}}
-X["убито"]=X["убито"] or {}; X["убито"][#X["убито"]+1]=3321
-F[3322]={"^(.-): Уровень #(%-?[%d,%.]+)$",{1,": Rank #",2}}
-X["Уровень"]=X["Уровень"] or {}; X["Уровень"][#X["Уровень"]+1]=3322
-F[3323]={"^(.-): завершено$",{1," Completed"}}
-X["завершено"]=X["завершено"] or {}; X["завершено"][#X["завершено"]+1]=3323
-F[3324]={"^(.-): отключено$",{1,", Disabled"}}
-X["отключено"]=X["отключено"] or {}; X["отключено"][#X["отключено"]+1]=3324
-F[3325]={"^(.-): противник$",{"enemy ",1}}
-X["противник"]=X["противник"] or {}; X["противник"][#X["противник"]+1]=3325
-F[3326]={"^Арена %((%-?[%d,%.]+)v(%-?[%d,%.]+)%)$",{"Arena (",2,"v",2,")"}}
-X["Арена"]=X["Арена"] or {}; X["Арена"][#X["Арена"]+1]=3326
-F[3327]={"^Ваш выбор:\n(.-)$",{"Current Choice:\n",1}}
-X["выбор"]=X["выбор"] or {}; X["выбор"][#X["выбор"]+1]=3327
-F[3328]={"^Дикое семя (.-)$",{1,"'s Wildseed"}}
-X["Дикое"]=X["Дикое"] or {}; X["Дикое"][#X["Дикое"]+1]=3328
-F[3329]={"^Дом игрока (.-)$",{1,"'s House"}}
-X["игрока"]=X["игрока"] or {}; X["игрока"][#X["игрока"]+1]=3329
-F[3330]={"^Доступно – (%-?[%d,%.]+)$",{"Available - ",1}}
-X["Доступно"]=X["Доступно"] or {}; X["Доступно"][#X["Доступно"]+1]=3330
-F[3331]={"^Доступно: (%-?[%d,%.]+)/(%-?[%d,%.]+)$",{"Available: ",1,"/",2}}
+F[3316]={"^(.-) побеждает!$",{1," Wins!"}}
+X["побеждает"]=X["побеждает"] or {}; X["побеждает"][#X["побеждает"]+1]=3316
+F[3317]={"^(.-) погибает%.$",{1," died."}}
+X["погибает"]=X["погибает"] or {}; X["погибает"][#X["погибает"]+1]=3317
+F[3318]={"^(.-) призывает (.-)(.-)$",{1," summons ",2,".",3}}
+X["призывает"]=X["призывает"] or {}; X["призывает"][#X["призывает"]+1]=3318
+F[3319]={"^(.-) со скидкой$",{1," Discount"}}
+X["скидкой"]=X["скидкой"] or {}; X["скидкой"][#X["скидкой"]+1]=3319
+F[3320]={"^(.-) убивает (.-)%.$",{1," killed ",2,"."}}
+X["убивает"]=X["убивает"] or {}; X["убивает"][#X["убивает"]+1]=3320
+F[3321]={"^(.-) шепчет:\\32$",{1," whispers:\\32"}}
+X["шепчет"]=X["шепчет"] or {}; X["шепчет"][#X["шепчет"]+1]=3321
+F[3322]={"^(.-) – убито: (%-?[%d,%.]+)/(%-?[%d,%.]+)$",{2,"/",3," ",1," slain"},{1," slain: ",2,"/",3}}
+X["убито"]=X["убито"] or {}; X["убито"][#X["убито"]+1]=3322
+F[3323]={"^(.-): Уровень #(%-?[%d,%.]+)$",{1,": Rank #",2}}
+X["Уровень"]=X["Уровень"] or {}; X["Уровень"][#X["Уровень"]+1]=3323
+F[3324]={"^(.-): завершено$",{1," Completed"}}
+X["завершено"]=X["завершено"] or {}; X["завершено"][#X["завершено"]+1]=3324
+F[3325]={"^(.-): отключено$",{1,", Disabled"}}
+X["отключено"]=X["отключено"] or {}; X["отключено"][#X["отключено"]+1]=3325
+F[3326]={"^(.-): противник$",{"enemy ",1}}
+X["противник"]=X["противник"] or {}; X["противник"][#X["противник"]+1]=3326
+F[3327]={"^Арена %((%-?[%d,%.]+)v(%-?[%d,%.]+)%)$",{"Arena (",2,"v",2,")"}}
+X["Арена"]=X["Арена"] or {}; X["Арена"][#X["Арена"]+1]=3327
+F[3328]={"^Ваш выбор:\n(.-)$",{"Current Choice:\n",1}}
+X["выбор"]=X["выбор"] or {}; X["выбор"][#X["выбор"]+1]=3328
+F[3329]={"^Дикое семя (.-)$",{1,"'s Wildseed"}}
+X["Дикое"]=X["Дикое"] or {}; X["Дикое"][#X["Дикое"]+1]=3329
+F[3330]={"^Дом игрока (.-)$",{1,"'s House"}}
+X["игрока"]=X["игрока"] or {}; X["игрока"][#X["игрока"]+1]=3330
+F[3331]={"^Доступно – (%-?[%d,%.]+)$",{"Available - ",1}}
 X["Доступно"]=X["Доступно"] or {}; X["Доступно"][#X["Доступно"]+1]=3331
-F[3332]={"^Завершено: (.-)$",{"Completed: ",1}}
-X["Завершено"]=X["Завершено"] or {}; X["Завершено"][#X["Завершено"]+1]=3332
-F[3333]={"^Заметка о (.-):$",{"Set Notes for ",1,":"}}
-X["Заметка"]=X["Заметка"] or {}; X["Заметка"][#X["Заметка"]+1]=3333
-F[3334]={"^Здоровье: (%-?[%d,%.]+)/(%-?[%d,%.]+)$",{"Health: ",1,"/",2}}
-X["Здоровье"]=X["Здоровье"] or {}; X["Здоровье"][#X["Здоровье"]+1]=3334
-F[3335]={"^Ключ: (.-) %((%-?[%d,%.]+)%)$",{"Keystone: ",1," (",2,")"}}
-X["Ключ"]=X["Ключ"] or {}; X["Ключ"][#X["Ключ"]+1]=3335
-F[3336]={"^Макс%. %((%-?[%d,%.]+)%)$",{"High (",1,")"}}
-X["Макс"]=X["Макс"] or {}; X["Макс"][#X["Макс"]+1]=3336
-F[3337]={"^Нападение: (.-)$",{"Targeted by ",1}}
-X["Нападение"]=X["Нападение"] or {}; X["Нападение"][#X["Нападение"]+1]=3337
-F[3338]={"^Норм%. %((%-?[%d,%.]+)%)$",{"Medium (",1,")"}}
-X["Норм"]=X["Норм"] or {}; X["Норм"][#X["Норм"]+1]=3338
-F[3339]={"^Окон чата: (%-?[%d,%.]+)$",{1," Chat Windows"}}
-X["Окон"]=X["Окон"] or {}; X["Окон"][#X["Окон"]+1]=3339
-F[3340]={"^Опыт дома: (%-?[%d,%.]+)$",{1," House XP"}}
-X["Опыт"]=X["Опыт"] or {}; X["Опыт"][#X["Опыт"]+1]=3340
-F[3341]={"^Оруженосец (.-)$",{1,"'s Squire"}}
-X["Оруженосец"]=X["Оруженосец"] or {}; X["Оруженосец"][#X["Оруженосец"]+1]=3341
-F[3342]={"^Очки арены (.-)$",{"Arena Points ",1}}
-X["арены"]=X["арены"] or {}; X["арены"][#X["арены"]+1]=3342
-F[3343]={"^Память: (.-) КБ$",{"AddOn Memory: ",1," KB"}}
-X["Память"]=X["Память"] or {}; X["Память"][#X["Память"]+1]=3343
-F[3344]={"^Память: (.-) МБ$",{"AddOn Memory: ",1," MB"}}
+F[3332]={"^Доступно: (%-?[%d,%.]+)/(%-?[%d,%.]+)$",{"Available: ",1,"/",2}}
+X["Доступно"]=X["Доступно"] or {}; X["Доступно"][#X["Доступно"]+1]=3332
+F[3333]={"^Завершено: (.-)$",{"Completed: ",1}}
+X["Завершено"]=X["Завершено"] or {}; X["Завершено"][#X["Завершено"]+1]=3333
+F[3334]={"^Заметка о (.-):$",{"Set Notes for ",1,":"}}
+X["Заметка"]=X["Заметка"] or {}; X["Заметка"][#X["Заметка"]+1]=3334
+F[3335]={"^Здоровье: (%-?[%d,%.]+)/(%-?[%d,%.]+)$",{"Health: ",1,"/",2}}
+X["Здоровье"]=X["Здоровье"] or {}; X["Здоровье"][#X["Здоровье"]+1]=3335
+F[3336]={"^Ключ: (.-) %((%-?[%d,%.]+)%)$",{"Keystone: ",1," (",2,")"}}
+X["Ключ"]=X["Ключ"] or {}; X["Ключ"][#X["Ключ"]+1]=3336
+F[3337]={"^Макс%. %((%-?[%d,%.]+)%)$",{"High (",1,")"}}
+X["Макс"]=X["Макс"] or {}; X["Макс"][#X["Макс"]+1]=3337
+F[3338]={"^Нападение: (.-)$",{"Targeted by ",1}}
+X["Нападение"]=X["Нападение"] or {}; X["Нападение"][#X["Нападение"]+1]=3338
+F[3339]={"^Норм%. %((%-?[%d,%.]+)%)$",{"Medium (",1,")"}}
+X["Норм"]=X["Норм"] or {}; X["Норм"][#X["Норм"]+1]=3339
+F[3340]={"^Окон чата: (%-?[%d,%.]+)$",{1," Chat Windows"}}
+X["Окон"]=X["Окон"] or {}; X["Окон"][#X["Окон"]+1]=3340
+F[3341]={"^Опыт дома: (%-?[%d,%.]+)$",{1," House XP"}}
+X["Опыт"]=X["Опыт"] or {}; X["Опыт"][#X["Опыт"]+1]=3341
+F[3342]={"^Оруженосец (.-)$",{1,"'s Squire"}}
+X["Оруженосец"]=X["Оруженосец"] or {}; X["Оруженосец"][#X["Оруженосец"]+1]=3342
+F[3343]={"^Очки арены (.-)$",{"Arena Points ",1}}
+X["арены"]=X["арены"] or {}; X["арены"][#X["арены"]+1]=3343
+F[3344]={"^Память: (.-) КБ$",{"AddOn Memory: ",1," KB"}}
 X["Память"]=X["Память"] or {}; X["Память"][#X["Память"]+1]=3344
-F[3345]={"^Переделка: (.-)$",{"Recrafting: ",1}}
-X["Переделка"]=X["Переделка"] or {}; X["Переделка"][#X["Переделка"]+1]=3345
-F[3346]={"^Подземелья (.-)$",{"Dungeons in ",1}}
-X["Подземелья"]=X["Подземелья"] or {}; X["Подземелья"][#X["Подземелья"]+1]=3346
-F[3347]={"^Потасовка: (.-)$",{"Brawl: ",1}}
-X["Потасовка"]=X["Потасовка"] or {}; X["Потасовка"][#X["Потасовка"]+1]=3347
-F[3348]={"^Прерываем: (.-)$",{"Interrupt ",1}}
-X["Прерываем"]=X["Прерываем"] or {}; X["Прерываем"][#X["Прерываем"]+1]=3348
-F[3349]={"^Применено: (.-)$",{"Cast ",1}}
-X["Применено"]=X["Применено"] or {}; X["Применено"][#X["Применено"]+1]=3349
-F[3350]={"^Прислужник (.-)$",{1,"'s Minion"}}
-X["Прислужник"]=X["Прислужник"] or {}; X["Прислужник"][#X["Прислужник"]+1]=3350
-F[3351]={"^Прогресс: (%-?[%d,%.]+)/(%-?[%d,%.]+)$",{"Creating ",1,"/",2}}
-X["Прогресс"]=X["Прогресс"] or {}; X["Прогресс"][#X["Прогресс"]+1]=3351
-F[3352]={"^Профессия: (.-)$",{"Profession: ",1}}
-X["Профессия"]=X["Профессия"] or {}; X["Профессия"][#X["Профессия"]+1]=3352
-F[3353]={"^Прочность: (.-)$",{"Health ",1},{1," Health"}}
-X["Прочность"]=X["Прочность"] or {}; X["Прочность"][#X["Прочность"]+1]=3353
-F[3354]={"^Рейтинг: (%-?[%d,%.]+); (.-)$",{1," Rating - ",2}}
-X["Рейтинг"]=X["Рейтинг"] or {}; X["Рейтинг"][#X["Рейтинг"]+1]=3354
-F[3355]={"^Репутация: (.-)$",{1," Reputation"}}
-X["Репутация"]=X["Репутация"] or {}; X["Репутация"][#X["Репутация"]+1]=3355
-F[3356]={"^Рунный меч (.-)$",{1,"'s Runeblade"}}
-X["Рунный"]=X["Рунный"] or {}; X["Рунный"][#X["Рунный"]+1]=3356
-F[3357]={"^Семейство: (.-)$",{"Family: ",1}}
-X["Семейство"]=X["Семейство"] or {}; X["Семейство"][#X["Семейство"]+1]=3357
-F[3358]={"^Создатель: (.-)$",{1," (Creator)"},{"Created by ",1}}
-X["Создатель"]=X["Создатель"] or {}; X["Создатель"][#X["Создатель"]+1]=3358
-F[3359]={"^Состояние: (%-?[%d,%.]+)$",{"Progress: ",1}}
-X["Состояние"]=X["Состояние"] or {}; X["Состояние"][#X["Состояние"]+1]=3359
-F[3360]={"^Транспорт: (.-)$",{"Mount: ",1}}
-X["Транспорт"]=X["Транспорт"] or {}; X["Транспорт"][#X["Транспорт"]+1]=3360
-F[3361]={"^Требуется: (.-)$",{"Requires ",1},{"Requires: ",1}}
-X["Требуется"]=X["Требуется"] or {}; X["Требуется"][#X["Требуется"]+1]=3361
-F[3362]={"^Уровень: (%-?[%d,%.]+)%-(%-?[%d,%.]+)$",{"Level ",1,"-",2}}
-X["Уровень"]=X["Уровень"] or {}; X["Уровень"][#X["Уровень"]+1]=3362
-F[3363]={"^противник: (.-)$",{"enemy ",1}}
-X["противник"]=X["противник"] or {}; X["противник"][#X["противник"]+1]=3363
-F[3364]={"^%((.-) назад%)$",{"(",1," ago)"}}
-X["назад"]=X["назад"] or {}; X["назад"][#X["назад"]+1]=3364
-F[3365]={"^%+(.-) к броне$",{"Armor +",1}}
-X["броне"]=X["броне"] or {}; X["броне"][#X["броне"]+1]=3365
-F[3366]={"^(%-?[%d,%.]+) к%./сек%.$",{1," FPS"}}
-X["сек"]=X["сек"] or {}; X["сек"][#X["сек"]+1]=3366
-F[3367]={"^(%-?[%d,%.]+)%-й сезон (.-)$",{2," Season ",1}}
-X["сезон"]=X["сезон"] or {}; X["сезон"][#X["сезон"]+1]=3367
-F[3368]={"^(%-?[%d,%.]+)%-я группа$",{"Group ",1}}
-X["группа"]=X["группа"] or {}; X["группа"][#X["группа"]+1]=3368
-F[3369]={"^(%-?[%d,%.]+)/(%-?[%d,%.]+) глав[ы]-$",{1,"/",2," Chapters"}}
-X["главы"]=X["главы"] or {}; X["главы"][#X["главы"]+1]=3369
-X["глав"]=X["глав"] or {}; X["глав"][#X["глав"]+1]=3369
-F[3370]={"^(.-) (.-)%. Опыт: (.-)$",{1," ",2," xp: ",3}}
-X["Опыт"]=X["Опыт"] or {}; X["Опыт"][#X["Опыт"]+1]=3370
-F[3371]={"^(.-) достигает$",{1," Has Reached"}}
-X["достигает"]=X["достигает"] or {}; X["достигает"][#X["достигает"]+1]=3371
-F[3372]={"^(.-) ед%. боли$",{1," Pain"}}
-X["боли"]=X["боли"] or {}; X["боли"][#X["боли"]+1]=3372
-F[3373]={"^(.-) наносит (.-) (.-)(.-)$",{1," strike ",2," for ",3,".",4}}
-X["наносит"]=X["наносит"] or {}; X["наносит"][#X["наносит"]+1]=3373
-F[3374]={"^(.-) побеждает$",{1," Wins"}}
-X["побеждает"]=X["побеждает"] or {}; X["побеждает"][#X["побеждает"]+1]=3374
-F[3375]={"^(.-) получает (.-)$",{1," looted ",2}}
-X["получает"]=X["получает"] or {}; X["получает"][#X["получает"]+1]=3375
-F[3376]={"^(.-) теперь (.-)%.$",{1," is now ",2,"."}}
-X["теперь"]=X["теперь"] or {}; X["теперь"][#X["теперь"]+1]=3376
-F[3377]={"^(.-) убивает (.-)!$",{1," has slain ",2,"!"}}
-X["убивает"]=X["убивает"] or {}; X["убивает"][#X["убивает"]+1]=3377
-F[3378]={"^(.-) умирает%.$",{1," has died."},{1," was destroyed."}}
-X["умирает"]=X["умирает"] or {}; X["умирает"][#X["умирает"]+1]=3378
-F[3379]={"^(.-): отмечено$",{1,", Checked"}}
-X["отмечено"]=X["отмечено"] or {}; X["отмечено"][#X["отмечено"]+1]=3379
-F[3380]={"^Вклад (.-): (%-?[%d,%.]+)%%$",{1," Participation: ",2,"%"}}
-X["Вклад"]=X["Вклад"] or {}; X["Вклад"][#X["Вклад"]+1]=3380
-F[3381]={"^Владелец: (.-)$",{"Owned By: ",1}}
-X["Владелец"]=X["Владелец"] or {}; X["Владелец"][#X["Владелец"]+1]=3381
-F[3382]={"^Готово на (.-)$",{1," Built"}}
-X["Готово"]=X["Готово"] or {}; X["Готово"][#X["Готово"]+1]=3382
-F[3383]={"^Доступно: (%-?[%d,%.]+)$",{1," recruits remaining"},{"Available: ",1},{1," available"}}
-X["Доступно"]=X["Доступно"] or {}; X["Доступно"][#X["Доступно"]+1]=3383
-F[3384]={"^Доступно: (.-)$",{1," Available"},{"Available: ",1}}
+F[3345]={"^Память: (.-) МБ$",{"AddOn Memory: ",1," MB"}}
+X["Память"]=X["Память"] or {}; X["Память"][#X["Память"]+1]=3345
+F[3346]={"^Переделка: (.-)$",{"Recrafting: ",1}}
+X["Переделка"]=X["Переделка"] or {}; X["Переделка"][#X["Переделка"]+1]=3346
+F[3347]={"^Подземелья (.-)$",{"Dungeons in ",1}}
+X["Подземелья"]=X["Подземелья"] or {}; X["Подземелья"][#X["Подземелья"]+1]=3347
+F[3348]={"^Потасовка: (.-)$",{"Brawl: ",1}}
+X["Потасовка"]=X["Потасовка"] or {}; X["Потасовка"][#X["Потасовка"]+1]=3348
+F[3349]={"^Прерываем: (.-)$",{"Interrupt ",1}}
+X["Прерываем"]=X["Прерываем"] or {}; X["Прерываем"][#X["Прерываем"]+1]=3349
+F[3350]={"^Применено: (.-)$",{"Cast ",1}}
+X["Применено"]=X["Применено"] or {}; X["Применено"][#X["Применено"]+1]=3350
+F[3351]={"^Прислужник (.-)$",{1,"'s Minion"}}
+X["Прислужник"]=X["Прислужник"] or {}; X["Прислужник"][#X["Прислужник"]+1]=3351
+F[3352]={"^Прогресс: (%-?[%d,%.]+)/(%-?[%d,%.]+)$",{"Creating ",1,"/",2}}
+X["Прогресс"]=X["Прогресс"] or {}; X["Прогресс"][#X["Прогресс"]+1]=3352
+F[3353]={"^Профессия: (.-)$",{"Profession: ",1}}
+X["Профессия"]=X["Профессия"] or {}; X["Профессия"][#X["Профессия"]+1]=3353
+F[3354]={"^Прочность: (.-)$",{"Health ",1},{1," Health"}}
+X["Прочность"]=X["Прочность"] or {}; X["Прочность"][#X["Прочность"]+1]=3354
+F[3355]={"^Рейтинг: (%-?[%d,%.]+); (.-)$",{1," Rating - ",2}}
+X["Рейтинг"]=X["Рейтинг"] or {}; X["Рейтинг"][#X["Рейтинг"]+1]=3355
+F[3356]={"^Репутация: (.-)$",{1," Reputation"}}
+X["Репутация"]=X["Репутация"] or {}; X["Репутация"][#X["Репутация"]+1]=3356
+F[3357]={"^Рунный меч (.-)$",{1,"'s Runeblade"}}
+X["Рунный"]=X["Рунный"] or {}; X["Рунный"][#X["Рунный"]+1]=3357
+F[3358]={"^Семейство: (.-)$",{"Family: ",1}}
+X["Семейство"]=X["Семейство"] or {}; X["Семейство"][#X["Семейство"]+1]=3358
+F[3359]={"^Создатель: (.-)$",{1," (Creator)"},{"Created by ",1}}
+X["Создатель"]=X["Создатель"] or {}; X["Создатель"][#X["Создатель"]+1]=3359
+F[3360]={"^Состояние: (%-?[%d,%.]+)$",{"Progress: ",1}}
+X["Состояние"]=X["Состояние"] or {}; X["Состояние"][#X["Состояние"]+1]=3360
+F[3361]={"^Транспорт: (.-)$",{"Mount: ",1}}
+X["Транспорт"]=X["Транспорт"] or {}; X["Транспорт"][#X["Транспорт"]+1]=3361
+F[3362]={"^Требуется: (.-)$",{"Requires ",1},{"Requires: ",1}}
+X["Требуется"]=X["Требуется"] or {}; X["Требуется"][#X["Требуется"]+1]=3362
+F[3363]={"^Уровень: (%-?[%d,%.]+)%-(%-?[%d,%.]+)$",{"Level ",1,"-",2}}
+X["Уровень"]=X["Уровень"] or {}; X["Уровень"][#X["Уровень"]+1]=3363
+F[3364]={"^противник: (.-)$",{"enemy ",1}}
+X["противник"]=X["противник"] or {}; X["противник"][#X["противник"]+1]=3364
+F[3365]={"^%((.-) назад%)$",{"(",1," ago)"}}
+X["назад"]=X["назад"] or {}; X["назад"][#X["назад"]+1]=3365
+F[3366]={"^%+(.-) к броне$",{"Armor +",1}}
+X["броне"]=X["броне"] or {}; X["броне"][#X["броне"]+1]=3366
+F[3367]={"^(%-?[%d,%.]+) к%./сек%.$",{1," FPS"}}
+X["сек"]=X["сек"] or {}; X["сек"][#X["сек"]+1]=3367
+F[3368]={"^(%-?[%d,%.]+)%-й сезон (.-)$",{2," Season ",1}}
+X["сезон"]=X["сезон"] or {}; X["сезон"][#X["сезон"]+1]=3368
+F[3369]={"^(%-?[%d,%.]+)%-я группа$",{"Group ",1}}
+X["группа"]=X["группа"] or {}; X["группа"][#X["группа"]+1]=3369
+F[3370]={"^(%-?[%d,%.]+)/(%-?[%d,%.]+) глав[ы]-$",{1,"/",2," Chapters"}}
+X["главы"]=X["главы"] or {}; X["главы"][#X["главы"]+1]=3370
+X["глав"]=X["глав"] or {}; X["глав"][#X["глав"]+1]=3370
+F[3371]={"^(.-) (.-)%. Опыт: (.-)$",{1," ",2," xp: ",3}}
+X["Опыт"]=X["Опыт"] or {}; X["Опыт"][#X["Опыт"]+1]=3371
+F[3372]={"^(.-) достигает$",{1," Has Reached"}}
+X["достигает"]=X["достигает"] or {}; X["достигает"][#X["достигает"]+1]=3372
+F[3373]={"^(.-) ед%. боли$",{1," Pain"}}
+X["боли"]=X["боли"] or {}; X["боли"][#X["боли"]+1]=3373
+F[3374]={"^(.-) наносит (.-) (.-)(.-)$",{1," strike ",2," for ",3,".",4}}
+X["наносит"]=X["наносит"] or {}; X["наносит"][#X["наносит"]+1]=3374
+F[3375]={"^(.-) побеждает$",{1," Wins"}}
+X["побеждает"]=X["побеждает"] or {}; X["побеждает"][#X["побеждает"]+1]=3375
+F[3376]={"^(.-) получает (.-)$",{1," looted ",2}}
+X["получает"]=X["получает"] or {}; X["получает"][#X["получает"]+1]=3376
+F[3377]={"^(.-) теперь (.-)%.$",{1," is now ",2,"."}}
+X["теперь"]=X["теперь"] or {}; X["теперь"][#X["теперь"]+1]=3377
+F[3378]={"^(.-) убивает (.-)!$",{1," has slain ",2,"!"}}
+X["убивает"]=X["убивает"] or {}; X["убивает"][#X["убивает"]+1]=3378
+F[3379]={"^(.-) умирает%.$",{1," has died."},{1," was destroyed."}}
+X["умирает"]=X["умирает"] or {}; X["умирает"][#X["умирает"]+1]=3379
+F[3380]={"^(.-): отмечено$",{1,", Checked"}}
+X["отмечено"]=X["отмечено"] or {}; X["отмечено"][#X["отмечено"]+1]=3380
+F[3381]={"^Вклад (.-): (%-?[%d,%.]+)%%$",{1," Participation: ",2,"%"}}
+X["Вклад"]=X["Вклад"] or {}; X["Вклад"][#X["Вклад"]+1]=3381
+F[3382]={"^Владелец: (.-)$",{"Owned By: ",1}}
+X["Владелец"]=X["Владелец"] or {}; X["Владелец"][#X["Владелец"]+1]=3382
+F[3383]={"^Готово на (.-)$",{1," Built"}}
+X["Готово"]=X["Готово"] or {}; X["Готово"][#X["Готово"]+1]=3383
+F[3384]={"^Доступно: (%-?[%d,%.]+)$",{1," recruits remaining"},{"Available: ",1},{1," available"}}
 X["Доступно"]=X["Доступно"] or {}; X["Доступно"][#X["Доступно"]+1]=3384
-F[3385]={"^Завершено (.-)$",{"Completed ",1}}
-X["Завершено"]=X["Завершено"] or {}; X["Завершено"][#X["Завершено"]+1]=3385
-F[3386]={"^Здоровье: (%-?[%d,%.]+)$",{1," Health"},{"Health ",1}}
-X["Здоровье"]=X["Здоровье"] or {}; X["Здоровье"][#X["Здоровье"]+1]=3386
-F[3387]={"^Здоровье: (.-)$",{1," Health"}}
+F[3385]={"^Доступно: (.-)$",{1," Available"},{"Available: ",1}}
+X["Доступно"]=X["Доступно"] or {}; X["Доступно"][#X["Доступно"]+1]=3385
+F[3386]={"^Завершено (.-)$",{"Completed ",1}}
+X["Завершено"]=X["Завершено"] or {}; X["Завершено"][#X["Завершено"]+1]=3386
+F[3387]={"^Здоровье: (%-?[%d,%.]+)$",{1," Health"},{"Health ",1}}
 X["Здоровье"]=X["Здоровье"] or {}; X["Здоровье"][#X["Здоровье"]+1]=3387
-F[3388]={"^Иллюзия \"(.-)\"$",{"Illusion: ",1}}
-X["Иллюзия"]=X["Иллюзия"] or {}; X["Иллюзия"][#X["Иллюзия"]+1]=3388
-F[3389]={"^Источник: (.-)$",{"Source: ",1}}
-X["Источник"]=X["Источник"] or {}; X["Источник"][#X["Источник"]+1]=3389
-F[3390]={"^Исцеляем: (.-)$",{"Heal ",1}}
-X["Исцеляем"]=X["Исцеляем"] or {}; X["Исцеляем"][#X["Исцеляем"]+1]=3390
-F[3391]={"^Качество: (.-)$",{"Quality: ",1}}
-X["Качество"]=X["Качество"] or {}; X["Качество"][#X["Качество"]+1]=3391
-F[3392]={"^Комплект: (.-)$",{"Set: ",1}}
-X["Комплект"]=X["Комплект"] or {}; X["Комплект"][#X["Комплект"]+1]=3392
-F[3393]={"^Курсор: (%-?[%d,%.]+), (%-?[%d,%.]+)$",{"Cursor: ",1,", ",2}}
-X["Курсор"]=X["Курсор"] or {}; X["Курсор"][#X["Курсор"]+1]=3393
-F[3394]={"^Курсор: (.-), (.-)$",{"Cursor: ",1,", ",2}}
+F[3388]={"^Здоровье: (.-)$",{1," Health"}}
+X["Здоровье"]=X["Здоровье"] or {}; X["Здоровье"][#X["Здоровье"]+1]=3388
+F[3389]={"^Иллюзия \"(.-)\"$",{"Illusion: ",1}}
+X["Иллюзия"]=X["Иллюзия"] or {}; X["Иллюзия"][#X["Иллюзия"]+1]=3389
+F[3390]={"^Источник: (.-)$",{"Source: ",1}}
+X["Источник"]=X["Источник"] or {}; X["Источник"][#X["Источник"]+1]=3390
+F[3391]={"^Исцеляем: (.-)$",{"Heal ",1}}
+X["Исцеляем"]=X["Исцеляем"] or {}; X["Исцеляем"][#X["Исцеляем"]+1]=3391
+F[3392]={"^Качество: (.-)$",{"Quality: ",1}}
+X["Качество"]=X["Качество"] or {}; X["Качество"][#X["Качество"]+1]=3392
+F[3393]={"^Комплект: (.-)$",{"Set: ",1}}
+X["Комплект"]=X["Комплект"] or {}; X["Комплект"][#X["Комплект"]+1]=3393
+F[3394]={"^Курсор: (%-?[%d,%.]+), (%-?[%d,%.]+)$",{"Cursor: ",1,", ",2}}
 X["Курсор"]=X["Курсор"] or {}; X["Курсор"][#X["Курсор"]+1]=3394
-F[3395]={"^Медиум: (.-)%.$",{"Soulbound with ",1,"."}}
-X["Медиум"]=X["Медиум"] or {}; X["Медиум"][#X["Медиум"]+1]=3395
-F[3396]={"^Мин%. %((%-?[%d,%.]+)%)$",{"Low (",1,")"}}
-X["Мин"]=X["Мин"] or {}; X["Мин"][#X["Мин"]+1]=3396
-F[3397]={"^Название: (.-)$",{"Name: ",1}}
-X["Название"]=X["Название"] or {}; X["Название"][#X["Название"]+1]=3397
-F[3398]={"^Название|n(.-)$",{"Name|n",1}}
+F[3395]={"^Курсор: (.-), (.-)$",{"Cursor: ",1,", ",2}}
+X["Курсор"]=X["Курсор"] or {}; X["Курсор"][#X["Курсор"]+1]=3395
+F[3396]={"^Медиум: (.-)%.$",{"Soulbound with ",1,"."}}
+X["Медиум"]=X["Медиум"] or {}; X["Медиум"][#X["Медиум"]+1]=3396
+F[3397]={"^Мин%. %((%-?[%d,%.]+)%)$",{"Low (",1,")"}}
+X["Мин"]=X["Мин"] or {}; X["Мин"][#X["Мин"]+1]=3397
+F[3398]={"^Название: (.-)$",{"Name: ",1}}
 X["Название"]=X["Название"] or {}; X["Название"][#X["Название"]+1]=3398
-F[3399]={"^Ненависть (.-)$",{1,"'s Hatred"}}
-X["Ненависть"]=X["Ненависть"] or {}; X["Ненависть"][#X["Ненависть"]+1]=3399
-F[3400]={"^Осталось: (.-)$",{"(",1," Remaining)"},{1," left"},{"Time Left: ",1},{"Time Remaining: ",1}}
-X["Осталось"]=X["Осталось"] or {}; X["Осталось"][#X["Осталось"]+1]=3400
-F[3401]={"^Отголосок (.-)$",{"Memory of ",1}}
-X["Отголосок"]=X["Отголосок"] or {}; X["Отголосок"][#X["Отголосок"]+1]=3401
-F[3402]={"^Поклонник (.-)$",{1,"'s Admirer"}}
-X["Поклонник"]=X["Поклонник"] or {}; X["Поклонник"][#X["Поклонник"]+1]=3402
-F[3403]={"^Поле боя: (.-)$",{"Battleground: ",1}}
-X["Поле"]=X["Поле"] or {}; X["Поле"][#X["Поле"]+1]=3403
-F[3404]={"^Помощница (.-)$",{1,"'s Assistant"}}
-X["Помощница"]=X["Помощница"] or {}; X["Помощница"][#X["Помощница"]+1]=3404
-F[3405]={"^Предметы: (%-?[%d,%.]+)$",{1," Items"},{"Items: ",1}}
-X["Предметы"]=X["Предметы"] or {}; X["Предметы"][#X["Предметы"]+1]=3405
-F[3406]={"^Прервано: (.-)$",{"Interrupted: ",1}}
-X["Прервано"]=X["Прервано"] or {}; X["Прервано"][#X["Прервано"]+1]=3406
-F[3407]={"^Приглашен (.-)$",{"Invited by ",1}}
-X["Приглашен"]=X["Приглашен"] or {}; X["Приглашен"][#X["Приглашен"]+1]=3407
-F[3408]={"^Применить (.-)$",{"Apply ",1}}
-X["Применить"]=X["Применить"] or {}; X["Применить"][#X["Применить"]+1]=3408
-F[3409]={"^Прицел: (%-?[%d,%.]+), (%-?[%d,%.]+)$",{"Crosshair: ",1,", ",2}}
-X["Прицел"]=X["Прицел"] or {}; X["Прицел"][#X["Прицел"]+1]=3409
-F[3410]={"^Прицел: (.-), (.-)$",{"Crosshair: ",1,", ",2}}
+F[3399]={"^Название|n(.-)$",{"Name|n",1}}
+X["Название"]=X["Название"] or {}; X["Название"][#X["Название"]+1]=3399
+F[3400]={"^Ненависть (.-)$",{1,"'s Hatred"}}
+X["Ненависть"]=X["Ненависть"] or {}; X["Ненависть"][#X["Ненависть"]+1]=3400
+F[3401]={"^Осталось: (.-)$",{"(",1," Remaining)"},{1," left"},{"Time Left: ",1},{"Time Remaining: ",1}}
+X["Осталось"]=X["Осталось"] or {}; X["Осталось"][#X["Осталось"]+1]=3401
+F[3402]={"^Отголосок (.-)$",{"Memory of ",1}}
+X["Отголосок"]=X["Отголосок"] or {}; X["Отголосок"][#X["Отголосок"]+1]=3402
+F[3403]={"^Поклонник (.-)$",{1,"'s Admirer"}}
+X["Поклонник"]=X["Поклонник"] or {}; X["Поклонник"][#X["Поклонник"]+1]=3403
+F[3404]={"^Поле боя: (.-)$",{"Battleground: ",1}}
+X["Поле"]=X["Поле"] or {}; X["Поле"][#X["Поле"]+1]=3404
+F[3405]={"^Помощница (.-)$",{1,"'s Assistant"}}
+X["Помощница"]=X["Помощница"] or {}; X["Помощница"][#X["Помощница"]+1]=3405
+F[3406]={"^Предметы: (%-?[%d,%.]+)$",{1," Items"},{"Items: ",1}}
+X["Предметы"]=X["Предметы"] or {}; X["Предметы"][#X["Предметы"]+1]=3406
+F[3407]={"^Прервано: (.-)$",{"Interrupted: ",1}}
+X["Прервано"]=X["Прервано"] or {}; X["Прервано"][#X["Прервано"]+1]=3407
+F[3408]={"^Приглашен (.-)$",{"Invited by ",1}}
+X["Приглашен"]=X["Приглашен"] or {}; X["Приглашен"][#X["Приглашен"]+1]=3408
+F[3409]={"^Применить (.-)$",{"Apply ",1}}
+X["Применить"]=X["Применить"] or {}; X["Применить"][#X["Применить"]+1]=3409
+F[3410]={"^Прицел: (%-?[%d,%.]+), (%-?[%d,%.]+)$",{"Crosshair: ",1,", ",2}}
 X["Прицел"]=X["Прицел"] or {}; X["Прицел"][#X["Прицел"]+1]=3410
-F[3411]={"^Служитель (.-)$",{1,"'s Enforcer"}}
-X["Служитель"]=X["Служитель"] or {}; X["Служитель"][#X["Служитель"]+1]=3411
-F[3412]={"^Содержит: (.-)$",{"Contains: ",1}}
-X["Содержит"]=X["Содержит"] or {}; X["Содержит"][#X["Содержит"]+1]=3412
-F[3413]={"^Создание: (.-)$",{"Created: ",1}}
-X["Создание"]=X["Создание"] or {}; X["Создание"][#X["Создание"]+1]=3413
-F[3414]={"^Таланты – (.-)$",{"Talents - ",1}}
-X["Таланты"]=X["Таланты"] or {}; X["Таланты"][#X["Таланты"]+1]=3414
-F[3415]={"^Торговец: (.-)$",{"Vendor: ",1}}
-X["Торговец"]=X["Торговец"] or {}; X["Торговец"][#X["Торговец"]+1]=3415
-F[3416]={"^Требуется (.-)$",{"Requires ",1}}
-X["Требуется"]=X["Требуется"] or {}; X["Требуется"][#X["Требуется"]+1]=3416
-F[3417]={"^Уже есть: (%-?[%d,%.]+)$",{"Owned: ",1}}
-X["есть"]=X["есть"] or {}; X["есть"][#X["есть"]+1]=3417
-F[3418]={"^Уровень: (%-?[%d,%.]+)/(%-?[%d,%.]+)$",{"Level ",1,"/",2}}
-X["Уровень"]=X["Уровень"] or {}; X["Уровень"][#X["Уровень"]+1]=3418
-F[3419]={"^Честь: (%-?[%d,%.]+) / (%-?[%d,%.]+)$",{"Honor ",1," / ",2}}
-X["Честь"]=X["Честь"] or {}; X["Честь"][#X["Честь"]+1]=3419
-F[3420]={"^  против (.-)$",{"  vs ",1}}
-X["против"]=X["против"] or {}; X["против"][#X["против"]+1]=3420
-F[3421]={"^%+(.-) к духу$",{"+",1," Spirit"},{"Spirit +",1}}
-X["духу"]=X["духу"] or {}; X["духу"][#X["духу"]+1]=3421
-F[3422]={"^%+(.-) к силе$",{"Strength +",1},{"+",1," Strength"}}
-X["силе"]=X["силе"] or {}; X["силе"][#X["силе"]+1]=3422
-F[3423]={"^(%-?[%d,%.]+)%-Е МЕСТО$",{"YOU PLACED #",1}}
-X["МЕСТО"]=X["МЕСТО"] or {}; X["МЕСТО"][#X["МЕСТО"]+1]=3423
-F[3424]={"^(%-?[%d,%.]+)/(%-?[%d,%.]+) игроков$",{1,"/",2," Players"}}
-X["игроков"]=X["игроков"] or {}; X["игроков"][#X["игроков"]+1]=3424
-F[3425]={"^(.-) %(труп%)$",{"dead ",1}}
-X["труп"]=X["труп"] or {}; X["труп"][#X["труп"]+1]=3425
-F[3426]={"^(.-) (.-)|nОпыт: (.-)$",{1," ",2,"|nxp: ",3}}
-X["Опыт"]=X["Опыт"] or {}; X["Опыт"][#X["Опыт"]+1]=3426
-F[3427]={"^(.-) В группе$",{1," In a Group"}}
-X["группе"]=X["группе"] or {}; X["группе"][#X["группе"]+1]=3427
-F[3428]={"^(.-) в клетке$",{"Caged ",1}}
-X["клетке"]=X["клетке"] or {}; X["клетке"][#X["клетке"]+1]=3428
-F[3429]={"^(.-) падает%.$",{1," collapses."}}
-X["падает"]=X["падает"] or {}; X["падает"][#X["падает"]+1]=3429
-F[3430]={"^(.-) рейтинга$",{1," Rating"}}
-X["рейтинга"]=X["рейтинга"] or {}; X["рейтинга"][#X["рейтинга"]+1]=3430
-F[3431]={"^(.-) рун[аы]-$",{1," |4Rune:Runes;"}}
-X["руна"]=X["руна"] or {}; X["руна"][#X["руна"]+1]=3431
-X["руны"]=X["руны"] or {}; X["руны"][#X["руны"]+1]=3431
-X["рун"]=X["рун"] or {}; X["рун"][#X["рун"]+1]=3431
-F[3432]={"^(.-) создает (.-)$",{1," crafted ",2}}
-X["создает"]=X["создает"] or {}; X["создает"][#X["создает"]+1]=3432
-F[3433]={"^(.-) – начало$",{1," Begins"}}
-X["начало"]=X["начало"] or {}; X["начало"][#X["начало"]+1]=3433
-F[3434]={"^(.-), навыки:$",{1," Skills:"}}
-X["навыки"]=X["навыки"] or {}; X["навыки"][#X["навыки"]+1]=3434
-F[3435]={"^(.-): выбрано$",{1,", Selected"}}
-X["выбрано"]=X["выбрано"] or {}; X["выбрано"][#X["выбрано"]+1]=3435
-F[3436]={"^(.-): заметки$",{1," Info"}}
-X["заметки"]=X["заметки"] or {}; X["заметки"][#X["заметки"]+1]=3436
-F[3437]={"^Алчность (.-)$",{1,"'s Greed"}}
-X["Алчность"]=X["Алчность"] or {}; X["Алчность"][#X["Алчность"]+1]=3437
-F[3438]={"^Атакуем: (.-)$",{"Attack ",1}}
-X["Атакуем"]=X["Атакуем"] or {}; X["Атакуем"][#X["Атакуем"]+1]=3438
-F[3439]={"^Аукционы (.-)$",{1,"'s Auctions"}}
-X["Аукционы"]=X["Аукционы"] or {}; X["Аукционы"][#X["Аукционы"]+1]=3439
-F[3440]={"^В игре: (.-)/(.-)$",{1,"/",2," Online"}}
-X["игре"]=X["игре"] or {}; X["игре"][#X["игре"]+1]=3440
-F[3441]={"^Гильдия: (.-)$",{"Guild: ",1}}
-X["Гильдия"]=X["Гильдия"] or {}; X["Гильдия"][#X["Гильдия"]+1]=3441
-F[3442]={"^Действия (.-)$",{"What did ",1," do?"}}
-X["Действия"]=X["Действия"] or {}; X["Действия"][#X["Действия"]+1]=3442
-F[3443]={"^Еще раз: (.-)$",{"Replay: ",1}}
-X["Еще"]=X["Еще"] or {}; X["Еще"][#X["Еще"]+1]=3443
-F[3444]={"^Журнал \"(.-)\"$",{1,"  Log"}}
-X["Журнал"]=X["Журнал"] or {}; X["Журнал"][#X["Журнал"]+1]=3444
-F[3445]={"^Задание: (.-)$",{"Mission: ",1}}
-X["Задание"]=X["Задание"] or {}; X["Задание"][#X["Задание"]+1]=3445
-F[3446]={"^Задания: (%-?[%d,%.]+)$",{"Available Missions - ",1}}
-X["Задания"]=X["Задания"] or {}; X["Задания"][#X["Задания"]+1]=3446
-F[3447]={"^Защитник (.-)$",{1,"'s Champion"}}
-X["Защитник"]=X["Защитник"] or {}; X["Защитник"][#X["Защитник"]+1]=3447
-F[3448]={"^Золото: (%-?[%d,%.]+)/(%-?[%d,%.]+)$",{"Gold: ",1,"/",2}}
-X["Золото"]=X["Золото"] or {}; X["Золото"][#X["Золото"]+1]=3448
-F[3449]={"^Игрок: (%-?[%d,%.]+), (%-?[%d,%.]+)$",{"Player: ",1,", ",2}}
-X["Игрок"]=X["Игрок"] or {}; X["Игрок"][#X["Игрок"]+1]=3449
-F[3450]={"^Игрок: (.-), (.-)$",{"Player: ",1,", ",2}}
+F[3411]={"^Прицел: (.-), (.-)$",{"Crosshair: ",1,", ",2}}
+X["Прицел"]=X["Прицел"] or {}; X["Прицел"][#X["Прицел"]+1]=3411
+F[3412]={"^Служитель (.-)$",{1,"'s Enforcer"}}
+X["Служитель"]=X["Служитель"] or {}; X["Служитель"][#X["Служитель"]+1]=3412
+F[3413]={"^Содержит: (.-)$",{"Contains: ",1}}
+X["Содержит"]=X["Содержит"] or {}; X["Содержит"][#X["Содержит"]+1]=3413
+F[3414]={"^Создание: (.-)$",{"Created: ",1}}
+X["Создание"]=X["Создание"] or {}; X["Создание"][#X["Создание"]+1]=3414
+F[3415]={"^Таланты – (.-)$",{"Talents - ",1}}
+X["Таланты"]=X["Таланты"] or {}; X["Таланты"][#X["Таланты"]+1]=3415
+F[3416]={"^Торговец: (.-)$",{"Vendor: ",1}}
+X["Торговец"]=X["Торговец"] or {}; X["Торговец"][#X["Торговец"]+1]=3416
+F[3417]={"^Требуется (.-)$",{"Requires ",1}}
+X["Требуется"]=X["Требуется"] or {}; X["Требуется"][#X["Требуется"]+1]=3417
+F[3418]={"^Уже есть: (%-?[%d,%.]+)$",{"Owned: ",1}}
+X["есть"]=X["есть"] or {}; X["есть"][#X["есть"]+1]=3418
+F[3419]={"^Уровень: (%-?[%d,%.]+)/(%-?[%d,%.]+)$",{"Level ",1,"/",2}}
+X["Уровень"]=X["Уровень"] or {}; X["Уровень"][#X["Уровень"]+1]=3419
+F[3420]={"^Честь: (%-?[%d,%.]+) / (%-?[%d,%.]+)$",{"Honor ",1," / ",2}}
+X["Честь"]=X["Честь"] or {}; X["Честь"][#X["Честь"]+1]=3420
+F[3421]={"^  против (.-)$",{"  vs ",1}}
+X["против"]=X["против"] or {}; X["против"][#X["против"]+1]=3421
+F[3422]={"^%+(.-) к духу$",{"+",1," Spirit"},{"Spirit +",1}}
+X["духу"]=X["духу"] or {}; X["духу"][#X["духу"]+1]=3422
+F[3423]={"^%+(.-) к силе$",{"Strength +",1},{"+",1," Strength"}}
+X["силе"]=X["силе"] or {}; X["силе"][#X["силе"]+1]=3423
+F[3424]={"^(%-?[%d,%.]+)%-Е МЕСТО$",{"YOU PLACED #",1}}
+X["МЕСТО"]=X["МЕСТО"] or {}; X["МЕСТО"][#X["МЕСТО"]+1]=3424
+F[3425]={"^(%-?[%d,%.]+)/(%-?[%d,%.]+) игроков$",{1,"/",2," Players"}}
+X["игроков"]=X["игроков"] or {}; X["игроков"][#X["игроков"]+1]=3425
+F[3426]={"^(.-) %(труп%)$",{"dead ",1}}
+X["труп"]=X["труп"] or {}; X["труп"][#X["труп"]+1]=3426
+F[3427]={"^(.-) (.-)|nОпыт: (.-)$",{1," ",2,"|nxp: ",3}}
+X["Опыт"]=X["Опыт"] or {}; X["Опыт"][#X["Опыт"]+1]=3427
+F[3428]={"^(.-) В группе$",{1," In a Group"}}
+X["группе"]=X["группе"] or {}; X["группе"][#X["группе"]+1]=3428
+F[3429]={"^(.-) в клетке$",{"Caged ",1}}
+X["клетке"]=X["клетке"] or {}; X["клетке"][#X["клетке"]+1]=3429
+F[3430]={"^(.-) падает%.$",{1," collapses."}}
+X["падает"]=X["падает"] or {}; X["падает"][#X["падает"]+1]=3430
+F[3431]={"^(.-) рейтинга$",{1," Rating"}}
+X["рейтинга"]=X["рейтинга"] or {}; X["рейтинга"][#X["рейтинга"]+1]=3431
+F[3432]={"^(.-) рун[аы]-$",{1," |4Rune:Runes;"}}
+X["руна"]=X["руна"] or {}; X["руна"][#X["руна"]+1]=3432
+X["руны"]=X["руны"] or {}; X["руны"][#X["руны"]+1]=3432
+X["рун"]=X["рун"] or {}; X["рун"][#X["рун"]+1]=3432
+F[3433]={"^(.-) создает (.-)$",{1," crafted ",2}}
+X["создает"]=X["создает"] or {}; X["создает"][#X["создает"]+1]=3433
+F[3434]={"^(.-) – начало$",{1," Begins"}}
+X["начало"]=X["начало"] or {}; X["начало"][#X["начало"]+1]=3434
+F[3435]={"^(.-), навыки:$",{1," Skills:"}}
+X["навыки"]=X["навыки"] or {}; X["навыки"][#X["навыки"]+1]=3435
+F[3436]={"^(.-): выбрано$",{1,", Selected"}}
+X["выбрано"]=X["выбрано"] or {}; X["выбрано"][#X["выбрано"]+1]=3436
+F[3437]={"^(.-): заметки$",{1," Info"}}
+X["заметки"]=X["заметки"] or {}; X["заметки"][#X["заметки"]+1]=3437
+F[3438]={"^Алчность (.-)$",{1,"'s Greed"}}
+X["Алчность"]=X["Алчность"] or {}; X["Алчность"][#X["Алчность"]+1]=3438
+F[3439]={"^Атакуем: (.-)$",{"Attack ",1}}
+X["Атакуем"]=X["Атакуем"] or {}; X["Атакуем"][#X["Атакуем"]+1]=3439
+F[3440]={"^Аукционы (.-)$",{1,"'s Auctions"}}
+X["Аукционы"]=X["Аукционы"] or {}; X["Аукционы"][#X["Аукционы"]+1]=3440
+F[3441]={"^В игре: (.-)/(.-)$",{1,"/",2," Online"}}
+X["игре"]=X["игре"] or {}; X["игре"][#X["игре"]+1]=3441
+F[3442]={"^Гильдия: (.-)$",{"Guild: ",1}}
+X["Гильдия"]=X["Гильдия"] or {}; X["Гильдия"][#X["Гильдия"]+1]=3442
+F[3443]={"^Действия (.-)$",{"What did ",1," do?"}}
+X["Действия"]=X["Действия"] or {}; X["Действия"][#X["Действия"]+1]=3443
+F[3444]={"^Еще раз: (.-)$",{"Replay: ",1}}
+X["Еще"]=X["Еще"] or {}; X["Еще"][#X["Еще"]+1]=3444
+F[3445]={"^Журнал \"(.-)\"$",{1,"  Log"}}
+X["Журнал"]=X["Журнал"] or {}; X["Журнал"][#X["Журнал"]+1]=3445
+F[3446]={"^Задание: (.-)$",{"Mission: ",1}}
+X["Задание"]=X["Задание"] or {}; X["Задание"][#X["Задание"]+1]=3446
+F[3447]={"^Задания: (%-?[%d,%.]+)$",{"Available Missions - ",1}}
+X["Задания"]=X["Задания"] or {}; X["Задания"][#X["Задания"]+1]=3447
+F[3448]={"^Защитник (.-)$",{1,"'s Champion"}}
+X["Защитник"]=X["Защитник"] or {}; X["Защитник"][#X["Защитник"]+1]=3448
+F[3449]={"^Золото: (%-?[%d,%.]+)/(%-?[%d,%.]+)$",{"Gold: ",1,"/",2}}
+X["Золото"]=X["Золото"] or {}; X["Золото"][#X["Золото"]+1]=3449
+F[3450]={"^Игрок: (%-?[%d,%.]+), (%-?[%d,%.]+)$",{"Player: ",1,", ",2}}
 X["Игрок"]=X["Игрок"] or {}; X["Игрок"][#X["Игрок"]+1]=3450
-F[3451]={"^Изучить: (.-)$",{"Learn ",1}}
-X["Изучить"]=X["Изучить"] or {}; X["Изучить"][#X["Изучить"]+1]=3451
-F[3452]={"^Каждые (%-?[%d,%.]+)%%$",{"Every ",1,"%"}}
-X["Каждые"]=X["Каждые"] or {}; X["Каждые"][#X["Каждые"]+1]=3452
-F[3453]={"^Команда: (.-)$",{"Petition: ",1}}
-X["Команда"]=X["Команда"] or {}; X["Команда"][#X["Команда"]+1]=3453
-F[3454]={"^Механизм (.-)$",{1,"'s Automaton"}}
-X["Механизм"]=X["Механизм"] or {}; X["Механизм"][#X["Механизм"]+1]=3454
-F[3455]={"^Награда: (.-)$",{"Reward:  ",1}}
-X["Награда"]=X["Награда"] or {}; X["Награда"][#X["Награда"]+1]=3455
-F[3456]={"^Оболочка (.-)$",{1,"'s Husk"}}
-X["Оболочка"]=X["Оболочка"] or {}; X["Оболочка"][#X["Оболочка"]+1]=3456
-F[3457]={"^Опыт: (.-) / (.-)$",{"XP ",1," / ",2}}
-X["Опыт"]=X["Опыт"] or {}; X["Опыт"][#X["Опыт"]+1]=3457
-F[3458]={"^Осталось (.-)$",{1," Remaining"}}
-X["Осталось"]=X["Осталось"] or {}; X["Осталось"][#X["Осталось"]+1]=3458
-F[3459]={"^Отменить (.-)$",{"Cancel ",1}}
-X["Отменить"]=X["Отменить"] or {}; X["Отменить"][#X["Отменить"]+1]=3459
-F[3460]={"^Передать (.-)$",{"Give to ",1}}
-X["Передать"]=X["Передать"] or {}; X["Передать"][#X["Передать"]+1]=3460
-F[3461]={"^Продано: (.-)$",{1," - Sold"}}
-X["Продано"]=X["Продано"] or {}; X["Продано"][#X["Продано"]+1]=3461
-F[3462]={"^Процент: (%-?[%d,%.]+)$",{1," percent"}}
-X["Процент"]=X["Процент"] or {}; X["Процент"][#X["Процент"]+1]=3462
-F[3463]={"^Рейтинг: (%-?[%d,%.]+)$",{1," Rating"}}
-X["Рейтинг"]=X["Рейтинг"] or {}; X["Рейтинг"][#X["Рейтинг"]+1]=3463
-F[3464]={"^Смертей: (%-?[%d,%.]+)$",{1," Deaths"}}
-X["Смертей"]=X["Смертей"] or {}; X["Смертей"][#X["Смертей"]+1]=3464
-F[3465]={"^Создание (.-)$",{1,"'s Creation"},{1,"'s Construct"}}
-X["Создание"]=X["Создание"] or {}; X["Создание"][#X["Создание"]+1]=3465
-F[3466]={"^Соперник (.-)$",{1,"'s Opponent"}}
-X["Соперник"]=X["Соперник"] or {}; X["Соперник"][#X["Соперник"]+1]=3466
-F[3467]={"^Соратник (.-)$",{1,"'s Confidant"}}
-X["Соратник"]=X["Соратник"] or {}; X["Соратник"][#X["Соратник"]+1]=3467
-F[3468]={"^Спутник: (.-)$",{"Companion: ",1}}
-X["Спутник"]=X["Спутник"] or {}; X["Спутник"][#X["Спутник"]+1]=3468
-F[3469]={"^Стр%. (.-) / (.-)$",{"Page ",1," / ",2}}
-X["Стр"]=X["Стр"] or {}; X["Стр"][#X["Стр"]+1]=3469
-F[3470]={"^Уровень (%-?[%d,%.]+)/(%-?[%d,%.]+)$",{"Rank ",1,"/",2}}
-X["Уровень"]=X["Уровень"] or {}; X["Уровень"][#X["Уровень"]+1]=3470
-F[3471]={"^Уровень (.-)/(.-)$",{"Rank ",1,"/",2}}
+F[3451]={"^Игрок: (.-), (.-)$",{"Player: ",1,", ",2}}
+X["Игрок"]=X["Игрок"] or {}; X["Игрок"][#X["Игрок"]+1]=3451
+F[3452]={"^Изучить: (.-)$",{"Learn ",1}}
+X["Изучить"]=X["Изучить"] or {}; X["Изучить"][#X["Изучить"]+1]=3452
+F[3453]={"^Каждые (%-?[%d,%.]+)%%$",{"Every ",1,"%"}}
+X["Каждые"]=X["Каждые"] or {}; X["Каждые"][#X["Каждые"]+1]=3453
+F[3454]={"^Команда: (.-)$",{"Petition: ",1}}
+X["Команда"]=X["Команда"] or {}; X["Команда"][#X["Команда"]+1]=3454
+F[3455]={"^Механизм (.-)$",{1,"'s Automaton"}}
+X["Механизм"]=X["Механизм"] or {}; X["Механизм"][#X["Механизм"]+1]=3455
+F[3456]={"^Награда: (.-)$",{"Reward:  ",1}}
+X["Награда"]=X["Награда"] or {}; X["Награда"][#X["Награда"]+1]=3456
+F[3457]={"^Оболочка (.-)$",{1,"'s Husk"}}
+X["Оболочка"]=X["Оболочка"] or {}; X["Оболочка"][#X["Оболочка"]+1]=3457
+F[3458]={"^Опыт: (.-) / (.-)$",{"XP ",1," / ",2}}
+X["Опыт"]=X["Опыт"] or {}; X["Опыт"][#X["Опыт"]+1]=3458
+F[3459]={"^Осталось (.-)$",{1," Remaining"}}
+X["Осталось"]=X["Осталось"] or {}; X["Осталось"][#X["Осталось"]+1]=3459
+F[3460]={"^Отменить (.-)$",{"Cancel ",1}}
+X["Отменить"]=X["Отменить"] or {}; X["Отменить"][#X["Отменить"]+1]=3460
+F[3461]={"^Передать (.-)$",{"Give to ",1}}
+X["Передать"]=X["Передать"] or {}; X["Передать"][#X["Передать"]+1]=3461
+F[3462]={"^Продано: (.-)$",{1," - Sold"}}
+X["Продано"]=X["Продано"] or {}; X["Продано"][#X["Продано"]+1]=3462
+F[3463]={"^Процент: (%-?[%d,%.]+)$",{1," percent"}}
+X["Процент"]=X["Процент"] or {}; X["Процент"][#X["Процент"]+1]=3463
+F[3464]={"^Рейтинг: (%-?[%d,%.]+)$",{1," Rating"}}
+X["Рейтинг"]=X["Рейтинг"] or {}; X["Рейтинг"][#X["Рейтинг"]+1]=3464
+F[3465]={"^Смертей: (%-?[%d,%.]+)$",{1," Deaths"}}
+X["Смертей"]=X["Смертей"] or {}; X["Смертей"][#X["Смертей"]+1]=3465
+F[3466]={"^Создание (.-)$",{1,"'s Creation"},{1,"'s Construct"}}
+X["Создание"]=X["Создание"] or {}; X["Создание"][#X["Создание"]+1]=3466
+F[3467]={"^Соперник (.-)$",{1,"'s Opponent"}}
+X["Соперник"]=X["Соперник"] or {}; X["Соперник"][#X["Соперник"]+1]=3467
+F[3468]={"^Соратник (.-)$",{1,"'s Confidant"}}
+X["Соратник"]=X["Соратник"] or {}; X["Соратник"][#X["Соратник"]+1]=3468
+F[3469]={"^Спутник: (.-)$",{"Companion: ",1}}
+X["Спутник"]=X["Спутник"] or {}; X["Спутник"][#X["Спутник"]+1]=3469
+F[3470]={"^Стр%. (.-) / (.-)$",{"Page ",1," / ",2}}
+X["Стр"]=X["Стр"] or {}; X["Стр"][#X["Стр"]+1]=3470
+F[3471]={"^Уровень (%-?[%d,%.]+)/(%-?[%d,%.]+)$",{"Rank ",1,"/",2}}
 X["Уровень"]=X["Уровень"] or {}; X["Уровень"][#X["Уровень"]+1]=3471
-F[3472]={"^Энергия: (.-)$",{1," Energy"}}
-X["Энергия"]=X["Энергия"] or {}; X["Энергия"][#X["Энергия"]+1]=3472
-F[3473]={"^Этап (%-?[%d,%.]+) из (%-?[%d,%.]+)$",{"Stage ",1," of ",2}}
-X["Этап"]=X["Этап"] or {}; X["Этап"][#X["Этап"]+1]=3473
-F[3474]={"^%+(.-) опыта$",{"+",1," XP"}}
-X["опыта"]=X["опыта"] or {}; X["опыта"][#X["опыта"]+1]=3474
-F[3475]={"^(%-?[%d,%.]+)%-й этаж$",{"Floor ",1}}
-X["этаж"]=X["этаж"] or {}; X["этаж"][#X["этаж"]+1]=3475
-F[3476]={"^(%-?[%d,%.]+)%-й этап$",{"Stage ",1}}
-X["этап"]=X["этап"] or {}; X["этап"][#X["этап"]+1]=3476
-F[3477]={"^(.-)… икает!$",{1," ...hic!"}}
-X["икает"]=X["икает"] or {}; X["икает"][#X["икает"]+1]=3477
-F[3478]={"^Аппарат (.-)$",{1,"'s Vehicle"}}
-X["Аппарат"]=X["Аппарат"] or {}; X["Аппарат"][#X["Аппарат"]+1]=3478
-F[3479]={"^Босс: (.-), (.-)$",{"Boss: ",1,", ",2}}
-X["Босс"]=X["Босс"] or {}; X["Босс"][#X["Босс"]+1]=3479
-F[3480]={"^Вкладка (.-)$",{1," Tab"}}
-X["Вкладка"]=X["Вкладка"] or {}; X["Вкладка"][#X["Вкладка"]+1]=3480
-F[3481]={"^Всего: (.-)(.-)/(.-)$",{"Total Maximum: ",1,2,"/",3}}
-X["Всего"]=X["Всего"] or {}; X["Всего"][#X["Всего"]+1]=3481
-F[3482]={"^Гильдия (.-)$",{1," Guild"}}
-X["Гильдия"]=X["Гильдия"] or {}; X["Гильдия"][#X["Гильдия"]+1]=3482
-F[3483]={"^Гордыня (.-)$",{1,"'s Pride"}}
-X["Гордыня"]=X["Гордыня"] or {}; X["Гордыня"][#X["Гордыня"]+1]=3483
-F[3484]={"^Группа: (%-?[%d,%.]+)$",{"Group: ",1}}
-X["Группа"]=X["Группа"] or {}; X["Группа"][#X["Группа"]+1]=3484
-F[3485]={"^Замена: (.-)$",{"Replaced by ",1}}
-X["Замена"]=X["Замена"] or {}; X["Замена"][#X["Замена"]+1]=3485
-F[3486]={"^Звание: (.-)$",{"Title: ",1}}
-X["Звание"]=X["Звание"] or {}; X["Звание"][#X["Звание"]+1]=3486
-F[3487]={"^Итого: (.-)/(.-)$",{"Total: ",1,"/",2}}
-X["Итого"]=X["Итого"] or {}; X["Итого"][#X["Итого"]+1]=3487
-F[3488]={"^Классы: (.-)$",{"Classes: ",1}}
-X["Классы"]=X["Классы"] or {}; X["Классы"][#X["Классы"]+1]=3488
-F[3489]={"^Клиент: (.-)$",{"Posted by: ",1}}
-X["Клиент"]=X["Клиент"] or {}; X["Клиент"][#X["Клиент"]+1]=3489
-F[3490]={"^Краски: (.-)$",{1," Dyes"},{"Dyes: ",1}}
-X["Краски"]=X["Краски"] or {}; X["Краски"][#X["Краски"]+1]=3490
-F[3491]={"^Макросы (.-)$",{1," Specific Macros"}}
-X["Макросы"]=X["Макросы"] or {}; X["Макросы"][#X["Макросы"]+1]=3491
-F[3492]={"^Монитор (%-?[%d,%.]+)$",{"Monitor ",1}}
-X["Монитор"]=X["Монитор"] or {}; X["Монитор"][#X["Монитор"]+1]=3492
-F[3493]={"^Навыки (.-):$",{1," Skills:"}}
-X["Навыки"]=X["Навыки"] or {}; X["Навыки"][#X["Навыки"]+1]=3493
-F[3494]={"^Опыт: (%-?[%d,%.]+)%%$",{"XP: ",1,"%"}}
-X["Опыт"]=X["Опыт"] or {}; X["Опыт"][#X["Опыт"]+1]=3494
-F[3495]={"^Ошибка: (.-)$",{"Error: ",1}}
-X["Ошибка"]=X["Ошибка"] or {}; X["Ошибка"][#X["Ошибка"]+1]=3495
-F[3496]={"^Питомец (.-)$",{1,"'s Pet"},{1," pet"}}
-X["Питомец"]=X["Питомец"] or {}; X["Питомец"][#X["Питомец"]+1]=3496
-F[3497]={"^Питомцы (.-)$",{1,"'s Pets"}}
-X["Питомцы"]=X["Питомцы"] or {}; X["Питомцы"][#X["Питомцы"]+1]=3497
-F[3498]={"^Позвать (.-)$",{"Call ",1}}
-X["Позвать"]=X["Позвать"] or {}; X["Позвать"][#X["Позвать"]+1]=3498
-F[3499]={"^Раунд (%-?[%d,%.]+)/(%-?[%d,%.]+):$",{"Round ",1,"/",2,":"}}
-X["Раунд"]=X["Раунд"] or {}; X["Раунд"][#X["Раунд"]+1]=3499
-F[3500]={"^Рецепт: (.-)$",{1," Recipe"}}
-X["Рецепт"]=X["Рецепт"] or {}; X["Рецепт"][#X["Рецепт"]+1]=3500
-F[3501]={"^Сервер: (.-)$",{"Server: ",1}}
-X["Сервер"]=X["Сервер"] or {}; X["Сервер"][#X["Сервер"]+1]=3501
-F[3502]={"^Скрыто: (.-)$",{"Hidden: ",1}}
-X["Скрыто"]=X["Скрыто"] or {}; X["Скрыто"][#X["Скрыто"]+1]=3502
-F[3503]={"^Создано (.-)$",{"Created by ",1}}
-X["Создано"]=X["Создано"] or {}; X["Создано"][#X["Создано"]+1]=3503
-F[3504]={"^Спутник (.-)$",{1,"'s Companion"}}
-X["Спутник"]=X["Спутник"] or {}; X["Спутник"][#X["Спутник"]+1]=3504
-F[3505]={"^Статус: (.-)$",{"Status: ",1}}
-X["Статус"]=X["Статус"] or {}; X["Статус"][#X["Статус"]+1]=3505
-F[3506]={"^Уровень (%-?[%d,%.]+)$",{"Area ",1}}
-X["Уровень"]=X["Уровень"] or {}; X["Уровень"][#X["Уровень"]+1]=3506
-F[3507]={"^Урон: (.-)%-(.-)$",{1," - ",2," Damage"}}
-X["Урон"]=X["Урон"] or {}; X["Урон"][#X["Урон"]+1]=3507
-F[3508]={"^Участок (%-?[%d,%.]+)$",{"Plot #",1}}
-X["Участок"]=X["Участок"] or {}; X["Участок"][#X["Участок"]+1]=3508
-F[3509]={"^Эффект: (.-)$",{1," effect"},{"Effect: ",1}}
-X["Эффект"]=X["Эффект"] or {}; X["Эффект"][#X["Эффект"]+1]=3509
-F[3510]={"^Ярость: (.-)$",{1," Rage"}}
-X["Ярость"]=X["Ярость"] or {}; X["Ярость"][#X["Ярость"]+1]=3510
-F[3511]={"^(%-?[%d,%.]+) уровня$",{"Level ",1}}
-X["уровня"]=X["уровня"] or {}; X["уровня"][#X["уровня"]+1]=3511
-F[3512]={"^(.-) шепчет$",{"Whisper from ",1}}
-X["шепчет"]=X["шепчет"] or {}; X["шепчет"][#X["шепчет"]+1]=3512
-F[3513]={"^Автор: (.-)$",{"Created by ",1},{"Written by ",1}}
-X["Автор"]=X["Автор"] or {}; X["Автор"][#X["Автор"]+1]=3513
-F[3514]={"^Арг%. (%-?[%d,%.]+):$",{"Arg ",1,":"}}
-X["Арг"]=X["Арг"] or {}; X["Арг"][#X["Арг"]+1]=3514
-F[3515]={"^Броня: (.-)$",{1," Armor"}}
-X["Броня"]=X["Броня"] or {}; X["Броня"][#X["Броня"]+1]=3515
-F[3516]={"^Внести (.-)$",{"Contribute ",1}}
-X["Внести"]=X["Внести"] or {}; X["Внести"][#X["Внести"]+1]=3516
-F[3517]={"^Всего: (%-?[%d,%.]+)$",{1," Total"}}
-X["Всего"]=X["Всего"] or {}; X["Всего"][#X["Всего"]+1]=3517
-F[3518]={"^Всего: (.-)$",{"Lifetime: ",1},{"Total: ",1}}
+F[3472]={"^Уровень (.-)/(.-)$",{"Rank ",1,"/",2}}
+X["Уровень"]=X["Уровень"] or {}; X["Уровень"][#X["Уровень"]+1]=3472
+F[3473]={"^Энергия: (.-)$",{1," Energy"}}
+X["Энергия"]=X["Энергия"] or {}; X["Энергия"][#X["Энергия"]+1]=3473
+F[3474]={"^Этап (%-?[%d,%.]+) из (%-?[%d,%.]+)$",{"Stage ",1," of ",2}}
+X["Этап"]=X["Этап"] or {}; X["Этап"][#X["Этап"]+1]=3474
+F[3475]={"^%+(.-) опыта$",{"+",1," XP"}}
+X["опыта"]=X["опыта"] or {}; X["опыта"][#X["опыта"]+1]=3475
+F[3476]={"^(%-?[%d,%.]+)%-й этаж$",{"Floor ",1}}
+X["этаж"]=X["этаж"] or {}; X["этаж"][#X["этаж"]+1]=3476
+F[3477]={"^(%-?[%d,%.]+)%-й этап$",{"Stage ",1}}
+X["этап"]=X["этап"] or {}; X["этап"][#X["этап"]+1]=3477
+F[3478]={"^(.-)… икает!$",{1," ...hic!"}}
+X["икает"]=X["икает"] or {}; X["икает"][#X["икает"]+1]=3478
+F[3479]={"^Аппарат (.-)$",{1,"'s Vehicle"}}
+X["Аппарат"]=X["Аппарат"] or {}; X["Аппарат"][#X["Аппарат"]+1]=3479
+F[3480]={"^Босс: (.-), (.-)$",{"Boss: ",1,", ",2}}
+X["Босс"]=X["Босс"] or {}; X["Босс"][#X["Босс"]+1]=3480
+F[3481]={"^Вкладка (.-)$",{1," Tab"}}
+X["Вкладка"]=X["Вкладка"] or {}; X["Вкладка"][#X["Вкладка"]+1]=3481
+F[3482]={"^Всего: (.-)(.-)/(.-)$",{"Total Maximum: ",1,2,"/",3}}
+X["Всего"]=X["Всего"] or {}; X["Всего"][#X["Всего"]+1]=3482
+F[3483]={"^Гильдия (.-)$",{1," Guild"}}
+X["Гильдия"]=X["Гильдия"] or {}; X["Гильдия"][#X["Гильдия"]+1]=3483
+F[3484]={"^Гордыня (.-)$",{1,"'s Pride"}}
+X["Гордыня"]=X["Гордыня"] or {}; X["Гордыня"][#X["Гордыня"]+1]=3484
+F[3485]={"^Группа: (%-?[%d,%.]+)$",{"Group: ",1}}
+X["Группа"]=X["Группа"] or {}; X["Группа"][#X["Группа"]+1]=3485
+F[3486]={"^Замена: (.-)$",{"Replaced by ",1}}
+X["Замена"]=X["Замена"] or {}; X["Замена"][#X["Замена"]+1]=3486
+F[3487]={"^Звание: (.-)$",{"Title: ",1}}
+X["Звание"]=X["Звание"] or {}; X["Звание"][#X["Звание"]+1]=3487
+F[3488]={"^Итого: (.-)/(.-)$",{"Total: ",1,"/",2}}
+X["Итого"]=X["Итого"] or {}; X["Итого"][#X["Итого"]+1]=3488
+F[3489]={"^Классы: (.-)$",{"Classes: ",1}}
+X["Классы"]=X["Классы"] or {}; X["Классы"][#X["Классы"]+1]=3489
+F[3490]={"^Клиент: (.-)$",{"Posted by: ",1}}
+X["Клиент"]=X["Клиент"] or {}; X["Клиент"][#X["Клиент"]+1]=3490
+F[3491]={"^Краски: (.-)$",{1," Dyes"},{"Dyes: ",1}}
+X["Краски"]=X["Краски"] or {}; X["Краски"][#X["Краски"]+1]=3491
+F[3492]={"^Макросы (.-)$",{1," Specific Macros"}}
+X["Макросы"]=X["Макросы"] or {}; X["Макросы"][#X["Макросы"]+1]=3492
+F[3493]={"^Монитор (%-?[%d,%.]+)$",{"Monitor ",1}}
+X["Монитор"]=X["Монитор"] or {}; X["Монитор"][#X["Монитор"]+1]=3493
+F[3494]={"^Навыки (.-):$",{1," Skills:"}}
+X["Навыки"]=X["Навыки"] or {}; X["Навыки"][#X["Навыки"]+1]=3494
+F[3495]={"^Опыт: (%-?[%d,%.]+)%%$",{"XP: ",1,"%"}}
+X["Опыт"]=X["Опыт"] or {}; X["Опыт"][#X["Опыт"]+1]=3495
+F[3496]={"^Ошибка: (.-)$",{"Error: ",1}}
+X["Ошибка"]=X["Ошибка"] or {}; X["Ошибка"][#X["Ошибка"]+1]=3496
+F[3497]={"^Питомец (.-)$",{1,"'s Pet"},{1," pet"}}
+X["Питомец"]=X["Питомец"] or {}; X["Питомец"][#X["Питомец"]+1]=3497
+F[3498]={"^Питомцы (.-)$",{1,"'s Pets"}}
+X["Питомцы"]=X["Питомцы"] or {}; X["Питомцы"][#X["Питомцы"]+1]=3498
+F[3499]={"^Позвать (.-)$",{"Call ",1}}
+X["Позвать"]=X["Позвать"] or {}; X["Позвать"][#X["Позвать"]+1]=3499
+F[3500]={"^Раунд (%-?[%d,%.]+)/(%-?[%d,%.]+):$",{"Round ",1,"/",2,":"}}
+X["Раунд"]=X["Раунд"] or {}; X["Раунд"][#X["Раунд"]+1]=3500
+F[3501]={"^Рецепт: (.-)$",{1," Recipe"}}
+X["Рецепт"]=X["Рецепт"] or {}; X["Рецепт"][#X["Рецепт"]+1]=3501
+F[3502]={"^Сервер: (.-)$",{"Server: ",1}}
+X["Сервер"]=X["Сервер"] or {}; X["Сервер"][#X["Сервер"]+1]=3502
+F[3503]={"^Скрыто: (.-)$",{"Hidden: ",1}}
+X["Скрыто"]=X["Скрыто"] or {}; X["Скрыто"][#X["Скрыто"]+1]=3503
+F[3504]={"^Создано (.-)$",{"Created by ",1}}
+X["Создано"]=X["Создано"] or {}; X["Создано"][#X["Создано"]+1]=3504
+F[3505]={"^Спутник (.-)$",{1,"'s Companion"}}
+X["Спутник"]=X["Спутник"] or {}; X["Спутник"][#X["Спутник"]+1]=3505
+F[3506]={"^Статус: (.-)$",{"Status: ",1}}
+X["Статус"]=X["Статус"] or {}; X["Статус"][#X["Статус"]+1]=3506
+F[3507]={"^Уровень (%-?[%d,%.]+)$",{"Area ",1}}
+X["Уровень"]=X["Уровень"] or {}; X["Уровень"][#X["Уровень"]+1]=3507
+F[3508]={"^Урон: (.-)%-(.-)$",{1," - ",2," Damage"}}
+X["Урон"]=X["Урон"] or {}; X["Урон"][#X["Урон"]+1]=3508
+F[3509]={"^Участок (%-?[%d,%.]+)$",{"Plot #",1}}
+X["Участок"]=X["Участок"] or {}; X["Участок"][#X["Участок"]+1]=3509
+F[3510]={"^Эффект: (.-)$",{1," effect"},{"Effect: ",1}}
+X["Эффект"]=X["Эффект"] or {}; X["Эффект"][#X["Эффект"]+1]=3510
+F[3511]={"^Ярость: (.-)$",{1," Rage"}}
+X["Ярость"]=X["Ярость"] or {}; X["Ярость"][#X["Ярость"]+1]=3511
+F[3512]={"^(%-?[%d,%.]+) уровня$",{"Level ",1}}
+X["уровня"]=X["уровня"] or {}; X["уровня"][#X["уровня"]+1]=3512
+F[3513]={"^(.-) шепчет$",{"Whisper from ",1}}
+X["шепчет"]=X["шепчет"] or {}; X["шепчет"][#X["шепчет"]+1]=3513
+F[3514]={"^Автор: (.-)$",{"Created by ",1},{"Written by ",1}}
+X["Автор"]=X["Автор"] or {}; X["Автор"][#X["Автор"]+1]=3514
+F[3515]={"^Арг%. (%-?[%d,%.]+):$",{"Arg ",1,":"}}
+X["Арг"]=X["Арг"] or {}; X["Арг"][#X["Арг"]+1]=3515
+F[3516]={"^Броня: (.-)$",{1," Armor"}}
+X["Броня"]=X["Броня"] or {}; X["Броня"][#X["Броня"]+1]=3516
+F[3517]={"^Внести (.-)$",{"Contribute ",1}}
+X["Внести"]=X["Внести"] or {}; X["Внести"][#X["Внести"]+1]=3517
+F[3518]={"^Всего: (%-?[%d,%.]+)$",{1," Total"}}
 X["Всего"]=X["Всего"] or {}; X["Всего"][#X["Всего"]+1]=3518
-F[3519]={"^Всего: (.-)(.-)$",{"Total: ",1,2}}
+F[3519]={"^Всего: (.-)$",{"Lifetime: ",1},{"Total: ",1}}
 X["Всего"]=X["Всего"] or {}; X["Всего"][#X["Всего"]+1]=3519
-F[3520]={"^Заказ: (.-)$",{"Order: ",1}}
-X["Заказ"]=X["Заказ"] or {}; X["Заказ"][#X["Заказ"]+1]=3520
-F[3521]={"^Звуки: (.-)$",{1," Sounds"}}
-X["Звуки"]=X["Звуки"] or {}; X["Звуки"][#X["Звуки"]+1]=3521
-F[3522]={"^Итого: (.-)$",{"Purchase Total: ",1}}
-X["Итого"]=X["Итого"] or {}; X["Итого"][#X["Итого"]+1]=3522
-F[3523]={"^Канал: (.-)$",{"Channel: ",1}}
-X["Канал"]=X["Канал"] or {}; X["Канал"][#X["Канал"]+1]=3523
-F[3524]={"^Краска (%-?[%d,%.]+)$",{"Dye Slot ",1}}
-X["Краска"]=X["Краска"] or {}; X["Краска"][#X["Краска"]+1]=3524
-F[3525]={"^Могила (.-)$",{"Grave of ",1}}
-X["Могила"]=X["Могила"] or {}; X["Могила"][#X["Могила"]+1]=3525
-F[3526]={"^Ниже (%-?[%d,%.]+)%%$",{"Under ",1,"%"}}
-X["Ниже"]=X["Ниже"] or {}; X["Ниже"][#X["Ниже"]+1]=3526
-F[3527]={"^Оберег (.-)$",{1,"'s Heartwarmer"}}
-X["Оберег"]=X["Оберег"] or {}; X["Оберег"][#X["Оберег"]+1]=3527
-F[3528]={"^Опыт: (%-?[%d,%.]+)/(%-?[%d,%.]+)$",{"XP: ",1,"/",2}}
-X["Опыт"]=X["Опыт"] or {}; X["Опыт"][#X["Опыт"]+1]=3528
-F[3529]={"^ПРОНИК (%-?[%d,%.]+)$",{"PENET ",1}}
-X["ПРОНИК"]=X["ПРОНИК"] or {}; X["ПРОНИК"][#X["ПРОНИК"]+1]=3529
-F[3530]={"^Портал (.-)$",{1,"'s Portal"}}
-X["Портал"]=X["Портал"] or {}; X["Портал"][#X["Портал"]+1]=3530
-F[3531]={"^Предок (.-)$",{1,"'s Ancestor"}}
-X["Предок"]=X["Предок"] or {}; X["Предок"][#X["Предок"]+1]=3531
-F[3532]={"^Режим: (.-)$",{1," Difficulty"}}
-X["Режим"]=X["Режим"] or {}; X["Режим"][#X["Режим"]+1]=3532
-F[3533]={"^Секция (%-?[%d,%.]+)$",{"Subdivision ",1}}
-X["Секция"]=X["Секция"] or {}; X["Секция"][#X["Секция"]+1]=3533
-F[3534]={"^Статуя (.-)$",{1,"'s Statue"}}
-X["Статуя"]=X["Статуя"] or {}; X["Статуя"][#X["Статуя"]+1]=3534
-F[3535]={"^Стр%. (%-?[%d,%.]+)/(%-?[%d,%.]+)$",{"Page ",1,"/",2},{"Page ",1," / ",2}}
-X["Стр"]=X["Стр"] or {}; X["Стр"][#X["Стр"]+1]=3535
-F[3536]={"^Титул: (.-)$",{"Title: ",1}}
-X["Титул"]=X["Титул"] or {}; X["Титул"][#X["Титул"]+1]=3536
-F[3537]={"^Только (.-)$",{"Limit to ",1},{1," Only"}}
-X["Только"]=X["Только"] or {}; X["Только"][#X["Только"]+1]=3537
-F[3538]={"^Тонус: (.-)$",{1," Focus"}}
-X["Тонус"]=X["Тонус"] or {}; X["Тонус"][#X["Тонус"]+1]=3538
-F[3539]={"^Убийца (.-)$",{1,"'s Assassin"}}
-X["Убийца"]=X["Убийца"] or {}; X["Убийца"][#X["Убийца"]+1]=3539
-F[3540]={"^Урон: (.-) (.-)$",{1," ",2}}
-X["Урон"]=X["Урон"] or {}; X["Урон"][#X["Урон"]+1]=3540
-F[3541]={"^Фильтр (%-?[%d,%.]+)$",{"Filter ",1}}
-X["Фильтр"]=X["Фильтр"] or {}; X["Фильтр"][#X["Фильтр"]+1]=3541
-F[3542]={"^Флот: (.-)(%-?[%d,%.]+)/(%-?[%d,%.]+)(.-)$",{"Fleet: ",1,2,"/",3,4}}
-X["Флот"]=X["Флот"] or {}; X["Флот"][#X["Флот"]+1]=3542
-F[3543]={"^Честь: (.-)$",{"Honor ",1}}
-X["Честь"]=X["Честь"] or {}; X["Честь"][#X["Честь"]+1]=3543
-F[3544]={"^Ячейка (.-)$",{1," slot"}}
-X["Ячейка"]=X["Ячейка"] or {}; X["Ячейка"][#X["Ячейка"]+1]=3544
-F[3545]={"^(%-?[%d,%.]+) мес%.$",{1," |4month:months;"}}
-X["мес"]=X["мес"] or {}; X["мес"][#X["мес"]+1]=3545
-F[3546]={"^(%-?[%d,%.]+) метка$",{"World Marker ",1}}
-X["метка"]=X["метка"] or {}; X["метка"][#X["метка"]+1]=3546
-F[3547]={"^(%-?[%d,%.]+) мин%.$",{1," |4Min:Min;"},{1," |4minute:minutes;"},{1," |4Minute:Minutes;"},{1,"m"},{1," min"},{1," minutes"}}
-X["мин"]=X["мин"] or {}; X["мин"][#X["мин"]+1]=3547
-F[3548]={"^(%-?[%d,%.]+) опыта$",{1," XP"}}
-X["опыта"]=X["опыта"] or {}; X["опыта"][#X["опыта"]+1]=3548
-F[3549]={"^(%-?[%d,%.]+) сек%.$",{1," sec"}}
-X["сек"]=X["сек"] or {}; X["сек"][#X["сек"]+1]=3549
-F[3550]={"^(.-) назад$",{1," ago"}}
-X["назад"]=X["назад"] or {}; X["назад"][#X["назад"]+1]=3550
-F[3551]={"^(.-) сек%.$",{1,"s"},{1," |4Sec:Sec;"},{1," |4Second:Seconds;"}}
-X["сек"]=X["сек"] or {}; X["сек"][#X["сек"]+1]=3551
-F[3552]={"^Босс: (.-)$",{"Boss: ",1}}
-X["Босс"]=X["Босс"] or {}; X["Босс"][#X["Босс"]+1]=3552
-F[3553]={"^ВОССТ (.-)$",{"REGEN ",1}}
-X["ВОССТ"]=X["ВОССТ"] or {}; X["ВОССТ"][#X["ВОССТ"]+1]=3553
-F[3554]={"^Врата (.-)$",{1,"'s Gateway"}}
-X["Врата"]=X["Врата"] or {}; X["Врата"][#X["Врата"]+1]=3554
-F[3555]={"^И еще (.-)$",{"And ",1," more"}}
-X["еще"]=X["еще"] or {}; X["еще"][#X["еще"]+1]=3555
-F[3556]={"^Ключ: (.-)$",{"Keystone: ",1}}
-X["Ключ"]=X["Ключ"] or {}; X["Ключ"][#X["Ключ"]+1]=3556
-F[3557]={"^Мана: (.-)$",{1," Mana"}}
-X["Мана"]=X["Мана"] or {}; X["Мана"][#X["Мана"]+1]=3557
-F[3558]={"^ОСКОЛ (%-?[%d,%.]+)$",{"SHRDS ",1}}
-X["ОСКОЛ"]=X["ОСКОЛ"] or {}; X["ОСКОЛ"][#X["ОСКОЛ"]+1]=3558
-F[3559]={"^Облик (.-)$",{1," Form"}}
-X["Облик"]=X["Облик"] or {}; X["Облик"][#X["Облик"]+1]=3559
-F[3560]={"^Опыт: (.-)$",{"XP: ",1}}
-X["Опыт"]=X["Опыт"] or {}; X["Опыт"][#X["Опыт"]+1]=3560
-F[3561]={"^Очки: (.-)$",{"Available points: ",1}}
-X["Очки"]=X["Очки"] or {}; X["Очки"][#X["Очки"]+1]=3561
-F[3562]={"^ПАРИР (.-)$",{"PARRY ",1}}
-X["ПАРИР"]=X["ПАРИР"] or {}; X["ПАРИР"][#X["ПАРИР"]+1]=3562
-F[3563]={"^ПРОЧН (%-?[%d,%.]+)$",{"DURA ",1}}
-X["ПРОЧН"]=X["ПРОЧН"] or {}; X["ПРОЧН"][#X["ПРОЧН"]+1]=3563
-F[3564]={"^Расы: (.-)$",{"Races: ",1}}
-X["Расы"]=X["Расы"] or {}; X["Расы"][#X["Расы"]+1]=3564
-F[3565]={"^Раунд (%-?[%d,%.]+)$",{"Round ",1}}
-X["Раунд"]=X["Раунд"] or {}; X["Раунд"][#X["Раунд"]+1]=3565
-F[3566]={"^Рейд: (.-)$",{"Raid: ",1}}
-X["Рейд"]=X["Рейд"] or {}; X["Рейд"][#X["Рейд"]+1]=3566
-F[3567]={"^Рейды (.-)$",{"Raids in ",1}}
-X["Рейды"]=X["Рейды"] or {}; X["Рейды"][#X["Рейды"]+1]=3567
-F[3568]={"^Сила: (%-?[%d,%.]+)$",{"pLvl ",1}}
-X["Сила"]=X["Сила"] or {}; X["Сила"][#X["Сила"]+1]=3568
-F[3569]={"^Слуга (.-)$",{1,"'s Butler"}}
-X["Слуга"]=X["Слуга"] or {}; X["Слуга"][#X["Слуга"]+1]=3569
-F[3570]={"^Срок: (.-)$",{"Time Left: ",1}}
-X["Срок"]=X["Срок"] or {}; X["Срок"][#X["Срок"]+1]=3570
-F[3571]={"^Стр%. (%-?[%d,%.]+)$",{"Page ",1}}
-X["Стр"]=X["Стр"] or {}; X["Стр"][#X["Стр"]+1]=3571
-F[3572]={"^Страж (.-)$",{1,"'s Guardian"}}
-X["Страж"]=X["Страж"] or {}; X["Страж"][#X["Страж"]+1]=3572
-F[3573]={"^Счет: (.-)$",{"Rating: ",1}}
-X["Счет"]=X["Счет"] or {}; X["Счет"][#X["Счет"]+1]=3573
-F[3574]={"^Тема: (.-)$",{1," Theme"}}
-X["Тема"]=X["Тема"] or {}; X["Тема"][#X["Тема"]+1]=3574
-F[3575]={"^Тотем (.-)$",{1,"'s Totem"}}
-X["Тотем"]=X["Тотем"] or {}; X["Тотем"][#X["Тотем"]+1]=3575
-F[3576]={"^УКЛОН (.-)$",{"DODGE ",1}}
-X["УКЛОН"]=X["УКЛОН"] or {}; X["УКЛОН"][#X["УКЛОН"]+1]=3576
-F[3577]={"^Урон: (.-)$",{1," Damage"}}
-X["Урон"]=X["Урон"] or {}; X["Урон"][#X["Урон"]+1]=3577
-F[3578]={"^Цель: (%-?[%d,%.]+)$",{"Target ",1}}
-X["Цель"]=X["Цель"] or {}; X["Цель"][#X["Цель"]+1]=3578
-F[3579]={"^Цель: (.-)$",{"Target ",1},{"Focus: ",1}}
+F[3520]={"^Всего: (.-)(.-)$",{"Total: ",1,2}}
+X["Всего"]=X["Всего"] or {}; X["Всего"][#X["Всего"]+1]=3520
+F[3521]={"^Заказ: (.-)$",{"Order: ",1}}
+X["Заказ"]=X["Заказ"] or {}; X["Заказ"][#X["Заказ"]+1]=3521
+F[3522]={"^Звуки: (.-)$",{1," Sounds"}}
+X["Звуки"]=X["Звуки"] or {}; X["Звуки"][#X["Звуки"]+1]=3522
+F[3523]={"^Итого: (.-)$",{"Purchase Total: ",1}}
+X["Итого"]=X["Итого"] or {}; X["Итого"][#X["Итого"]+1]=3523
+F[3524]={"^Канал: (.-)$",{"Channel: ",1}}
+X["Канал"]=X["Канал"] or {}; X["Канал"][#X["Канал"]+1]=3524
+F[3525]={"^Краска (%-?[%d,%.]+)$",{"Dye Slot ",1}}
+X["Краска"]=X["Краска"] or {}; X["Краска"][#X["Краска"]+1]=3525
+F[3526]={"^Могила (.-)$",{"Grave of ",1}}
+X["Могила"]=X["Могила"] or {}; X["Могила"][#X["Могила"]+1]=3526
+F[3527]={"^Ниже (%-?[%d,%.]+)%%$",{"Under ",1,"%"}}
+X["Ниже"]=X["Ниже"] or {}; X["Ниже"][#X["Ниже"]+1]=3527
+F[3528]={"^Оберег (.-)$",{1,"'s Heartwarmer"}}
+X["Оберег"]=X["Оберег"] or {}; X["Оберег"][#X["Оберег"]+1]=3528
+F[3529]={"^Опыт: (%-?[%d,%.]+)/(%-?[%d,%.]+)$",{"XP: ",1,"/",2}}
+X["Опыт"]=X["Опыт"] or {}; X["Опыт"][#X["Опыт"]+1]=3529
+F[3530]={"^ПРОНИК (%-?[%d,%.]+)$",{"PENET ",1}}
+X["ПРОНИК"]=X["ПРОНИК"] or {}; X["ПРОНИК"][#X["ПРОНИК"]+1]=3530
+F[3531]={"^Портал (.-)$",{1,"'s Portal"}}
+X["Портал"]=X["Портал"] or {}; X["Портал"][#X["Портал"]+1]=3531
+F[3532]={"^Предок (.-)$",{1,"'s Ancestor"}}
+X["Предок"]=X["Предок"] or {}; X["Предок"][#X["Предок"]+1]=3532
+F[3533]={"^Режим: (.-)$",{1," Difficulty"}}
+X["Режим"]=X["Режим"] or {}; X["Режим"][#X["Режим"]+1]=3533
+F[3534]={"^Секция (%-?[%d,%.]+)$",{"Subdivision ",1}}
+X["Секция"]=X["Секция"] or {}; X["Секция"][#X["Секция"]+1]=3534
+F[3535]={"^Статуя (.-)$",{1,"'s Statue"}}
+X["Статуя"]=X["Статуя"] or {}; X["Статуя"][#X["Статуя"]+1]=3535
+F[3536]={"^Стр%. (%-?[%d,%.]+)/(%-?[%d,%.]+)$",{"Page ",1,"/",2},{"Page ",1," / ",2}}
+X["Стр"]=X["Стр"] or {}; X["Стр"][#X["Стр"]+1]=3536
+F[3537]={"^Титул: (.-)$",{"Title: ",1}}
+X["Титул"]=X["Титул"] or {}; X["Титул"][#X["Титул"]+1]=3537
+F[3538]={"^Только (.-)$",{"Limit to ",1},{1," Only"}}
+X["Только"]=X["Только"] or {}; X["Только"][#X["Только"]+1]=3538
+F[3539]={"^Тонус: (.-)$",{1," Focus"}}
+X["Тонус"]=X["Тонус"] or {}; X["Тонус"][#X["Тонус"]+1]=3539
+F[3540]={"^Убийца (.-)$",{1,"'s Assassin"}}
+X["Убийца"]=X["Убийца"] or {}; X["Убийца"][#X["Убийца"]+1]=3540
+F[3541]={"^Урон: (.-) (.-)$",{1," ",2}}
+X["Урон"]=X["Урон"] or {}; X["Урон"][#X["Урон"]+1]=3541
+F[3542]={"^Фильтр (%-?[%d,%.]+)$",{"Filter ",1}}
+X["Фильтр"]=X["Фильтр"] or {}; X["Фильтр"][#X["Фильтр"]+1]=3542
+F[3543]={"^Флот: (.-)(%-?[%d,%.]+)/(%-?[%d,%.]+)(.-)$",{"Fleet: ",1,2,"/",3,4}}
+X["Флот"]=X["Флот"] or {}; X["Флот"][#X["Флот"]+1]=3543
+F[3544]={"^Честь: (.-)$",{"Honor ",1}}
+X["Честь"]=X["Честь"] or {}; X["Честь"][#X["Честь"]+1]=3544
+F[3545]={"^Ячейка (.-)$",{1," slot"}}
+X["Ячейка"]=X["Ячейка"] or {}; X["Ячейка"][#X["Ячейка"]+1]=3545
+F[3546]={"^(%-?[%d,%.]+) мес%.$",{1," |4month:months;"}}
+X["мес"]=X["мес"] or {}; X["мес"][#X["мес"]+1]=3546
+F[3547]={"^(%-?[%d,%.]+) метка$",{"World Marker ",1}}
+X["метка"]=X["метка"] or {}; X["метка"][#X["метка"]+1]=3547
+F[3548]={"^(%-?[%d,%.]+) мин%.$",{1," |4Min:Min;"},{1," |4minute:minutes;"},{1," |4Minute:Minutes;"},{1,"m"},{1," min"},{1," minutes"}}
+X["мин"]=X["мин"] or {}; X["мин"][#X["мин"]+1]=3548
+F[3549]={"^(%-?[%d,%.]+) опыта$",{1," XP"}}
+X["опыта"]=X["опыта"] or {}; X["опыта"][#X["опыта"]+1]=3549
+F[3550]={"^(%-?[%d,%.]+) сек%.$",{1," sec"}}
+X["сек"]=X["сек"] or {}; X["сек"][#X["сек"]+1]=3550
+F[3551]={"^(.-) назад$",{1," ago"}}
+X["назад"]=X["назад"] or {}; X["назад"][#X["назад"]+1]=3551
+F[3552]={"^(.-) сек%.$",{1,"s"},{1," |4Sec:Sec;"},{1," |4Second:Seconds;"}}
+X["сек"]=X["сек"] or {}; X["сек"][#X["сек"]+1]=3552
+F[3553]={"^Босс: (.-)$",{"Boss: ",1}}
+X["Босс"]=X["Босс"] or {}; X["Босс"][#X["Босс"]+1]=3553
+F[3554]={"^ВОССТ (.-)$",{"REGEN ",1}}
+X["ВОССТ"]=X["ВОССТ"] or {}; X["ВОССТ"][#X["ВОССТ"]+1]=3554
+F[3555]={"^Врата (.-)$",{1,"'s Gateway"}}
+X["Врата"]=X["Врата"] or {}; X["Врата"][#X["Врата"]+1]=3555
+F[3556]={"^И еще (.-)$",{"And ",1," more"}}
+X["еще"]=X["еще"] or {}; X["еще"][#X["еще"]+1]=3556
+F[3557]={"^Ключ: (.-)$",{"Keystone: ",1}}
+X["Ключ"]=X["Ключ"] or {}; X["Ключ"][#X["Ключ"]+1]=3557
+F[3558]={"^Мана: (.-)$",{1," Mana"}}
+X["Мана"]=X["Мана"] or {}; X["Мана"][#X["Мана"]+1]=3558
+F[3559]={"^ОСКОЛ (%-?[%d,%.]+)$",{"SHRDS ",1}}
+X["ОСКОЛ"]=X["ОСКОЛ"] or {}; X["ОСКОЛ"][#X["ОСКОЛ"]+1]=3559
+F[3560]={"^Облик (.-)$",{1," Form"}}
+X["Облик"]=X["Облик"] or {}; X["Облик"][#X["Облик"]+1]=3560
+F[3561]={"^Опыт: (.-)$",{"XP: ",1}}
+X["Опыт"]=X["Опыт"] or {}; X["Опыт"][#X["Опыт"]+1]=3561
+F[3562]={"^Очки: (.-)$",{"Available points: ",1}}
+X["Очки"]=X["Очки"] or {}; X["Очки"][#X["Очки"]+1]=3562
+F[3563]={"^ПАРИР (.-)$",{"PARRY ",1}}
+X["ПАРИР"]=X["ПАРИР"] or {}; X["ПАРИР"][#X["ПАРИР"]+1]=3563
+F[3564]={"^ПРОЧН (%-?[%d,%.]+)$",{"DURA ",1}}
+X["ПРОЧН"]=X["ПРОЧН"] or {}; X["ПРОЧН"][#X["ПРОЧН"]+1]=3564
+F[3565]={"^Расы: (.-)$",{"Races: ",1}}
+X["Расы"]=X["Расы"] or {}; X["Расы"][#X["Расы"]+1]=3565
+F[3566]={"^Раунд (%-?[%d,%.]+)$",{"Round ",1}}
+X["Раунд"]=X["Раунд"] or {}; X["Раунд"][#X["Раунд"]+1]=3566
+F[3567]={"^Рейд: (.-)$",{"Raid: ",1}}
+X["Рейд"]=X["Рейд"] or {}; X["Рейд"][#X["Рейд"]+1]=3567
+F[3568]={"^Рейды (.-)$",{"Raids in ",1}}
+X["Рейды"]=X["Рейды"] or {}; X["Рейды"][#X["Рейды"]+1]=3568
+F[3569]={"^Сила: (%-?[%d,%.]+)$",{"pLvl ",1}}
+X["Сила"]=X["Сила"] or {}; X["Сила"][#X["Сила"]+1]=3569
+F[3570]={"^Слуга (.-)$",{1,"'s Butler"}}
+X["Слуга"]=X["Слуга"] or {}; X["Слуга"][#X["Слуга"]+1]=3570
+F[3571]={"^Срок: (.-)$",{"Time Left: ",1}}
+X["Срок"]=X["Срок"] or {}; X["Срок"][#X["Срок"]+1]=3571
+F[3572]={"^Стр%. (%-?[%d,%.]+)$",{"Page ",1}}
+X["Стр"]=X["Стр"] or {}; X["Стр"][#X["Стр"]+1]=3572
+F[3573]={"^Страж (.-)$",{1,"'s Guardian"}}
+X["Страж"]=X["Страж"] or {}; X["Страж"][#X["Страж"]+1]=3573
+F[3574]={"^Счет: (.-)$",{"Rating: ",1}}
+X["Счет"]=X["Счет"] or {}; X["Счет"][#X["Счет"]+1]=3574
+F[3575]={"^Тема: (.-)$",{1," Theme"}}
+X["Тема"]=X["Тема"] or {}; X["Тема"][#X["Тема"]+1]=3575
+F[3576]={"^Тотем (.-)$",{1,"'s Totem"}}
+X["Тотем"]=X["Тотем"] or {}; X["Тотем"][#X["Тотем"]+1]=3576
+F[3577]={"^УКЛОН (.-)$",{"DODGE ",1}}
+X["УКЛОН"]=X["УКЛОН"] or {}; X["УКЛОН"][#X["УКЛОН"]+1]=3577
+F[3578]={"^Урон: (.-)$",{1," Damage"}}
+X["Урон"]=X["Урон"] or {}; X["Урон"][#X["Урон"]+1]=3578
+F[3579]={"^Цель: (%-?[%d,%.]+)$",{"Target ",1}}
 X["Цель"]=X["Цель"] or {}; X["Цель"][#X["Цель"]+1]=3579
-F[3580]={"^Цена: (.-)$",{"Cost: ",1},{"Price: ",1}}
-X["Цена"]=X["Цена"] or {}; X["Цена"][#X["Цена"]+1]=3580
-F[3581]={"^Чары: (.-)$",{"Enchanted: ",1}}
-X["Чары"]=X["Чары"] or {}; X["Чары"][#X["Чары"]+1]=3581
-F[3582]={"^Чат \"(%-?[%d,%.]+)\"$",{"Chat ",1}}
-X["Чат"]=X["Чат"] or {}; X["Чат"][#X["Чат"]+1]=3582
-F[3583]={"^Этаж: (%-?[%d,%.]+)$",{"Floor: ",1}}
-X["Этаж"]=X["Этаж"] or {}; X["Этаж"][#X["Этаж"]+1]=3583
-F[3584]={"^(.-) Уйти$",{1," Leave"}}
-X["Уйти"]=X["Уйти"] or {}; X["Уйти"][#X["Уйти"]+1]=3584
-F[3585]={"^БЛОК (.-)$",{"BLOCK ",1}}
-X["БЛОК"]=X["БЛОК"] or {}; X["БЛОК"][#X["БЛОК"]+1]=3585
-F[3586]={"^Вид: (%-?[%d,%.]+)$",{"Breed ",1}}
-X["Вид"]=X["Вид"] or {}; X["Вид"][#X["Вид"]+1]=3586
-F[3587]={"^Дом: (.-)$",{"Home: ",1}}
-X["Дом"]=X["Дом"] or {}; X["Дом"][#X["Дом"]+1]=3587
-F[3588]={"^КРИТ (.-)$",{"CRIT ",1}}
-X["КРИТ"]=X["КРИТ"] or {}; X["КРИТ"][#X["КРИТ"]+1]=3588
-F[3589]={"^Сейф (%-?[%d,%.]+)$",{"Tab ",1}}
-X["Сейф"]=X["Сейф"] or {}; X["Сейф"][#X["Сейф"]+1]=3589
-F[3590]={"^Тело (.-)$",{1,"'s Body"}}
-X["Тело"]=X["Тело"] or {}; X["Тело"][#X["Тело"]+1]=3590
-F[3591]={"^Труп (.-)$",{"Corpse of ",1}}
-X["Труп"]=X["Труп"] or {}; X["Труп"][#X["Труп"]+1]=3591
-F[3592]={"^УСТЧ (%-?[%d,%.]+)$",{"RESIL ",1}}
-X["УСТЧ"]=X["УСТЧ"] or {}; X["УСТЧ"][#X["УСТЧ"]+1]=3592
-F[3593]={"^(%-?[%d,%.]+) мин$",{1," min"}}
-X["мин"]=X["мин"] or {}; X["мин"][#X["мин"]+1]=3593
-F[3594]={"^(%-?[%d,%.]+) сек$",{1," sec"}}
-X["сек"]=X["сек"] or {}; X["сек"][#X["сек"]+1]=3594
-F[3595]={"^(.-) мин$",{1," min"}}
-X["мин"]=X["мин"] or {}; X["мин"][#X["мин"]+1]=3595
-F[3596]={"^(.-) сек$",{1," sec"}}
-X["сек"]=X["сек"] or {}; X["сек"][#X["сек"]+1]=3596
-F[3597]={"^(.-)'ака$",{1,"'aka"}}
-X["ака"]=X["ака"] or {}; X["ака"][#X["ака"]+1]=3597
-F[3598]={"^Бой (%-?[%d,%.]+)$",{"Combat ",1}}
-X["Бой"]=X["Бой"] or {}; X["Бой"][#X["Бой"]+1]=3598
-F[3599]={"^Дух (.-)$",{1,"'s Spirit"}}
-X["Дух"]=X["Дух"] or {}; X["Дух"][#X["Дух"]+1]=3599
-F[3600]={"^ЗРД (%-?[%d,%.]+)$",{"AMMO ",1}}
-X["ЗРД"]=X["ЗРД"] or {}; X["ЗРД"][#X["ЗРД"]+1]=3600
-F[3601]={"^СКР (%-?[%d,%.]+)$",{"SPD ",1}}
-X["СКР"]=X["СКР"] or {}; X["СКР"][#X["СКР"]+1]=3601
-F[3602]={"^ЯЧК (%-?[%d,%.]+)$",{"SLOTS ",1}}
-X["ЯЧК"]=X["ЯЧК"] or {}; X["ЯЧК"][#X["ЯЧК"]+1]=3602
+F[3580]={"^Цель: (.-)$",{"Target ",1},{"Focus: ",1}}
+X["Цель"]=X["Цель"] or {}; X["Цель"][#X["Цель"]+1]=3580
+F[3581]={"^Цена: (.-)$",{"Cost: ",1},{"Price: ",1}}
+X["Цена"]=X["Цена"] or {}; X["Цена"][#X["Цена"]+1]=3581
+F[3582]={"^Чары: (.-)$",{"Enchanted: ",1}}
+X["Чары"]=X["Чары"] or {}; X["Чары"][#X["Чары"]+1]=3582
+F[3583]={"^Чат \"(%-?[%d,%.]+)\"$",{"Chat ",1}}
+X["Чат"]=X["Чат"] or {}; X["Чат"][#X["Чат"]+1]=3583
+F[3584]={"^Этаж: (%-?[%d,%.]+)$",{"Floor: ",1}}
+X["Этаж"]=X["Этаж"] or {}; X["Этаж"][#X["Этаж"]+1]=3584
+F[3585]={"^(.-) Уйти$",{1," Leave"}}
+X["Уйти"]=X["Уйти"] or {}; X["Уйти"][#X["Уйти"]+1]=3585
+F[3586]={"^БЛОК (.-)$",{"BLOCK ",1}}
+X["БЛОК"]=X["БЛОК"] or {}; X["БЛОК"][#X["БЛОК"]+1]=3586
+F[3587]={"^Вид: (%-?[%d,%.]+)$",{"Breed ",1}}
+X["Вид"]=X["Вид"] or {}; X["Вид"][#X["Вид"]+1]=3587
+F[3588]={"^Дом: (.-)$",{"Home: ",1}}
+X["Дом"]=X["Дом"] or {}; X["Дом"][#X["Дом"]+1]=3588
+F[3589]={"^КРИТ (.-)$",{"CRIT ",1}}
+X["КРИТ"]=X["КРИТ"] or {}; X["КРИТ"][#X["КРИТ"]+1]=3589
+F[3590]={"^Сейф (%-?[%d,%.]+)$",{"Tab ",1}}
+X["Сейф"]=X["Сейф"] or {}; X["Сейф"][#X["Сейф"]+1]=3590
+F[3591]={"^Тело (.-)$",{1,"'s Body"}}
+X["Тело"]=X["Тело"] or {}; X["Тело"][#X["Тело"]+1]=3591
+F[3592]={"^Труп (.-)$",{"Corpse of ",1}}
+X["Труп"]=X["Труп"] or {}; X["Труп"][#X["Труп"]+1]=3592
+F[3593]={"^УСТЧ (%-?[%d,%.]+)$",{"RESIL ",1}}
+X["УСТЧ"]=X["УСТЧ"] or {}; X["УСТЧ"][#X["УСТЧ"]+1]=3593
+F[3594]={"^(%-?[%d,%.]+) мин$",{1," min"}}
+X["мин"]=X["мин"] or {}; X["мин"][#X["мин"]+1]=3594
+F[3595]={"^(%-?[%d,%.]+) сек$",{1," sec"}}
+X["сек"]=X["сек"] or {}; X["сек"][#X["сек"]+1]=3595
+F[3596]={"^(.-) мин$",{1," min"}}
+X["мин"]=X["мин"] or {}; X["мин"][#X["мин"]+1]=3596
+F[3597]={"^(.-) сек$",{1," sec"}}
+X["сек"]=X["сек"] or {}; X["сек"][#X["сек"]+1]=3597
+F[3598]={"^(.-)'ака$",{1,"'aka"}}
+X["ака"]=X["ака"] or {}; X["ака"][#X["ака"]+1]=3598
+F[3599]={"^Бой (%-?[%d,%.]+)$",{"Combat ",1}}
+X["Бой"]=X["Бой"] or {}; X["Бой"][#X["Бой"]+1]=3599
+F[3600]={"^Дух (.-)$",{1,"'s Spirit"}}
+X["Дух"]=X["Дух"] or {}; X["Дух"][#X["Дух"]+1]=3600
+F[3601]={"^ЗРД (%-?[%d,%.]+)$",{"AMMO ",1}}
+X["ЗРД"]=X["ЗРД"] or {}; X["ЗРД"][#X["ЗРД"]+1]=3601
+F[3602]={"^СКР (%-?[%d,%.]+)$",{"SPD ",1}}
+X["СКР"]=X["СКР"] or {}; X["СКР"][#X["СКР"]+1]=3602
+F[3603]={"^ЯЧК (%-?[%d,%.]+)$",{"SLOTS ",1}}
+X["ЯЧК"]=X["ЯЧК"] or {}; X["ЯЧК"][#X["ЯЧК"]+1]=3603
 end)()
 WoWBY_SpellDescRU = {}
 ;(function() local SDR = WoWBY_SpellDescRU
@@ -124472,6 +124536,7 @@ SDR["35023c6a"]={"^Умение творить заклинания магии �
 SDR["350748d9"]={"^Незаметность%.\n$",{"У схаванасці.  \n"}}
 SDR["35081ff2"]={"^(.-) ед%. урона от магии льда раз в (.-) сек%.\nСкорость передвижения снижена на (.-)%%%.$",{"Наносіць ",1," урону ад магіі лёду кожныя ",2," сек.\nХуткасць перамяшчэння зніжана на ",3,"%."}}
 SDR["350a9f2a"]={"^Наложение постоянного обличья Тириона%.$",{"Назаўсёды надае заклінальніку аблічча Тырыёна."}}
+SDR["350da847"]={"^Переполняет вашу цель темной энергией%. Когда ваши заклинания наносят этой цели урон от темной магии, участники вашей группы восполняют здоровье в объеме (.-)%% нанесенного урона%. Длительность – (.-)%. Этот эффект восполняет вам на (.-)%% больше здоровья%.$",{"Паражае цэль ценявой энергіяй на ",2,": усе члены групы лечацца на ",1,"% ад урону, які вы наносіце заклёнамі цёмнай магіі. Вас самога гэты эфект лечыць на ",3,"% мацней."}}
 SDR["350daa34"]={"^Восстановление (.-)%% здоровья раз в (.-) сек%.$",{"Аднаўляе ",1,"% ад агульнага здароўя кожныя ",2," сек."}}
 SDR["350e5f49"]={"^Повышает навык владения кинжалом на (.-)%.$",{"Павялічвае навык валодання кінжаламі на ",1,"."},"^Улучшение владения кинжалом на %+(.-)%.$",{"Павялічвае навык валодання кінжаламі на ",1,"."}}
 SDR["350e75ea"]={"^Навык владения топорами и двуручными топорами повышается на (.-)%. Эффект не суммируется с расовыми способностями и эффектами других рун для колец%.$",{"Навык валодання сякерамі і двухручнымі сякерамі павялічваецца на ",1,". Гэты эфект не спалучаецца з расавымі бонусамі або іншымі рунамі для пярсцёнкаў."}}
@@ -124696,7 +124761,7 @@ SDR["399f7a7a"]={"^Наносящие урон заклинания с неко�
 SDR["399f8996"]={"^Следующий \"Залп\" нанесет на (.-)%% больше урона%.$",{"Ваш наступны «Множны стрэл» наносіць на ",1,"% больш урону."},"^Следующий \"Залп\" наносит на (.-)%% больше урона%.$",{"Ваш наступны «Множны стрэл» наносіць на ",1,"% больш урону."}}
 SDR["39a6d4f8"]={"^Позволяет парить в метре над землей и водой, а также замедляет падение%. При использовании транспорта или получении урона эффект снимается%. Время действия – (.-)%.$",{"Дазваляе заклінальніку левітаваць, парыць на невялікай вышыні над зямлёй. Падчас левітацыі вы будзеце падаць з паменшанай хуткасцю і перамяшчацца па водных паверхнях. Пасадка на транспарт або любы атрыманы ўрон скасоўваюць гэты эфект. Дзейнічае ",1,"."}}
 SDR["39aa2005"]={"^Увеличивает урон от эффектов и заклинаний темной и тайной магии максимум на (.-) ед%.$",{"Павялічвае ўрон ад заклёнаў і эфектаў цёмнай магіі і арканы максімум на ",1,"."}}
-SDR["39acc5a2"]={"^Вас приковывает к земле паутина, лишающая возможности прыгать и предотвращающая следующий эффект отбрасывания%. Время действия – (.-)%.$",{"Нейтралізуе наступны эфект адкідвання за ",1,", але пакуль ён дзейнічае, скакаць немагчыма."}}
+SDR["39acc5a2"]={"^Нейтрализует следующий эффект отбрасывания в течение (.-)%., но не дает прыгать%.$",{"Нейтралізуе наступны эфект адкідвання за ",1,", але пакуль ён дзейнічае, скакаць немагчыма."}}
 SDR["39b50331"]={"^Увеличение урона, наносимого заклинаниями и эффектами темной магии, на (.-) ед%.$",{"Павялічвае ўрон ад заклёнаў і эфектаў цёмнай магіі максімум на ",1,"."},"^Увеличивает наносимый урон от эффектов и заклинаний темной магии максимум на (.-) ед%.$",{"Павялічвае ўрон ад заклёнаў і эфектаў цёмнай магіі максімум на ",1,"."},"^Увеличивает урон от эффектов и заклинаний темной магии максимум на (.-) ед%.$",{"Павялічвае ўрон ад заклёнаў і эфектаў цёмнай магіі максімум на ",1,"."}}
 SDR["39b6d238"]={"^Вы снеговик!$",{"Вы — снегавік!"}}
 SDR["39bc4943"]={"^Повышение выносливости на (.-) ед%.$",{"Вынослівасць павялічана на ",1,"."}}
@@ -124734,9 +124799,9 @@ SDR["3a7c37f7"]={"^Навсегда усилить наплечники душо
 SDR["3a7fa0d6"]={"^Обучение кузнеца изготовлению особых мечей, недоступных обычному оружейнику%.$",{"Дазваляе кавалю вырабляць адмысловыя мячы, недаступныя звычайнаму збройніку-рамесніку."}}
 SDR["3a81da0d"]={"^Каждый раз, когда цель получает урон, на нее накладывается священный щит, поглощающий (.-) ед%. урона и повышающий вероятность того, что заклинание паладина \"Вспышка Света\" будет иметь критический эффект, на (.-)%%%. Эффект может накладываться на одну цель не чаще, чем раз в (.-) сек%.$",{"Кожны раз, калі цэль атрымлівае ўрон, яна атрымлівае «Святы шчыт», які паглынае ",1," урону і павялічвае шанец паладзіна нанесці крытычны эфект заклёнам «Успышка святла» на ",2,"%. Цэль не можа атрымаць гэты эфект часцей за адзін раз кожныя ",3," сек."}}
 SDR["3a82998f"]={"^Вероятность попадания повышена на (.-)%%%.$",{"Шанец трапіць у гэтай істоты павялічаны на ",1,"%."}}
-SDR["3a87e113"]={"^Излечение цели на (.-) ед%. здоровья%.$",{"Аднаўляе цэлі ",1," здароўя."}}
 end)()
 ;(function() local SDR = WoWBY_SpellDescRU
+SDR["3a87e113"]={"^Излечение цели на (.-) ед%. здоровья%.$",{"Аднаўляе цэлі ",1," здароўя."}}
 SDR["3a88c922"]={"^При активации \"Ярость берсерка\" мгновенно дает (.-) ед%. ярости и с вероятностью (.-)%% снимает все затрудняющие передвижение эффекты%.$",{"Ваша здольнасць «Лютасць берсерка» імгненна дае ",1," лютасці і пры актывацыі з верагоднасцю ",2,"% здымае ўсе эфекты, якія абмяжоўваюць перамяшчэнне."}}
 SDR["3a8b0d40"]={"^Восполняет себе и ближайшим существам (.-) ед%. здоровья раз в (.-) сек%.$",{"Аднаўляе заклінальніку і бліжэйшым істотам ",1," здароўя кожныя ",2," сек."}}
 SDR["3a8cfbb6"]={"^Увеличивает урон от \"Порчи\" на (.-)%%%.$",{"Павялічвае ўрон ад вашага заклёну «Псаванне» на ",1,"%."}}
@@ -126184,6 +126249,7 @@ SDR["56a4f35a"]={"^Дает способность \"Бесконечная яр
 SDR["56a5a8ee"]={"^Жертва ошеломляющего натиска%.$",{"Ашаломлены націскам."},"^Цель ошеломляющего натиска%.$",{"Ашаломлены націскам."}}
 SDR["56a9e099"]={"^Память об отважных первооткрывателях придает вам сил, и получаемый вами опыт увеличивается на (.-)%%, а количество получаемого золота в награду за задания – на (.-)%%%.$",{"Вам дадаюць сіл адважныя першаадкрывальнікі, што былі тут да вас: досвед, які вы атрымліваеце, павялічаны на ",1,"%, а золата за заданні — на ",2,"%."}}
 SDR["56a9f196"]={"^Зилбагоб совершает взрывной взлет на крошшере, создавая ударные волны, которые расчищают эффекты на полу%.$",{"Зілбагоб узрывам запускае шрэдар, спараджаючы ўдарныя хвалі, якія расчышчаюць падлогу."}}
+SDR["56ace5f1"]={"^Снижает силу атаки противника на (.-) на (.-)%.$",{"Зніжае сілу атакі варожай цэлі на ",1," на ",2,"."}}
 SDR["56ad01cd"]={"^Попытаться услышать голос Испепелителя%.$",{"Паспрабаваць звязацца з бесцялесным голасам Попеланосца."}}
 SDR["56af52be"]={"^Погружает заклинателя и находящихся рядом с ним противников в волны пламени, наносящие заклинателю (.-) ед%. урона от огня, а его противникам – (.-) ед%. урона от огня раз в (.-) сек%. Время действия – (.-)%.$",{"Запальвае вобласць вакол заклінальніка, наносячы ",1," урону ад агню ",{"яму самому","ёй самой"}," і ",2," урону ад агню ўсім блізкім ворагам кожныя ",3," сек. Дзейнічае ",4,"."}}
 SDR["56b2c89c"]={"^Призывает черствого червячка%.$",{"Выклікае горкага чарвячка."}}
@@ -126223,7 +126289,7 @@ SDR["5754d4cc"]={"^Попугаи обожают сушки!$",{"Папугаі 
 SDR["57585aad"]={"^Сила исцеления того, кто сотворил круг, повышается на (.-)%.$",{"Да ",1," лячэння даецца таму, хто заклікаў круг."}}
 SDR["575f9dc1"]={"^Увеличение сопротивления магии льда на (.-)%.$",{"Супраціўленне марозу павялічана на ",1}}
 SDR["5762b6bd"]={"^Сила повышена на (.-) ед%.$",{"Сіла павялічана на ",1,"."},"^Сила повышена на (.-)%.$",{"Сіла павялічана на ",1,"."}}
-SDR["5768fd18"]={"^Снижает затраты энергии на \"Отравление\" и \"Потрошение\" на (.-) ед%.$",{"Зніжае расход энергіі на здольнасці «Патрашэнне» і «Метка смерці» на ",1,"."}}
+SDR["5768fd18"]={"^Снижает затраты энергии на \"Потрошение\" и \"Метку смерти\" на (.-) ед%.$",{"Зніжае расход энергіі на здольнасці «Патрашэнне» і «Метка смерці» на ",1,"."}}
 SDR["5769ebcd"]={"^Прыжок вперед до (.-) м%.$",{"Скача наперад да ",1," метраў."}}
 SDR["576db1b1"]={"^Снижает потери маны при получении урона под действием \"Щита маны\" на (.-)%% и увеличивает бонус к сопротивлению от \"Магического доспеха\" на (.-)%%%.$",{"Змяншае страты маны за кожны пункт атрыманага ўрону пры дзеянні вашага заклёну «Шчыт маны» на ",1,"% і павялічвае супраціўленні, якія дае ваш заклён «Магічны даспех», на ",2,"%."}}
 SDR["5771f086"]={"^Понижение расхода маны на заклинания сил природы на (.-) ед%.$",{"Зніжае выдаткі маны на заклёны сіл прыроды на ",1,"."}}
@@ -126769,6 +126835,7 @@ SDR["61dec8b8"]={"^Сокращение времени восстановлен�
 SDR["61e0f69e"]={"^При получении урона в бою вы наносите атакующему (.-) ед%. урона от сил природы и (.-) ед%. урона от тайной магии%.$",{"Пры атрыманні ўдару ў баі вы наносіце нападніку ",1," урону ад сіл прыроды і ",2," урону ад арканы."}}
 SDR["61e38dfa"]={"^Направленный на противника вопль, который заставляет его застыть в страхе на (.-)%., а всех других противников рядом с ним – бежать в ужасе%.$",{"Крычыць на ворага, паралізуючы яго жахам на ",1,". і прымушаючы ўсіх іншых ворагаў паблізу ўцякаць у страху."},"^Парализует цель ужасом на (.-)%. и обращает остальных ближайших противников в бегство%.$",{"Крычыць на ворага, паралізуючы яго жахам на ",1,". і прымушаючы ўсіх іншых ворагаў паблізу ўцякаць у страху."},"^Парализует цель ужасом на (.-)%. и обращает остальных находящихся рядом противников в бегство%.$",{"Крычыць на ворага, паралізуючы яго жахам на ",1,". і прымушаючы ўсіх іншых ворагаў паблізу ўцякаць у страху."}}
 SDR["61e9680d"]={"^Повышение сопротивления силам природы, нанесение (.-) ед%. урона от сил природы атакующим%.$",{"Супраціўленне сілам прыроды павялічана, нападнікам наносіцца ",1," урону ад сіл прыроды."}}
+SDR["61e983e4"]={"^В окружении магических шипов, наносящих (.-) ед%. урона противникам, атакующим в ближнем бою%.$",{"Вас атачаюць магічныя шыпы, якія наносяць ",1," урону ад сіл прыроды таму, хто атакуе вас у блізкім баі."}}
 SDR["61ea4a56"]={"^Просеивает кучку странной пыли, оставляя (.-) (.-) магии%.$",{"Падзяляе 1 кучку дзіўнага пылу на ",1," часцінак магіі."}}
 SDR["6202a74d"]={"^Обездвиживание противника на (.-)%. и нанесение физического урона%.$",{"Абезрухоўлівае ворага на ",1,". і наносіць фізічны ўрон."}}
 SDR["62057347"]={"^Уменьшает урон, получаемый союзником, на (.-)%% и повышает сопротивление рассеиванию магии на (.-)%% на (.-)%.$",{"Імгненна зніжае ўвесь атрыманы ўрон дружалюбнай цэллю на ",1,"% і павялічвае супраціўленне механікам развейвання на ",2,"% на ",3,"."}}
@@ -127734,11 +127801,11 @@ SDR["74aee679"]={"^Повышает навык владения мечом на 
 SDR["74be60c7"]={"^Эту емкость нужно наполнить водой из водопада Каменной Стражи в Красногорье%.$",{"Гэтую ёмістасць трэба напоўніць вадой з вадаспаду Каменнай варты ў Чырванагор'і."}}
 SDR["74c7585b"]={"^\"Удар ящера\" теперь применяется мгновенно%. \"Укус мангуста\" и \"Удар ящера\" с вероятностью (.-)%% мгновенно восстанавливают \"Укус мангуста\" и \"Удар ящера\"%.$",{"Ваш «Удар раптара» цяпер імгненны, а «Укус мангуста» і «Удар раптара» маюць ",1,"% шанец пры кожнай атацы скінуць час аднаўлення «Укусу мангуста» і «Удару раптара»."}}
 SDR["74c9a616"]={"^Объединяет 5 залогов верности: Стальгорн в коллекцию Стальгорна%.$",{"Аб'ядноўвае 5 «Зарокаў вернасці: Жалезнакузня» ў набор клятваў Жалезнакузні."}}
+end)()
+;(function() local SDR = WoWBY_SpellDescRU
 SDR["74ca0e6f"]={"^Наносимый урон увеличен на (.-) ед%.$",{"Нанесены ўрон павялічаны на ",1,"."}}
 SDR["74cc46c7"]={"^Критические эффекты исцеляющих заклинаний с некоторой вероятностью восполняют (.-) ед%. здоровья максимум 3 находящимся рядом союзникам%.$",{"Крытычныя эфекты заклёнаў лячэння маюць шанец аднавіць ",1," здароўя максімум 3 бліжэйшым саюзнікам."}}
 SDR["74cc9552"]={"^Соблазнение цели, запрет на все действия в течение (.-)%. Эффект снимается при любой атаке%. Действует только на гуманоидов%.$",{"Спакушае цэль, пазбаўляючы яе магчымасці дзейнічаць да ",1,". Любы нанесены ўрон здымае эфект. Дзейнічае толькі на гуманоідаў."}}
-end)()
-;(function() local SDR = WoWBY_SpellDescRU
 SDR["74ce4779"]={"^Не использовать для талантов! Вместо этого использовать Постоянное действие 1%.$",{"Том — НЕ выкарыстоўваць гэты заклён для талентаў. Замест гэтага выкарыстоўваць «Пасіўнае дзеянне 1»."}}
 SDR["74d58f39"]={"^Нанося удар в ближнем бою, вы с вероятностью 1%% призываете на помощь дух Эсхандара на (.-)%.$",{"1% шанец пры ўдары ў блізкім баі выклікаць дух Эсхандара вам на абарону ў баі на ",1,"."}}
 SDR["74dbe781"]={"^Выносливость повышена на (.-)%%%. Не действует в рейдовых подземельях%.$",{"Павялічвае вынослівасць на ",1,"%. Не дзейнічае ў рэйдавых падзямеллях."}}
@@ -129315,7 +129382,7 @@ SDR["93bb8a61"]={"^Уменьшение интеллекта на (.-)%%%.$",{"�
 SDR["93c0f3c3"]={"^Оглушает до (.-) врагов на расстоянии до (.-) м%. на (.-)%.$",{"Аглушае да ",1," ворагаў у радыусе ",2," м на ",3,"."}}
 SDR["93c1929f"]={"^Поражает противника чародейской вспышкой, наносящей увеличенный на (.-) ед%. обычный урон и отбрасывающей его назад%.$",{"Паражае ворага арканнай магіяй, наносячы звычайны ўрон плюс ",1," і адкідваючы яго назад."},"^Поражение противника чародейской вспышкой, наносящей увеличенный на (.-) ед%. обычный урон и отбрасывающей его назад%.$",{"Паражае ворага арканнай магіяй, наносячы звычайны ўрон плюс ",1," і адкідваючы яго назад."}}
 SDR["93c846e8"]={"^Призыв (.-) (.-) для сражения на стороне заклинателя в течение (.-)%.$",{"Выклікае ",1," ","|4ілюзорнага кашмара:ілюзорных кашмараў:ілюзорных кашмараў;"," на дапамогу заклінальніку ў баі на ",3,"."}}
-SDR["93c85fcb"]={"^Иногда носитель исцеляется от (.-) ед%. урона при нанесении урона противнику в ближнем бою%.$",{"Часам аднаўляе носьбіту ",1," здароўя пры нанясенні ўрону ворагу ў блізкім баі. У цвярдынях і гарадах эфект спрацоўвае ўдвая часцей."}}
+SDR["93c85fcb"]={"^Иногда восстанавливает здоровье в объеме (.-) ед%. урона, нанесенного в ближнем бою%. Эффект срабатывает вдвое чаще в крепостях и городах%.$",{"Часам аднаўляе носьбіту ",1," здароўя пры нанясенні ўрону ворагу ў блізкім баі. У цвярдынях і гарадах эфект спрацоўвае ўдвая часцей."}}
 SDR["93c8bf84"]={"^Навсегда увеличивает бонус к выносливости от нагрудника, поножей, перчаток или обуви на 3, а бонус к броне – на 24%. Действует только на предметы не ниже 15%-го уровня%.$",{"Назаўсёды павялічвае паказчык вынослівасці на 3 і паказчык брані на 24 для прадмета, надзетага на грудзі, ногі, рукі або ступні. Ужываецца толькі да прадметаў узроўню 15 і вышэй."}}
 SDR["93c94c8b"]={"^Создает воздушный клинок и рассекает цель, нанося урон от сил природы%.$",{"Стварае лязо з паветра, каб рассекчы цэль, наносячы ўрон ад сіл прыроды."}}
 SDR["93cb107f"]={"^Устанавливает огненную ловушку, которая обжигает первого приблизившегося к ней противника, нанося ему (.-) ед%. урона от огня за (.-)%. Ловушка существует (.-)%. Единовременно может быть установлена только одна огненная ловушка%.$",{"Усталяваць агняную пастку, якая апаліць першага ворага, што наблізіцца да яе, наносячы яму ",1," урону ад агню за ",2,". Пастка існуе ",3,". Адначасова можа быць актыўнай толькі адна агняная пастка."}}
@@ -129430,6 +129497,7 @@ SDR["963d990b"]={"^Навсегда усилить наплечники душо
 SDR["964341c1"]={"^Потереть зуб Ортаса%. Какая гадость%.$",{"Пацерці зуб Ортаса... Брыдота."}}
 SDR["9645b889"]={"^Пополняет припасы (.-) коричневыми льняными одеяниями%.$",{"Дадаць ",1," карычневых ільняных мантый, каб укамплектаваць груз."}}
 SDR["965623ed"]={"^Если изучен талант \"Улучшенный ожог\", \"Взрывная волна\" также применяет к пораженным целям (.-) (.-) \"Уязвимость к огню\"%.$",{"Калі вывучаны талент «Палепшаны апёк», да цэляў, уражаных вашай «Выбуховай хваляй», таксама прымяняецца ",1," стосаў «Уразлівасці да агню»."}}
+SDR["9662f23e"]={"^Магические шипы наносят противникам, атакующим в ближнем бою, (.-) ед%. урона от сил природы%.$",{"Магічныя шыпы наносяць ",1," урону ад сіл прыроды кожнаму, хто атакуе ў блізкім баі."}}
 SDR["966316df"]={"^Создание лилейного корня, поедание которого позволяет восполнить здоровье и ману%.$",{"Стварае корань лілеі, які пры ўжыванні аднаўляе здароўе і ману."}}
 SDR["9664fa75"]={"^Получая урон от \"Шока небес\", взрывается и наносит (.-) ед%. урона от светлой магии%.$",{"Выбухае, наносячы ",1," урону ад светлай магіі пры пападанні «Святога шоку» заклінальніка."}}
 SDR["9667bd71"]={"^Бьет ближайших противников током, нанося (.-) ед%. урона%. Поражает до (.-) целей%.$",{"Ударыць токам бліжэйшых ворагаў, наносячы ім ",1," урону. Дзівіць да ",2," цэляў."}}
@@ -130735,12 +130803,12 @@ SDR["afc2177b"]={"^Придание способности \"Взбучка\" (.
 SDR["afc4b1b5"]={"^Запас здоровья союзников в радиусе (.-) м от провидца увеличен на (.-)%%, а наносимый урон – на (.-)%% за каждого мастера клинка в строю%.$",{"Саюзнікі ў межах ",1," метраў ад прадракальніка атрымліваюць на ",2,"% больш здароўя і на ",3,"% больш урону за кожнага жывога майстра клінка ў яго войску."}}
 SDR["afc73c1f"]={"^Увеличивает урон от заклинания беса \"Огненная стрела\" на (.-) ед%.$",{"Павялічвае ўрон ад заклёну вашага чорціка «Вогненная страла» на ",1,"."}}
 SDR["afcff88e"]={"^Создает крошечный камень здоровья, способный восстановить (.-) ед%. здоровья%.\n\nСозданные камни исчезают при выходе из игры на 15 мин%. и более%.$",{"Стварае малы камень здароўя, які можна выкарыстаць для імгненнага аднаўлення ",1," здароўя.\n\nСтвораныя чараўніцтвам прадметы знікаюць, калі выйсці з гульні больш чым на 15 хвілін."}}
+end)()
+;(function() local SDR = WoWBY_SpellDescRU
 SDR["afd32308"]={"^Облако ядовитого газа наносит игрокам в радиусе (.-) м (.-) ед%. урона от сил природы раз в (.-) сек%.$",{"Воблака атрутнага газу наносіць ",2," урону ад сіл прыроды кожныя ",3," сек. гульцам у радыусе ",1," метраў."}}
 SDR["afd3ac47"]={"^Все виды сопротивления повышены на (.-)%.$",{"Супраціўленне павялічана на ",1,"."}}
 SDR["afda892c"]={"^Вы уходите в тень и можете передвигаться незаметно%. Нельзя применить в бою%.$",{"Увайсці ў стан непрыкметнасці, каб красціся. Можна выкарыстоўваць толькі па-за боем."}}
 SDR["afdfe09a"]={"^Мгновенно восполняет (.-) ед%. здоровья, но наносит периодический урон в объеме (.-)%% восполненного здоровья%.\n\nЭтот эффект может проявиться как яд, действующий в течение (.-)%., или болезнь, действующая в течение (.-)%.$",{"Імгненна аднаўляе ",1," здароўя, але вы таксама атрымліваеце ",2,"% ад гэтай колькасці ў выглядзе перыядычнага ўрону.\n\nСімптомы гэтага эфекту могуць праявіцца як яд, што дзейнічае ",3,", альбо як хвароба, што дзейнічае ",4,"."}}
-end)()
-;(function() local SDR = WoWBY_SpellDescRU
 SDR["afe298cb"]={"^Бросьте меня в кого%-нибудь!$",{"Кіньце мяне ў каго-небудзь!"}}
 SDR["afe96b79"]={"^Увеличение урона от заклинаний не более чем на (.-) ед%. на (.-)%.$",{"Павялічвае ўрон ад заклёнаў максімум на ",1," на ",2,"."}}
 SDR["afec2ecb"]={"^Дает иллюзию внешнего вида зеленого уютного комбинезона мурлока%.$",{"Дадаць у калекцыю знешні выгляд: «Зялёны ўтульны камбінезон мурлака»."}}
@@ -131389,6 +131457,7 @@ SDR["bcd9222b"]={"^Время применения \"Волны исцелени
 SDR["bcda6d67"]={"^Выносливость повышена на (.-)%%%.$",{"Вынослівасць павялічана на ",1,"%."}}
 SDR["bcdd821d"]={"^Очищающие воды помогают избавиться от любых загрязнений%.$",{"Ачышчальныя воды змываюць усе нечыстоты."}}
 SDR["bce31913"]={"^Поражает противника молнией, нанося урон от сил природы%.$",{"Паражае ворага маланкай, наносячы ўрон ад сіл прыроды."},"^Поражает противника молнией, наносящей урон от сил природы%.$",{"Паражае ворага маланкай, наносячы ўрон ад сіл прыроды."},"^Поражение противника молнией, урон от сил природы%.$",{"Паражае ворага маланкай, наносячы ўрон ад сіл прыроды."}}
+SDR["bce9370d"]={"^С вероятностью (.-)%% при успешном применении заклинания дух повышается на (.-) на (.-)%.$",{"З шанцам ",1,"% пры паспяховым прымяненні заклёну павялічвае ваш дух на ",2," на ",3,"."}}
 SDR["bceded24"]={"^Помещение мешка золота в условленную точку сброса%.$",{"Пакласці мяшок золата ў прызначаным пункце перадачы."}}
 SDR["bcf8511e"]={"^Обучение прирученной охотником черепахи способности \"Цап за руку\"%. Способность обезоруживает противника и наносит ему физический урон в течение некоторого времени%.\nТребуемый уровень питомца: не ниже 22%.$",{"Вучыць вашу прыручаную чарапаху здольнасці «Хватка за руку». «Хватка за руку» раззбройвае ворага, а таксама наносіць перыядычны ўрон.\nПатрабуецца: \nУзровень гадаванца 22+"}}
 SDR["bcfae053"]={"^Посадите семена в расселину в Застывшем оазисе%.$",{"Пасадзіць гэтае насенне ў расколіну Стаялага аазіса."}}
@@ -131461,6 +131530,7 @@ SDR["be6fbbff"]={"^Повышение на (.-)%% урона, наносимог
 SDR["be710dda"]={"^Увеличение сопротивления огню на (.-) ед%.$",{"Павялічвае супраціўленне агню на ",1,"."}}
 SDR["be854144"]={"^Смазать оружие ядом, действующим в течение (.-) мин%.\nКаждый удар с вероятностью (.-)%% отравляет противника, мгновенно нанося (.-) ед%. урона от сил природы%. Количество зарядов – (.-)%.$",{"Пакрывае зброю атрутай, якая дзейнічае ",1," хв.\nКожны ўдар мае ",2,"% шанец атруціць ворага, імгненна наносячы ",3," урону ад сіл прыроды. ",4," зарадаў."}}
 SDR["be86e647"]={"^Снижает расход энергии на способность \"Потрошение\" на (.-) ед%.$",{"Зніжае выдаткі энергіі на вашу здольнасць «Патрашэнне» на ",1,"."}}
+SDR["be8a1411"]={"^С некоторой вероятностью поражает молнией вашу цель ближнего боя, нанося (.-) ед%. урона от сил природы%. Водные существа получают в (.-) (.-) больше урона%.$",{"Дае шанец паразіць вашу цэль у блізкім баі маланкай, наносячы ",1," урону ад сіл прыроды. Водным ворагам наносіць у ",2," разы больш урону."}}
 SDR["be91486a"]={"^Поймать зверька для приманки%.$",{"Злавіць звярка як прынаду."}}
 SDR["be942a5c"]={"^Повышает вероятность критического удара заклинаний на (.-)%%%.$",{"Павялічвае ваш шанец нанесці крытычны ўдар заклёнамі на ",1,"%."}}
 SDR["be984183"]={"^Заклинатель телепортируется в Громовой Утес%.$",{"Тэлепартуе заклінальніка ў Грамавы Уцёс."}}
@@ -132150,6 +132220,7 @@ SDR["cb9c7ca2"]={"^Объем исцеления увеличен на (.-) ед
 SDR["cb9e7280"]={"^Нападающие получают (.-) ед%. урона от тайной магии%.$",{"Нападнікам наносіцца ",1," урону ад арканы."}}
 SDR["cba94147"]={"^После утоления жажды сила повышена на (.-) на (.-)%.$",{"Сіла павялічана на ",1," на ",2," ад спатолення смагі."}}
 SDR["cba9d188"]={"^Нанесение плюс (.-) ед%. к обычному урону находящимся поблизости противникам с отбрасыванием их назад%.$",{"Наносіць звычайны ўрон плюс ",1," бліжэйшым ворагам і адкідвае іх назад."}}
+SDR["cbaa81f8"]={"^С вероятностью (.-)%% при успешном применении заклинания дух повышается на (.-) на (.-)%.$",{"З шанцам ",1,"% пры паспяховым прымяненні заклёну павялічвае ваш дух на ",2," на ",3,"."}}
 SDR["cbb0a04c"]={"^Страдай вечно%.%.%.$",{"Пакутуй спаўна..."}}
 SDR["cbb10df7"]={"^Затраты маны снижены на (.-) ед%.$",{"Выдаткі маны зніжаны на ",1,"."}}
 SDR["cbb57176"]={"^(.-) ед%. урона от темной магии раз в (.-) сек%.$",{"Атрымлівае ",1," урону ад цёмнай магіі кожныя ",2," сек."}}
@@ -133367,7 +133438,7 @@ SDR["e3763d99"]={"^Поглощает (.-) ед%. урона от магии л�
 SDR["e37d5266"]={"^Выбор случайных способностей анубисата%-стража%.$",{"Выбраць выпадковыя сілы для анубісата-ахоўніка."},"^Случайный выбор способности для анубисата%-стража%.$",{"Выбраць выпадковыя сілы для анубісата-ахоўніка."}}
 SDR["e37d6185"]={"^Повышает скорость передвижения на (.-)%% в Серебряном бору и предгорьях Хилсбрада%.$",{"Павялічвае хуткасць перамяшчэння на ",1,"% у Срэбраным бары і Перадгор'і Хілсбрада."}}
 SDR["e37f3fb7"]={"^Повышение выносливости цели на (.-) ед%. на (.-)%.$",{"Павялічвае вынослівасць цэлі на ",1," на ",2,"."}}
-SDR["e389c297"]={"^Сила атаки уменьшена на (.-)%.$",{"Сіла атакі зніжана на ",1,"."}}
+SDR["e389c297"]={"^Сила атаки снижена на (.-)%.$",{"Сіла атакі зніжана на ",1,"."},"^Сила атаки уменьшена на (.-)%.$",{"Сіла атакі зніжана на ",1,"."}}
 SDR["e38e21f1"]={"^Выгравировать на плаще руну \"Кровавый вихрь\":\n\n(.-)\n(.-)$",{"Выгравіраваць на плашчы руну «Крывавы буравей»:\n\n",1,"\n",2}}
 SDR["e3956287"]={"^Пополняет припасы (.-) (.-)%.$",{"Дадаць ",1," вострых малюскаў па-гоблінску, каб завяршыць пастаўку."}}
 SDR["e39f3059"]={"^Призыв и освобождение ездового снежного волка%.$",{"Выклікае і адпускае верхавога снежнага ваўка."}}
@@ -133734,6 +133805,8 @@ SDR["ea537b0c"]={"^Вы принимаете походный облик, пов
 SDR["ea5c9676"]={"^Наносит всем целям в секторе перед инженером (.-) ед%. урона от огня за (.-)%. Против зверей урон увеличивается в (.-) (.-)%. Если, конечно, эта штуковина не взорвется%.%.%.$",{"Наносіць ",1," урону ад агню цягам ",2," усім цэлям у конусе перад інжынерам. Наносіць у ",3," разы больш урону звярам. Калі, вядома, яна не выбухне....."}}
 SDR["ea5d87e2"]={"^Цель запутывается в сети на (.-)%. Однако у этой сети много крючков, и порой она может зацепиться за одежду пользователя%.$",{"Захоплівае цэль у сетку на ",1,". Аднак у гэтай сеткі шмат кручкоў, і часам пры стрэле яна чапляецца за адзенне карыстальніка......"}}
 SDR["ea61215a"]={"^Заклинания светлой магии и магии льда обращаются против заклинателя%.$",{"Заклёны цемры і лёду адбіваюцца назад у заклінальніка."}}
+end)()
+;(function() local SDR = WoWBY_SpellDescRU
 SDR["ea667a01"]={"^Восполнение (.-) ед%. здоровья раз в 5 сек%.$",{"Аднаўляе ",1," здароўя кожныя 5 сек."},"^Восстановление (.-) ед%. здоровья раз в 5 сек%.$",{"Аднаўляе ",1," здароўя кожныя 5 сек."}}
 SDR["ea67aa48"]={"^Выпускает в цель заряды священной энергии, наносящие противнику (.-) ед%. урона от светлой магии или восполняющие союзнику (.-) ед%. здоровья сразу и затем еще раз в (.-) сек%. в течение (.-)%.$",{"Выпускае залп святога святла ў цэль, наносячы ",1," урону ад светлай магіі ворагу альбо ацаляючы саюзніка на ",2," здароўя імгненна і кожныя ",3," сек. цягам ",4,"."}}
 SDR["ea8466a8"]={"^Увеличение на 2%% рейтинга парирования атаки при использовании двуоручных мечей%.$",{"Павялічвае ваш шанец парыраваць пры выкарыстанні двухручнага мяча на 2%."}}
@@ -133741,8 +133814,6 @@ SDR["ea8f1680"]={"^Сокращает время применения \"Волн
 SDR["ea91852c"]={"^Шлепнуть молодого бледноклыка, чтобы он вернулся в Болдер'ок%.$",{"Пляснуць маладога бледнаікла, каб ён вярнуўся ў Балдэр'ок."}}
 SDR["ea9327f5"]={"^Снимает с выпившего одно проклятие, одну болезнь и один яд%.$",{"Спрабуе зняць з таго, хто выпіў, адзін праклён, адну хваробу і адзін яд."}}
 SDR["ea93b0dc"]={"^(.-) ед%. урона от огня раз в (.-) сек%.$",{"Наносіць ",1," урону ад агню кожныя ",2," сек."}}
-end)()
-;(function() local SDR = WoWBY_SpellDescRU
 SDR["ea94cc6b"]={"^Вероятность критического удара повышена на (.-)%%%.$",{"Шанец крытычнага ўдару павялічаны на ",1,"%."}}
 SDR["ea968ff3"]={"^Позволяет управлять гуманоидом не выше (.-) уровня, но каждые 5 секунд появляется вероятность, что цель выйдет из под контроля%. Время действия – (.-)%.$",{"Падпарадкоўвае розум гуманоіда да ўзроўню ",1,". Дзейнічае ",2,", але цэль атрымлівае шанец вызваліцца кожныя 5 секунд."}}
 SDR["eaa2ca3f"]={"^Позволяет пройти к Ветровому Камню в Силитусе при ношении Сумеречного облачения%.$",{"Пры нашэнні разам з наборам «Змяркальнае ўбранне» адкрывае доступ да ветравога каменя ў Сілітусе."}}
@@ -134481,7 +134552,6 @@ SDR["f913b8cf"]={"^Увеличение урона, наносимого зак�
 SDR["f916080d"]={"^Раскрывает ваш потенциал, когда вы находитесь в Наксрамасе%. Уровень создаваемой угрозы повышен на (.-)%%, наносимый урон увеличен на (.-)%%, а запас здоровья – на (.-)%% за каждый используемый освященный предмет снаряжения%.$",{"Раскрывае ваш патэнцыял у Наксрамасе. Павялічвае створаную вамі пагрозу на ",1,"%, ваш урон на ",2,"% і ваша здароўе на ",3,"% за кожны надзеты асвячоны прадмет."}}
 SDR["f91c719f"]={"^Удар по дуге, наносящий (.-) ед%. урона противникам, которые находятся в секторе перед заклинателем%.$",{"Б'е лютай дугой, наносячы звычайны ўрон плюс ",1," ворагам у конусе перад заклінальнікам."}}
 SDR["f9231b1c"]={"^Наносит целям в радиусе 3 м (.-) ед%. урона от огня и оглушает их на (.-)%. Любой урон прекращает действие эффекта%.$",{"Наносіць ",1," урону ад агню і аглушае цэлі ў радыусе 3 метраў на ",2,". Любы ўрон здымае гэты эфект."}}
-SDR["f9241e45"]={"^Атаки ближнего боя с вероятностью 4%% восполняют (.-) ед%. энергии%.$",{"4% шанец пры атацы ў блізкім баі аднавіць ",1," энергіі."}}
 SDR["f926691d"]={"^Вероятность попадания атаками снижена на (.-)%%%.$",{"Шанец трапіць атакамі зніжаны на ",1,"%."}}
 SDR["f9367dda"]={"^Ваятели ветра и Высший орден временно прекратили распри%.\n\n<Битвы между игроками на острове Зефрис сейчас запрещены%.>$",{"Ветратворцы і Вышэйшы ордэн пакуль што адклалі свае рознагалоссі.\n\n<Бой паміж гульцамі на востраве Зефрас зараз забаронены.>"}}
 SDR["f9435c26"]={"^Сила атаки ближнего и дальнего боя увеличена на 600 ед%.$",{"Павялічвае сілу атакі ў блізкім і дальнім баі на 600. Уладальнік атрымлівае ўрон у памеры 5% свайго здароўя кожную секунду, калі ён не злая міжвымерная істота."}}

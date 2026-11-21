@@ -47,10 +47,9 @@ def main():
                 p = os.path.join(d, f)
                 rel = os.path.relpath(p, os.path.dirname(SRC)).replace(os.sep, "/")       # WoWBY/...
                 if SKIP.search(rel): continue
-                if rel == "WoWBY/data/forever.lua":
+                if rel == "WoWBY/data/harvest_seen.lua":
                     # R836: the owner's own harvest list (other players' names possible) stays out of the release
-                    body = open(p, encoding="utf-8").read().split("\n-- R836: harvested text already imported")[0]
-                    z.writestr(rel, body); n += 1; continue
+                    z.writestr(rel, "-- WoWBY/data/harvest_seen.lua: empty in releases\n"); n += 1; continue
                 z.write(p, rel); n += 1
     print("%s: %d files, %.1f MB (unpacked %.1f MB), version %s" % (
         zp, n, os.path.getsize(zp) / 1e6, sum(i.file_size for i in zipfile.ZipFile(zp).infolist()) / 1e6, version))
