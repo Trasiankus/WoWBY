@@ -122,6 +122,7 @@ QuestInfoTitleHeader
 QuestMapFrame
 QuestMapFrame_GetDetailQuestID
 QuestScrollFrame
+QuestieLoader
 RAID_CLASS_COLORS
 REWARDS
 RecentAlliesEntryMixin

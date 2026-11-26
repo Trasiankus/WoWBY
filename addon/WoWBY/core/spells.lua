@@ -281,6 +281,11 @@ function W.use_line_be(t)
         local be = render_desc(k, body)
         if be then return head .. be .. tail end
     end
+    -- 2026-11-22 (owner screenshot): a bonus that is a plain stat line ("(2) Set: +5 Shadow Resistance.") has no
+    -- spell description → the UI stat format («+5 Супраціўленне цемры»); ui_be returns only fully known lines
+    local stat, dot = body:match("^(.-)(%.?)$")
+    local be = stat and stat ~= "" and W.ui_be(stat)
+    if be and be ~= stat then return head .. be .. dot .. tail end
 end
 local function tr_desc_lines(lines, key, prefix_en, prefix_be)
     if not key then return end
@@ -379,6 +384,9 @@ if TooltipDataProcessor and Enum and Enum.TooltipDataType then
     end
     W.item_pre_memo_wipe = function() wipe(memo); memo_n = 0 end
     W.TIP.pre(Enum.TooltipDataType.Item, item_pre)
+    -- 2026-11-23 (owner /wowby tt: Pouch of Violet Dust on an action bar = type 19 Toy, id = the item id): toys on
+    -- action bars / the toy box are Toy tooltips, not Item → the "Use:" line stayed English
+    if Enum.TooltipDataType.Toy then W.TIP.pre(Enum.TooltipDataType.Toy, item_pre) end
     function W.item_pre_full(tt, data, id)
         local l1 = data.lines[1]
         local en1 = l1 and plain(l1.leftText) or ""

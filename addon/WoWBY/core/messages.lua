@@ -39,6 +39,10 @@ local PLAYER_FMT_KEYS = {
     "LOOT_ROLL_WON_NO_SPAM_GREED",
     "DUEL_WINNER_KNOCKOUT", "DUEL_WINNER_RETREAT",   -- R808
     "ERR_PLAYER_DIED_S",   -- R819: "Wildu has died."
+    -- 2026-11-26 (owner screenshot "Toddzie seems a little tipsy from the [Бутэлька…]."): another player's drunk state;
+    -- the other capture is an item link
+    "DRUNK_MESSAGE_OTHER1", "DRUNK_MESSAGE_OTHER2", "DRUNK_MESSAGE_OTHER3", "DRUNK_MESSAGE_OTHER4",
+    "DRUNK_MESSAGE_ITEM_OTHER1", "DRUNK_MESSAGE_ITEM_OTHER2", "DRUNK_MESSAGE_ITEM_OTHER3", "DRUNK_MESSAGE_ITEM_OTHER4",
 }
 local player_pats
 local function is_player_line(t)
@@ -576,10 +580,16 @@ local CHAT_GET = {
     CHAT_SUSPENDED_NOTICE = "Пакінулі канал: |Hchannel:%d|h[%s]|h",
 }
 local chat_orig = {}
+-- 2026-11-26 (owner: "Вільям Пэстл says:" → «кажа», yes to on-by-default): NPC speech prefixes are swapped WITHOUT the
+-- option — NPC lines are server text, not a player's (possibly secret) message; player chat stays opt-in.
+-- WATCH: if a taint report ever names these globals, move them back behind chat_be.
+local NPC_GET = { CHAT_MONSTER_SAY_GET = true, CHAT_MONSTER_YELL_GET = true, CHAT_MONSTER_WHISPER_GET = true }
 function W.apply_chat_words()
-    local on = W.is_be() and WoWBY_DB and WoWBY_DB.chat_be
+    local all = W.is_be() and WoWBY_DB and WoWBY_DB.chat_be
+    local npc = W.is_be() and W.on("ui")
     for k, be in pairs(CHAT_GET) do
         if chat_orig[k] == nil then chat_orig[k] = _G[k] or false end
+        local on = all or (npc and NPC_GET[k])
         if on then _G[k] = be elseif chat_orig[k] then _G[k] = chat_orig[k] end
     end
 end
@@ -827,9 +837,11 @@ function W.hook_auction()
                        Plate = "Латы", Mail = "Кальчуга", Leather = "Скура", Cloth = "Тканіна",
                        Shields = "Шчыты", Librams = "Лібрамы", Idols = "Ідалы", Totems = "Татэмы", Relic = "Рэліквіі" }
     if W.ru_alias then W.ru_alias(AH_WORDS, "ui") end       -- ruRU client (R665)
-    hooksecurefunc("AuctionHouseFilterButton_SetUp", function(button)
+    hooksecurefunc("AuctionHouseFilterButton_SetUp", function(button, info)
         if not (W.on("ui") and button and button.GetText) then return end
-        local t = plain(button:GetText())
+        -- the EN from the category data (2026-11-23: the drawn text was already «Пошта» from a generic UI swap → "Mail"
+        -- never reached AH_WORDS); the drawn text only when the data has no name
+        local t = (type(info) == "table" and plain(info.name)) or plain(button:GetText())
         local be = t and t ~= "" and (AH_WORDS[t] or W.ui_be(t))
         if be and be ~= t then W.swap(button, be) end
     end)
@@ -1377,7 +1389,8 @@ function W.unit_static_labels()
             -- «Мёртвы» / «Мёртвая» by the unit's sex (R32, owner 2026-09-29); our own earlier text counts as "Dead"
             local t = (cur == DEAD_M or cur == DEAD_F) and "Dead" or (cur and W.RU and W.en_line(cur)) or cur
             local be = t and W.label_be(t)
-            if be and t == "Dead" then be = (UnitExists(u) and UnitSex(u) == 3) and DEAD_F or DEAD_M end
+            -- UnitSex is SECRET for some units in dungeons (2026-11-22: "compare a secret number") → plain() → masculine
+            if be and t == "Dead" then be = (UnitExists(u) and W.sid_ok(UnitSex(u)) == 3) and DEAD_F or DEAD_M end
             if be and be ~= cur then pcall(fs.SetText, fs, be) end
         end
     end

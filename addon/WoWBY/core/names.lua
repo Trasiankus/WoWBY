@@ -42,7 +42,7 @@ function W.name_be_unit(en, unit)
     local named = u and ((UnitIsOtherPlayersPet and UnitIsOtherPlayersPet(u))
         or (UnitIsBattlePetCompanion and UnitIsBattlePetCompanion(u)) or (UnitIsBattlePet and UnitIsBattlePet(u)))
     local be = W.name_be(en, (u and UnitPlayerControlled(u)) or named, id)
-    if be and u and UnitSex(u) == 3 then
+    if be and u and W.sid_ok(UnitSex(u)) == 3 then
         be = (WoWBY_NamesF or {})[plain(en)] or be
     end
     return be
@@ -100,7 +100,7 @@ if TooltipDataProcessor and Enum and Enum.TooltipDataType then
         local l2 = l1 and data.lines[2]
         local lt2 = l2 and plain(l2.leftText)
         if lt2 then
-            local fem = type(u) == "string" and UnitSex(u) == 3
+            local fem = type(u) == "string" and W.sid_ok(UnitSex(u)) == 3
             local t = fem and (WoWBY_TitlesF or {})[lt2] or TITLES[lt2]
             if t then l2.leftText = t end
         end

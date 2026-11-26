@@ -735,3 +735,212 @@ end
 if _G.QuestFrameGreetingPanel_OnShow then
     hooksecurefunc("QuestFrameGreetingPanel_OnShow", function() pcall(tr_greeting) end)
 end
+
+-- Questie map / minimap icon tooltips (owner 2026-11-26 screenshots: "(Hold Shift)", "(Available)", quest titles, NPC
+-- names, objective sentences, "+100 Undercity" English). Questie renders them into GameTooltip in
+-- MapIconTooltip.ShowOnTooltip (a plain addon table → wrapped; nothing is written on GameTooltip itself, R156 rule);
+-- holding Shift rebuilds the lines (Questie's own MODIFIER_STATE_CHANGED) → our own event frame re-runs the pass.
+local QM_WORDS = { ["Hold Shift"] = "Утрымлівайце Shift", Available = "Даступна", Dungeon = "Падзямелле", Raid = "Рэйд",
+                   Active = "Выконваецца", Complete = "Выканана", Repeatable = "Паўтаральнае", Daily = "Штодзённае",
+                   Weekly = "Штотыднёвае", Instance = "Падзямелле", ["Next in chain"] = "Наступнае ў ланцужку",
+                   ["Breadcrumb Quests"] = "Заданні-падказкі", ["Shift-click to hide"] = "Shift+клік — схаваць" }
+local function qm_word(w)
+    return QM_WORDS[w] or (W.ui_be and W.ui_be(w)) or nil
+end
+local function qm_right(t)
+    -- "(Hold Shift)", "(1,350xp) (Available)", "(Dungeon)": every "(…)" piece on its own
+    return (t:gsub("%((.-)%)", function(w)
+        local n = w:match("^([%d,%.]+)%s*xp$")
+        if n then return "(" .. n .. " досв.)" end
+        local be = qm_word(w)
+        return be and be ~= w and ("(" .. be .. ")") or nil
+    end))
+end
+-- split a line into indent + icon (|T…|t texture or |A…|a atlas), colour code, core
+local function qm_split(t)
+    -- leading spaces, icons and colour codes in ANY order («|cFF8080FF|T…|t +100 Undercity|r»), trailing |r
+    local pre, core = "", t
+    while true do
+        local p, rest = core:match("^(%s+)(.*)$")
+        if not p then p, rest = core:match("^(|[TA][^|]*|[ta])(.*)$") end
+        if not p then p, rest = core:match("^(|c%x%x%x%x%x%x%x%x)(.*)$") end
+        if not p then break end
+        pre, core = pre .. p, rest
+    end
+    local post = ""
+    while true do                                   -- trailing |r and icons («Whispering Horror |T…|t», an elite mark)
+        local rest, p = core:match("^(.-)(%s*|r%s*)$")
+        if not rest then rest, p = core:match("^(.-)(%s*|[TA][^|]*|[ta]%s*)$") end
+        if not rest or rest == "" then break end
+        core, post = rest, p .. post
+    end
+    return pre, "", core, post
+end
+-- Belarusian quest title → id, built once (a title the general tooltip pass already translated; Questie's tooltip
+-- does not always carry questOrder)
+local qm_be_rev
+local function qm_be_id(be)
+    if not qm_be_rev then
+        qm_be_rev = {}
+        local function add(id) local b = W.be_title(id); if b and not qm_be_rev[b] then qm_be_rev[b] = id end end
+        for id in pairs(W.QT or {}) do pcall(add, tonumber(id)) end
+        for _, id in pairs(WoWBY_QTitleFV or {}) do pcall(add, id) end
+    end
+    return qm_be_rev[be]
+end
+-- cur = { id = quest id of the title above, o_done = its objective sentence already used }; titles = {EN/BE title → id}
+-- (Questie's tooltip.questOrder lists the quests shown; a title WoWBY's general pass already made Belarusian still
+-- tells which quest the lines below belong to — 2026-11-26: "Bring the Crest of Lordaeron…" stayed English)
+local function qm_left(t, cur, titles)
+    local pre, c1, core, c2 = qm_split(t)
+    local lvl, title = core:match("^(%[[^%]]+%]%s*)(.+)$")
+    local key = title or core
+    local qid = (titles and titles[key]) or (W.ours(key) and qm_be_id(key)) or (not W.ours(key) and W.qtitle_id(key))
+    if qid then
+        local be = W.be_title(qid)
+        return be and be ~= key and (pre .. c1 .. (lvl or "") .. be .. c2) or nil, { id = qid }
+    end
+    if W.ours(core) then return nil, cur end
+    local label, colon, val = core:match("^(.-)(:%s*)(.*)$")            -- "Instance: Shadowfang Keep", "Next in chain: "
+    if label and QM_WORDS[label] then
+        local v = val ~= "" and ((W.zone_be and W.zone_be(val)) or (W.name_be and W.name_be(val))) or val
+        return pre .. c1 .. QM_WORDS[label] .. colon .. (v or val) .. c2, cur
+    end
+    local rep, fac = core:match("^(%+%-?%d+ )(.+)$")                      -- "+100 Undercity"
+    if rep then
+        local b = W.ui_be(fac)
+        return b and b ~= fac and (pre .. c1 .. rep .. b .. c2) or nil, cur
+    end
+    local nm = W.name_be and W.name_be(core)                              -- quest giver / mob name
+    if nm and nm ~= core then return pre .. c1 .. nm .. c2, cur end
+    if cur then                                                           -- a line under a quest: objective / text
+        -- Questie wraps a long objective over several lines: the first got the whole Belarusian sentence, the
+        -- English continuation («within the Undercity.», lowercase start) is emptied
+        local b = W.obj_line_be(core, cur.id)
+        -- the wrapped tail may start with a name too («Thistlenettle in Stormwind.»): after the sentence is placed,
+        -- an English line that is no progress line («0/4 …») and no objective of its own is the continuation
+        if not b and cur.o_done == true and not core:find("%d+%s*/%s*%d+") then return " ", cur end
+        -- the quest's objective sentence: only the FIRST long line (3 lines had all become the same sentence)
+        if not b and not cur.o_done and #core > 20 and not core:find(":%s*$") then
+            local e = W.entry_for(cur.id)
+            b = e and e.o and W.substitute(e.o, cur.id)
+            if b then cur.o_done = true end
+        end
+        if b and b ~= "" then
+            if #core > 20 then cur.o_done = true end                    -- either path: the wrapped tail follows
+            return pre .. c1 .. b .. c2, cur
+        end
+    end
+    local w = qm_word(core)
+    if w and w ~= core then return pre .. c1 .. w .. c2, cur end
+    return nil, cur
+end
+local function qm_titles(tt)
+    local m = {}
+    for qid in pairs(type(tt.questOrder) == "table" and tt.questOrder or {}) do
+        if type(qid) == "number" then
+            local en = (C_QuestLog.GetTitleForQuestID and plain(C_QuestLog.GetTitleForQuestID(qid))) or W.QT[qid] or W.QT[tostring(qid)]
+            if en then m[en] = qid end
+            local be = W.be_title(qid)
+            if be then m[be] = qid end
+        end
+    end
+    return m
+end
+local function qm_pass(tt)
+    if not (tt and tt.ShownAsMapIcon and tt:IsShown() and W.is_be() and W.on("quests")) then return end
+    local name = tt:GetName()
+    local cur, changed, titles = nil, false, qm_titles(tt)
+    for i = 1, tt:NumLines() do
+        local L, R = _G[name .. "TextLeft" .. i], _G[name .. "TextRight" .. i]
+        local t = L and plain(L:GetText())
+        if t and t ~= "" then
+            local be, q = qm_left(t, cur, titles)
+            cur = q
+            if be and be ~= t then L:SetText(be); changed = true end
+        end
+        local r = R and R:IsShown() and plain(R:GetText())
+        if r and r ~= "" then
+            local be = qm_right(r)
+            if be ~= r then R:SetText(be); changed = true end
+        end
+    end
+    if changed then tt:Show() end
+end
+W._qm_left, W._qm_right = qm_left, qm_right            -- addon_probe
+function W.hook_questie_map()
+    local ok, MT = pcall(QuestieLoader.ImportModule, QuestieLoader, "MapIconTooltip")
+    if not (ok and type(MT) == "table" and MT.ShowOnTooltip) or W.questie_map_hooked then return end
+    W.questie_map_hooked = true
+    local orig = MT.ShowOnTooltip
+    MT.ShowOnTooltip = function(icon, tt, ...)
+        local r = orig(icon, tt, ...)
+        pcall(qm_pass, tt or GameTooltip)
+        return r
+    end
+    local f = CreateFrame("Frame")
+    f:RegisterEvent("MODIFIER_STATE_CHANGED")
+    f:SetScript("OnEvent", function()
+        C_Timer.After(0, function() pcall(qm_pass, GameTooltip) end)    -- after Questie's own rebuild
+    end)
+end
+
+-- Questie tracker (owner 2026-11-26: "Questie Tracker: 10/40 / Elwynn Forest / [5+] Book Return" English). Questie
+-- (a plain addon, nothing secure) builds every line through LineBuilder.AddHeader / AddTitle / AddObjective: the
+-- wrappers translate options.text BEFORE Questie draws and measures the line (widths fit the Belarusian). Colour codes
+-- around the text are kept. The header "Questie Tracker: n/m" gets a SetText post-hook on its label.
+local function strip_colour(s)
+    local pre, core, post = s:match("^(|c%x%x%x%x%x%x%x%x)(.-)(|r)$")
+    if pre then return pre, core, post end
+    return "", s, ""
+end
+function W.hook_questie()
+    if W.questie_hooked or not (_G.QuestieLoader and QuestieLoader.ImportModule) then return end
+    local ok, LB = pcall(QuestieLoader.ImportModule, QuestieLoader, "LineBuilder")
+    if not (ok and type(LB) == "table" and LB.AddTitle and LB.AddObjective and LB.AddHeader) then return end
+    W.questie_hooked = true
+    local function on() return W.is_be() and W.on("quests") end
+    local orig_h, orig_t, orig_o = LB.AddHeader, LB.AddTitle, LB.AddObjective
+    LB.AddHeader = function(o, ...)
+        if on() and type(o) == "table" and type(o.text) == "string" then
+            local be = W.on("zones") and W.zone_be and W.zone_be(o.text)
+            if be and be ~= o.text then o.text = be end
+        end
+        return orig_h(o, ...)
+    end
+    LB.AddTitle = function(o, ...)
+        local q = type(o) == "table" and o.target
+        if on() and type(o.text) == "string" and type(q) == "table" and q.Id and type(q.name) == "string" and q.name ~= "" then
+            local be = W.be_title(q.Id)
+            local s, e = o.text:find(q.name, 1, true)
+            if be and s then o.text = o.text:sub(1, s - 1) .. be .. o.text:sub(e + 1) end
+        end
+        return orig_t(o, ...)
+    end
+    LB.AddObjective = function(o, ...)
+        local q = type(o) == "table" and o.target
+        if on() and type(o.text) == "string" and o.text ~= "" then
+            local pre, core, post = strip_colour(o.text)
+            local be = W.obj_line_be(core, type(q) == "table" and q.Id or nil)
+            if be and be ~= core then o.text = pre .. be .. post end
+        end
+        return orig_o(o, ...)
+    end
+    -- header label: "Questie Tracker: 10/40" / "Questie Tracker +"
+    local okh, TH = pcall(QuestieLoader.ImportModule, QuestieLoader, "TrackerHeaderFrame")
+    local hf = okh and type(TH) == "table" and TH.headerFrame
+    local lbl = hf and hf.trackedQuests and hf.trackedQuests.label
+    if lbl and lbl.SetText then
+        local busy
+        hooksecurefunc(lbl, "SetText", function(self, t)
+            t = plain(t)
+            if busy or not (t and on()) then return end
+            local rest = t:match("^Questie Tracker(.*)$")
+            if rest then busy = true; W.swap(self, "Трэкер Questie" .. rest); busy = false end
+        end)
+    end
+    W.hook_questie_map()
+    -- redraw once so the tracker built before this hook gets Belarusian too
+    local okq, QT = pcall(QuestieLoader.ImportModule, QuestieLoader, "QuestieTracker")
+    if okq and type(QT) == "table" and QT.Update then C_Timer.After(1, function() pcall(QT.Update, QT) end) end
+end

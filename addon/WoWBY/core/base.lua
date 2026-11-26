@@ -781,7 +781,32 @@ gossip_raw = function(t)
     end
     -- R514: keys and live texts differ in line breaks (\r\n / \n / $B) and double spaces, sometimes both at once
     -- (trainer greetings, the bear spirit, NPC mail were collected as "untranslated") → one normalised index
-    return gossip_norm_index()[gossip_norm(t)] or (k ~= t and gossip_norm_index()[gossip_norm(k)]) or gossip_other_name(t)
+    return gossip_norm_index()[gossip_norm(t)] or (k ~= t and gossip_norm_index()[gossip_norm(k)])
+        or W.gossip_other_word(t) or gossip_other_name(t)
+end
+-- R1034 (owner 2026-11-22: "A fine trophy your head will make, Orc." → «…трафей, Orc.»): $R / $C filled with SOMEONE
+-- ELSE's race / class (an NPC yelling at its target). The word goes back as $R / $C, and the BE text gets that word
+-- (masculine: the target's sex is unknown; $G masculine too) instead of the player's own
+function W.gossip_other_word(t)
+    for _, set in ipairs({ { "$R", W.RACES }, { "$C", W.CLASSES } }) do
+        for en in pairs(set[2]) do
+            local p = "%f[%a]" .. esc_pat(en) .. "%f[%A]"
+            if t:find(p) then
+                local k = t:gsub(p, set[1])
+                local b = W.G[k] or W.G[W.strtrim(k)] or W.G[(k:gsub("%$([RC])", function(c) return "$" .. c:lower() end))]
+                if b then
+                    local be = set[2][en]
+                    be = type(be) == "table" and be[1] or be
+                    b = b:gsub("%$[Gg]([^:;]*):([^;]*);", "%1")
+                    local tok = set[1]:sub(2)
+                    b = b:gsub("()%$[" .. tok .. tok:lower() .. "]%d?", function(pos)
+                        return sentence_start(b, pos) and be or cyr_lower(be)
+                    end)
+                    return b
+                end
+            end
+        end
+    end
 end
 -- R820: "$n" filled with SOMEONE ELSE's name (an NPC toasting "Dexius", BroadcastText 576): keys holding $N become
 -- anchored patterns, bucketed by their first / last 12 characters (when those hold no token); the name found goes

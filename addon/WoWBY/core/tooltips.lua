@@ -24,7 +24,7 @@ local SPELL_LINES = {
 -- a translated line hid it from that check and the hint showed twice. Beta-only, gone at release.
 local function detect_tooltip_female(tt)
     local unit = tt and tt.GetUnit and select(2, tt:GetUnit())
-    return (unit and UnitExists(unit) and UnitSex(unit) == 3) or false
+    return (unit and UnitExists(unit) and W.sid_ok(UnitSex(unit)) == 3) or false
 end
 -- "Requires Bear Form, Dire Bear Form" / "Requires Blacksmithing (75)": every comma piece must be known (spell /
 -- form name, UI word, item) — else nil; SPELL_LINES used to pass English pieces through (R18, 2026-09-29)
@@ -487,7 +487,8 @@ local function egs_pass(tt)
     if (tt.IsForbidden and tt:IsForbidden()) or W.TIP.secret[tt] or W.dual_active(tt) then return end
     local n = tt:GetName()
     local data = tt.GetPrimaryTooltipData and tt:GetPrimaryTooltipData()
-    local item = data and W.sid_ok(data.type) == 0 and W.sid_ok(data.id)
+    local ty = data and W.sid_ok(data.type)
+    local item = (ty == 0 or ty == 19) and W.sid_ok(data.id)          -- 19 = Toy (toys on action bars, 2026-11-23)
     local changed = false
     egs_late = true
     for i = 2, tt:NumLines() do
@@ -500,7 +501,7 @@ local function egs_pass(tt)
             if be == nil then
                 be = egs_line_be(t)                                            -- EGS's short form
                 if not be and W.egs_skip(t) then                               -- a long line EGS left
-                    be = (item and t:find("^Use: ") and W.item_use_be(item, t)) or tooltip_line_be(t)
+                    be = (item and t:find("^Use: ") and W.item_use_be(item, t)) or W.use_line_be(t) or tooltip_line_be(t)
                 end
                 if not be or be == t then be = false end
                 if egs_memo_n >= 1000 then wipe(egs_memo); egs_memo_n = 0 end
@@ -525,6 +526,7 @@ function W.hook_egs()
     end
     W.TIP.post(Enum.TooltipDataType.Item, late)
     W.TIP.post(Enum.TooltipDataType.Spell, late)
+    if Enum.TooltipDataType.Toy then W.TIP.post(Enum.TooltipDataType.Toy, late) end
 end
 -- unit tooltips: the class line ("Warrior" → «Ваяр») in its class colour (owner 2026-10-07; WoW fonts have no bold)
 local function class_coloured(en, be)
@@ -569,7 +571,10 @@ if TooltipDataProcessor and TooltipDataProcessor.AllTypes then
         for _, k in ipairs({ "leftText", "rightText" }) do
             local t = plain(ld[k])
             if t and t ~= "" then
-                local be = tooltip_line_be(t)
+                -- 2026-11-23: a toy on an action bar (Pouch of Violet Dust, Toy data) kept its "Use:" line English
+                -- though the item pre-call is registered for Toy too → any tooltip's "Use: / Equip: / Set:" line here
+                local be = k == "leftText" and (t:find("^Use: ") or t:find("^Equip: ") or t:find("Set: "))
+                    and W.use_line_be and W.use_line_be(t) or tooltip_line_be(t)
                 if be and be ~= t and unit_tip then be = split_long_race(be) end
                 if be and be ~= t then ld[k] = unit_tip and class_coloured(t, be) or be end
             end
@@ -804,6 +809,25 @@ if TooltipDataProcessor and Enum and Enum.TooltipDataType then
     end)
 end
 local qt_rev
+-- quest id for a live EN title (Questie map tooltips, 2026-11-26): quest log → Forever-new titles → WoWBY guard titles
+W.qtitle_id = function(en)
+    if type(en) ~= "string" or en == "" then return nil end
+    if C_QuestLog and C_QuestLog.GetNumQuestLogEntries then
+        for i = 1, C_QuestLog.GetNumQuestLogEntries() do
+            local info = C_QuestLog.GetInfo(i)
+            if info and not info.isHeader and plain(info.title) == en and info.questID then return info.questID end
+        end
+    end
+    local fv = WoWBY_QTitleFV and WoWBY_QTitleFV[en]
+    if fv then return fv end
+    if not qt_rev then
+        qt_rev = {}
+        for id, t in pairs(W.QT) do
+            if type(t) == "string" and not qt_rev[t] then qt_rev[t] = tonumber(id) end
+        end
+    end
+    return qt_rev[en]
+end
 W.qtitle_be = function(en)         -- quest log first (live EN titles), then the WoWBY guard titles
     local m = log_titles()
     if m[en] then return m[en] end

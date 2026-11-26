@@ -1659,6 +1659,15 @@ def _proper_words():
 # are the faction / a proper name (Argent Dawn = Срэбны Світанак) — 2026-10-06. A «quoted» name keeps its capital too.
 ALWAYS_CAP = {"світанак", "світанку", "світанка", "світанкам", "світанкі",
               "арда", "арды", "арду", "ардзе", "ардой", "вун",     # Horde (prose also has «арда нежыці»); Vun (R262)
+              # Fel = «Погань» with a capital (R873); spell names had «Накідка погані» while items / quests say
+              # «Погані» (consistency pass 2026-11-24); keeps an existing capital only
+              "погань", "погані", "поганню",
+              # the Light as a proper name (owner picks 2026-11-26: «Медытацыя пра Святло», «Таямніцы Святла»);
+              # keeps an existing capital only — «шар святла» stays lower
+              "святло", "святла", "святлу", "святлом", "святле",
+              # Old God(s) as a proper name (owner pick 2026-11-26: «Перажыць Старажытнага Бога»)
+              "старажытны", "старажытнага", "старажытнаму", "старажытным", "старажытныя", "старажытных",
+              "бог", "бога", "богу", "богам", "багі", "багоў",
               # Searing Gorge / Basin «Тлеючая цясніна / нізіна» (R544): not in the reviewed place list (its capitals
               # never changed), so sentence_case lowercased «Тэлепартацыя ў Тлеючую цясніну»; keeps an existing capital
               "тлеючая", "тлеючай", "тлеючую", "тлеючаю",
@@ -1724,6 +1733,9 @@ def _clan(lw, prv, nxt):
             or (lw.startswith("павуч") and nxt.startswith("квартал"))              # Spider Quarter (Naxxramas)
             or (lw.startswith("квартал") and prv.startswith("павуч"))
             or (lw.startswith("кіпцюр") and nxt.startswith("крумкач"))
+            # Darkmoon decks: «Калода Звяроў» (the deck capitalised, owner rule above); keeps an existing capital
+            or prv.startswith("калод")
+            or (lw.startswith("прырод") and prv.startswith("дзік"))           # «Калода Дзікай Прыроды» (owner 2026-11-26)
             # Firelord = «Уладар Агню», Bloodlord = «Крывавы ўладар» (titles of Ragnaros / Mandokir, R590)
             or (lw.startswith(("уладар", "ўладар")) and (nxt.startswith("агн") or prv.startswith("крыв")))
             or (lw.startswith("агн") and prv.startswith(("уладар", "ўладар")))

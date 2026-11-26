@@ -85,76 +85,30 @@ def prefix_count(prefix, cap=5):
     return n
 
 
-VOWELS = "аеёіоуыэюя"
-
-
 def yak_fix(word):
-    """я written where the 2008 rules keep е (R1028, owner 2026-11-20: «зямлеступ» → «земляступ»): я replaces е only
-    in the syllable right before the stress, so the first part of a compound keeps е (землятрус, земляроб, землякоп).
-    Signal: no dictionary word starts with the я-spelling up to the next vowel, but several start with the е-spelling.
-    Returns the corrected word or None."""
-    w = _norm(word)
-    if "'" in w: return None                                # Мяо'зан: a foreign name
-    for i, ch in enumerate(w[:8]):
-        if ch != "я" or i == 0 or w[i - 1] in VOWELS + "ьў'": continue
-        alt = w[:i] + "е" + w[i + 1:]
-        m = sum(1 for c in w[:i + 1] if c in VOWELS)        # the я is vowel number m
-        if form_known(alt) and prefix_count(w[:-1], 1) == 0:   # «сняжка» = gen. of сняжо́к (сняжкі is listed)
-            # суцяшыць → суцешыць: the е-spelling is a real word stressed ON that vowel or 2+ syllables later (а я
-            # right before the stress would be right). Stress before it = another word (грэбня ≠ грэ́бне, ценява́й ≠ це́невы)
-            st = [int(s) for s in (form_lemmas(alt, "stress.tsv") or "").split(",") if s.isdigit()]
-            if st and all(s >= m and s != m + 1 for s in st): return alt
-            continue
-        j = next((k for k in range(i + 1, len(w)) if w[k] in VOWELS), None)
-        if j is None or j == len(w) - 1: continue           # the я must start a compound's first part, not end the word
-        if not (prefix_count(w[:j + 1], 1) == 0 and prefix_count(alt[:j + 1], 3) >= 3): continue
-        # a linking я right before the stressed syllable is correct (нясвя́ты, ценяпа́шчы, землявы́лепнік): find the
-        # second part in stress.tsv and where its stress falls; unknown second part → still flagged
-        before_stress = False
-        for k in range(i + 1, len(w) - 2):
-            # the second part as written, else its longest known start (ценяпашчых → пашча, землявылепнік → вылепі)
-            st = next((s for s in (form_lemmas(w[k:e], "stress.tsv") for e in range(len(w), k + 3, -1)) if s), None)
-            if not st: continue
-            between = sum(1 for c in w[i + 1:k] if c in VOWELS)
-            if any(m + between + int(s) == m + 1 for s in st.split(",") if s.isdigit()): before_stress = True
-            break                                           # the longest known second part decides
-        if not before_stress: return alt
-    return None
-
-
-def _stress_of_start(s, minlen=3):
-    """stressed vowel numbers of s, or of its longest dictionary start (≥ minlen letters); [] = unknown"""
-    for e in range(len(s), minlen - 1, -1):
-        st = form_lemmas(s[:e], "stress.tsv")
-        if st: return [int(x) for x in st.split(",") if x.isdigit()], e
-    return [], 0
+    """я where the 2008 rules keep е in a compound's first part (R1028) — the skill's compound.py (one copy)"""
+    return _in_root(lambda: _compound().yak_fix(word))
 
 
 def link_fix(word):
-    """wrong linking vowel in a compound (R1029, owner 2026-11-20: «Каменалоб» → «Каменялоб»). After a first part the
-    dictionary links with е/я (soft: каменя-, земле-) the link may not be а/о, and the reverse; е vs я by the stress:
-    я right before the stressed syllable, е further away (землятрус, землеўладальнік). The second part must be a word
-    (or start with one) the stress dictionary knows. Returns the corrected word or None."""
-    w = _norm(word)
-    if "'" in w or len(w) < 7 or form_known(w): return None
-    for k in range(3, len(w) - 3):
-        v = w[k]
-        if v not in "аоея" or w[k - 1] in VOWELS + "ьў'" or w[k + 1] in VOWELS: continue
-        first, second = w[:k], w[k + 1:]
-        # the first part is a real word's stem (камен ← камень), the second a word or a long start of one (лоб, хват)
-        if not any(form_known(first + e) for e in ("", "ь", "а", "я", "ы", "і")): continue
-        st, n = _stress_of_start(second, 3)
-        if not st or (n < len(second) and n < 5): continue
-        soft = prefix_count(first + "е", 40) + prefix_count(first + "я", 40)
-        hard = prefix_count(first + "а", 40) + prefix_count(first + "о", 40)
-        # only the clear case: a hard link where the dictionary links this first part with е/я, or the reverse.
-        # е vs я inside a soft link is NOT judged: the second part's own stress misleads (землятру́са ≠ труса́)
-        if v in "ао" and soft >= 30 and hard <= 8:
-            want = "я" if all(s == 1 for s in st) else "е"
-            return first + want + second
-        if v in "ея" and hard >= 30 and soft <= 8:
-            return first + "а" + second
-    return None
+    """wrong linking vowel in a compound (R1029) — the skill's compound.py"""
+    return _in_root(lambda: _compound().link_fix(word))
+
+
+def _in_root(fn):
+    """the skill's modules find ext/slouniki relative to the cwd (loc.config "dictDir") → run from ROOT"""
+    cwd = os.getcwd()
+    os.chdir(ROOT)
+    try:
+        return fn()
+    finally:
+        os.chdir(cwd)
+
+
+def _compound():
+    if SKILL not in sys.path: sys.path.insert(0, SKILL)
+    import compound
+    return compound
 
 
 def corpus_vocab():
@@ -263,14 +217,13 @@ class QA:
         for w in {_norm(x) for x in re.findall(r"[А-Яа-яЁёІіЎў'’]{6,}", t)}:
             if w in self.vocab and form_known(w): continue
             if not form_known(w):
-                fix = yak_fix(w)
-                if fix:
-                    i = next(k for k in range(len(w)) if w[k] != fix[k])
-                    out.append("spelling «%s»: first part «%s-» → «%s-» (я only right before the stress, so a compound's "
-                               "first part keeps е: землятрус, земляроб, землеўладальнік)" % (w, w[:i + 1], fix[:i + 1]))
+                r = _in_root(lambda: _compound().check(w))
+                kind, fix = r if r else (None, None)
+                if kind == "yak":
+                    out.append("spelling «%s» → «%s»: я only right before the stress, so a compound's first part keeps е "
+                               "(землятрус, земляроб, землеўладальнік)" % (w, fix))
                     continue
-                fix = link_fix(w)
-                if fix: out.append("spelling «%s» → «%s»: linking vowel (after a soft first part е/я — я right before "
+                if kind == "link": out.append("spelling «%s» → «%s»: linking vowel (after a soft first part е/я — я right before "
                                    "the stress, else е: каменяломня, землеўладальнік; after a hard one а)" % (w, fix))
         for w in words:
             if len(w) < 3 or w in seen or w in self.vocab or self.term(w) or form_known(w): continue

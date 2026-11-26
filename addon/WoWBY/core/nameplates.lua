@@ -337,7 +337,7 @@ local function style_plate_raw(plate)
     f.name:SetText(W.name_be_unit(en, unit) or en)          -- pets keep their own name (R214)
     local t = unit_title(unit)
     -- English mode (or names off): the title stays English too, like the name above it
-    local tbe = t and W.on("names") and (UnitSex(unit) == 3 and (WoWBY_TitlesF or {})[t] or TITLES_NP[t]
+    local tbe = t and W.on("names") and (W.sid_ok(UnitSex(unit)) == 3 and (WoWBY_TitlesF or {})[t] or TITLES_NP[t]
                                          or W.pet_title_be(t))   -- R824: NPCs' pets too
     if t and not tbe and pc and W.on("names") then
         W.any_name = true                                 -- "%s's Pet" → «Гадаванец: Stariela Solitas» (name kept)
