@@ -526,6 +526,44 @@ function W.is_group_name(s)
     if IsInRaid and IsInRaid() then for i = 1, 40 do if same("raid" .. i) then return true end end end
     return false
 end
+-- names seen on player units this session (filled by W.note_player from unit events and chat senders)
+W.seen_players = W.seen_players or {}
+function W.note_player(u)
+    if type(u) ~= "string" or not UnitExists(u) then return end
+    local ok, isp = pcall(UnitIsPlayer, u)
+    if not ok or (issecretvalue and issecretvalue(isp)) or not isp then return end
+    local n = plain(UnitName(u))
+    if n and n ~= "" then W.seen_players[n] = true end
+    local ok2, full = pcall(GetUnitName, u, false)
+    full = ok2 and plain(full)
+    if full and full ~= "" then W.seen_players[full] = true end
+end
+do
+    local f = CreateFrame("Frame")
+    local CHAT = { "CHAT_MSG_SAY", "CHAT_MSG_YELL", "CHAT_MSG_WHISPER", "CHAT_MSG_CHANNEL", "CHAT_MSG_GUILD",
+                   "CHAT_MSG_PARTY", "CHAT_MSG_PARTY_LEADER", "CHAT_MSG_RAID", "CHAT_MSG_RAID_LEADER", "CHAT_MSG_EMOTE",
+                   "CHAT_MSG_TEXT_EMOTE", "CHAT_MSG_INSTANCE_CHAT" }
+    for _, e in ipairs(CHAT) do pcall(f.RegisterEvent, f, e) end
+    for _, e in ipairs({ "NAME_PLATE_UNIT_ADDED", "UPDATE_MOUSEOVER_UNIT", "PLAYER_TARGET_CHANGED", "GROUP_ROSTER_UPDATE" }) do
+        pcall(f.RegisterEvent, f, e)
+    end
+    f:SetScript("OnEvent", function(_, event, a1, a2)
+        if not W.hv_on or not W.hv_on() then return end
+        if event == "NAME_PLATE_UNIT_ADDED" then pcall(W.note_player, a1)
+        elseif event == "UPDATE_MOUSEOVER_UNIT" then pcall(W.note_player, "mouseover")
+        elseif event == "PLAYER_TARGET_CHANGED" then pcall(W.note_player, "target")
+        elseif event == "GROUP_ROSTER_UPDATE" then
+            for i = 1, 40 do pcall(W.note_player, "raid" .. i) end
+            for i = 1, 4 do pcall(W.note_player, "party" .. i) end
+        else
+            local s = plain(a2)
+            if s and s ~= "" then
+                W.seen_players[s] = true
+                W.seen_players[(s:gsub("%-.*$", ""))] = true
+            end
+        end
+    end)
+end
 function W.harvest(kind, key, val)
     if not (W.hv_on() and type(key) == "string" and key ~= "") then return end
     -- R996 (harvest 2026-11-14): our own text read back («Згубленая рэч», a mail subject already swapped) is not new
@@ -542,6 +580,25 @@ function W.harvest(kind, key, val)
     end
     -- R837: player names have spaces on Forever ("Hartwig Hirschhorn"): never the player or a group member
     if (kind == "names" or kind == "objects") and W.is_group_name(key) then return end
+    -- 2026-11-28 (owner: "can we NOT collect player names"; a tester's paste had ~2,900): any name ever seen on a
+    -- PLAYER unit (nameplate, mouseover, target, group, chat sender) this session is never collected; neither are
+    -- lines that cannot be a name (counts "0/20 …", colour codes, "+100 Faction", sentences, "(Innkeeper)" rows)
+    if kind == "names" or kind == "objects" then
+        if hv()[kind][key] then return end                               -- already collected: no unit scan
+        if W.seen_players[key] or W.seen_players[(key:gsub("%-.*$", ""))] then return end
+        -- live check (the event that records a player may come after the label that harvests): every unit on
+        -- screen now — mouseover, target, focus, nameplates
+        pcall(W.note_player, "mouseover"); pcall(W.note_player, "target"); pcall(W.note_player, "focus")
+        local np = C_NamePlate and C_NamePlate.GetNamePlates and C_NamePlate.GetNamePlates()
+        for _, p in ipairs(np or {}) do
+            local u = p and p.namePlateUnitToken
+            if type(u) == "string" then pcall(W.note_player, u) end
+        end
+        if W.seen_players[key] then return end
+        if key:find("[|%d/+]") or key:find("%.$") or not key:find("^%u") then return end
+    end
+    -- zone labels with a level range ("Azshara|cffffd1 0 (45-55)|r", map dropdowns) are not new zones
+    if kind == "zones" and key:find("|", 1, true) then return end
     -- R982 (harvest 2026-11-13): XP / reputation bar texts ("4,123 / 6,500  ( 64% )"), a lone " " and quest objective
     -- sentences from minimap blips came in as objects — an object name has letters and is not a sentence
     if kind == "objects" and (not key:find("%a%a") or key:find("%.$")) then return end

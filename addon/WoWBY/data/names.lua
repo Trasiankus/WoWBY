@@ -4445,6 +4445,7 @@ WoWBY_Names = {
 ["Jugkar Grim'rod's Image"]="Вобраз Джугкара Грым'рода",
 ["Juli Stormkettle"]="Джулі Штармавар",
 ["Julia Gallina"]="Джулія Галіна",
+["Julie Honeywell"]="Джулі Ханіўэл",
 ["Jun'ha"]="Джун'ха",
 ["Junder Brokk"]="Юндэр Брок",
 ["Jungle Stalker"]="Джунглевы ціхаступ",

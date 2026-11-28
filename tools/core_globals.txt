@@ -72,6 +72,7 @@ GetTime
 GetTitleText
 GetTradePlayerItemInfo
 GetTradeTargetItemInfo
+GetUnitName
 HOUR_ONELETTER_ABBR
 HelpTip
 HelpTipTemplateMixin
