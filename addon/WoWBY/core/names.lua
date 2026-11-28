@@ -7,7 +7,9 @@ local _, W = ...
 function W.name_be(en, nohv, id)
     en = plain(en)
     -- already Belarusian (a label we set ourselves: Cyrillic lead bytes 208/209) -> not a miss
-    if not nohv and en and en ~= "" and not W.N[en] and not W.ours(en) then W.harvest("names", en, id) end
+    -- 2026-11-28 (owner): a name is collected ONLY with its NPC / object id (from the unit's or tooltip's GUID) — a
+    -- player has no such id, so no player name can ever be collected, on any client
+    if not nohv and id and en and en ~= "" and not W.N[en] and not W.ours(en) then W.harvest("names", en, id) end
     return (en and W.on("names")) and W.N[en] or nil
 end
 -- female unit -> feminine name where the build made one (WoWBY_NamesF: «Вартавая Месяцовай паляны»)
@@ -28,15 +30,17 @@ function W.pet_title_be(t)
     local be = owner and PET_WORD[kind] and (npc and (PET_WORD[kind] .. ": " .. npc) or (PET_WORD[kind] .. " " .. owner))
     return be and ((col or "") .. be .. (r or "")) or nil
 end
-function W.name_be_unit(en, unit)
+function W.name_be_unit(en, unit, guid)
     local u = type(unit) == "string" and unit or nil
     if u and UnitIsPlayer(u) then return nil end              -- players keep their own names, never harvested
     if u and UnitPlayerControlled(u) then return nil end      -- pets keep their names (R214)
+    -- the NPC id goes with a harvested name (all locales since 2026-11-28): the import keeps a tester's name with an
+    -- id even when the owner's own cache never saw that NPC — a player has no Creature GUID, so no id
     local id
-    if W.RU and u then
-        local g = W.sid_ok(UnitGUID(u))
-        id = type(g) == "string" and tonumber(g:match("^Creature%-%d+%-%d+%-%d+%-%d+%-(%d+)%-")) or nil
-    end
+    local g = u and W.sid_ok(UnitGUID(u)) or W.sid_ok(guid)
+    id = type(g) == "string" and tonumber(g:match("^Creature%-%d+%-%d+%-%d+%-%d+%-(%d+)%-")
+                                          or g:match("^Vehicle%-%d+%-%d+%-%d+%-%d+%-(%d+)%-")
+                                          or g:match("^GameObject%-%d+%-%d+%-%d+%-%d+%-(%d+)%-")) or nil
     -- hunter pets, companions, minions: not harvested; R968: battle pets / other players' companions carry names their
     -- owners typed ("Sausage") — translated if known, never collected
     local named = u and ((UnitIsOtherPlayersPet and UnitIsOtherPlayersPet(u))
@@ -94,7 +98,7 @@ if TooltipDataProcessor and Enum and Enum.TooltipDataType then
         local u = l1 and tt and tt.GetUnit and select(3, pcall(tt.GetUnit, tt))
         -- sid_ok (R747): a secret mouseover GUID (instances) must not be compared
         if l1 and type(u) ~= "string" and data.guid and W.sid_ok(UnitGUID("mouseover")) == data.guid then u = "mouseover" end
-        local be = l1 and W.name_be_unit(plain(l1.leftText), u)
+        local be = l1 and W.name_be_unit(plain(l1.leftText), u, data.guid)
         if be then l1.leftText = be end
         -- NPC title under the name ("Bowyer" -> «Лукар»): NPCs only (a player's 2nd line is the guild), exact match
         local l2 = l1 and data.lines[2]
@@ -129,7 +133,9 @@ if TooltipDataProcessor and Enum and Enum.TooltipDataType and Enum.TooltipDataTy
         -- R1004 (harvest 2026-11-18: "A Letter to Yvette" on the ground = item 2839): an object named like an item takes
         -- the item's name before the NPC-name lookup (which harvests its misses)
         local en = l1 and plain(l1.leftText)
-        local be = en and ((W.IE and W.IE[en]) or W.name_be(en))       -- misses are harvested like NPC names
+        local g = W.sid_ok(data.guid)
+        local oid = type(g) == "string" and tonumber(g:match("^GameObject%-%d+%-%d+%-%d+%-%d+%-(%d+)%-")) or nil
+        local be = en and ((W.IE and W.IE[en]) or W.name_be(en, false, oid))   -- misses harvested with the object id
         if be then l1.leftText = be end
     end)
 end

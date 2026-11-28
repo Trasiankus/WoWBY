@@ -432,7 +432,11 @@ def main():
     for kind, pre in (("names", "name:"), ("zones", "zone:")):
         known = names_be if kind == "names" else zones_be
         for en in sorted(h_en.get(kind, {})):
-            if kind == "names" and (en not in seen_names or re.search("[Ѐ-ӿ]", en)):
+            # 2026-11-28: a name harvested WITH an NPC id (WoWBY 2026.11.28.3+: Creature / Vehicle GUID, all locales)
+            # is an NPC even if this PC's cache never saw it — testers' pastes; players have no NPC id
+            hid = h_en.get(kind, {}).get(en)
+            has_id = isinstance(hid, (int, float)) and hid > 0 or (isinstance(hid, str) and hid.isdigit())
+            if kind == "names" and ((en not in seen_names and not has_id) or re.search("[Ѐ-ӿ]", en)):
                 continue
             if en not in known and pre + en not in strings:
                 strings[pre + en] = {"v": en, "ru": "", "why": "harvest"}; why["%s harvest" % kind[:-1]] += 1

@@ -927,7 +927,8 @@ local function tr_minimap_tooltip(tt)
                 if not be and W.on("names") then be = (WoWBY_Titles or {})[key] end
                 if not be and W.on("ui") then be = W.ui_be(key) end
                 -- R646: unknown minimap places ("Valanaar Inn") were never collected → harvested as objects; only
-                -- several-word plain text (player names have no spaces; colour codes / links are skipped)
+                -- several-word plain text (colour codes / links skipped). Forever player names DO have spaces: W.harvest
+                -- drops any name seen on a player unit / as a chat sender (2026-11-28)
                 if not be and engine_blip and key:find(" ") and not key:find("|", 1, true) and not W.ours(key) and #key < 60 then
                     W.harvest("objects", key)
                 end

@@ -571,6 +571,15 @@ function W.harvest(kind, key, val)
     -- R391: gossip as the world DB writes it — the player's name / race / class back to $N / $R / $C ("Your legacy
     -- precedes you, druid." → "…, $C."), else the line is queued per character and its translation fits one class only
     if kind == "gossip" and W.player_tokens then key = W.player_tokens(key) end
+    -- 2026-11-28: NPC speech addressed to ANOTHER player ("…ready for you, Toast.") — any name seen on a player unit or
+    -- as a chat sender this session becomes $N too, so no player's name is collected inside a line
+    if kind == "gossip" and next(W.seen_players) and not hv()[kind][key] then
+        for pn in pairs(W.seen_players) do
+            if #pn > 2 and key:find(pn, 1, true) then
+                key = key:gsub(pn:gsub("%p", "%%%0"), "$N")
+            end
+        end
+    end
     -- R837 (owner 2026-11-08): one entry per objective, not one per count ("4/8 …", "5/8 …" → "0/8 …")
     if kind == "objectives" then
         key = key:gsub("^%d+/(%d+) ", "0/%1 ")
