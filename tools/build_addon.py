@@ -31,7 +31,7 @@ TOC = """## Interface: {iface}
 # hand-written runtime, split by area (2026-09-28, tools/split_core.py); loaded in this order, shared state in the
 # addon namespace table. A new module = a new file here + `local _, W = ...` at its top.
 CORE_FILES = ["base.lua", "ru.lua", "quests.lua", "fonts.lua", "names.lua", "spells.lua", "zones.lua", "nameplates.lua", "ui.lua",
-              "dialogueui.lua", "messages.lua", "tooltips.lua", "labels.lua", "books.lua", "options.lua", "events.lua"]
+              "dialogueui.lua", "messages.lua", "tooltips.lua", "labels.lua", "books.lua", "fdj.lua", "options.lua", "events.lua"]
 
 
 def esc(s):
@@ -1077,7 +1077,13 @@ def main():
     # (TOC file condition as Blizzard_DeclensionFrame uses it; the file also returns early on any other locale)
     import build_ru
     build_ru.build(RU_DESC)
-    files = "\n".join("data\\" + f for f in DATA_FILES + ["quest_guard.lua", "forever.lua", "quest_sig.lua", "spells_items.lua", "ui.lua", "titles.lua", "books.lua", "questnpc.lua", SEEN_FILE])
+    # ForeverDungeonJournal's Belarusian language (core/fdj.lua): needs out/fdj from tools/fdj_dump.py
+    import build_fdj
+    if os.path.exists(os.path.join(build_fdj.FDJ, "locale_en.json")):
+        build_fdj.main()
+    elif not os.path.exists(build_fdj.OUT_LUA):
+        open(build_fdj.OUT_LUA, "w", encoding="utf-8", newline="\n").write("WoWBY_FDJ = nil\n")
+    files ="\n".join("data\\" + f for f in DATA_FILES + ["quest_guard.lua", "forever.lua", "quest_sig.lua", "spells_items.lua", "ui.lua", "titles.lua", "books.lua", "questnpc.lua", "fdj.lua", SEEN_FILE])
     files += "\ndata\\ru.lua [AllowLoadTextLocale ruRU]"
     core = "\n".join("core\\" + f for f in CORE_FILES)
     missing = [f for f in CORE_FILES if not os.path.exists(os.path.join(OUT, "core", f))]

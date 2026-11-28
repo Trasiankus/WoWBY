@@ -417,7 +417,14 @@ function tooltip_line_core(t)
         local g = W.ui_val(t)
         if g ~= t then return g end
     end
-    local be = W.ui_be(t)
+    local be
+    if W.on("spells") and W.IE then
+        -- item set pieces under the set name ("  Armor of the Fang", R733) FIRST: the UI format "%s of the %s" (random
+        -- suffixes) had turned it into «Браня:  з Ікол» (owner screenshot 2026-11-27)
+        local sp, nm = t:match("^(%s+)(.+)$")
+        if nm and W.IE[nm] then be = sp .. W.IE[nm] end
+    end
+    be = be or W.ui_be(t)
     if not be and W.on("zones") then                        -- a whole line that is a faction or place ("Darnassus")
         be = (WoWBY_Factions or {})[t] or W.Z[t] or (WoWBY_POI or {})[t]   -- R607: POI (city pin labels) here now
     end

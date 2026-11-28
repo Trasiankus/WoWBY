@@ -32,6 +32,7 @@ DisplaySystemMessageInPrimary
 Enum
 EnumerateFrames
 EventRegistry
+ForeverDungeonJournalDB
 FriendsFrame
 GameFontNormalSmall
 GameMenuFrame
@@ -169,6 +170,7 @@ WoWBY_AuraByName
 WoWBY_AuraDescKey
 WoWBY_Books
 WoWBY_DB
+WoWBY_FDJ
 WoWBY_Factions
 WoWBY_Gossip
 WoWBY_HarvestSeen

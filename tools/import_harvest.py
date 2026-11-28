@@ -33,7 +33,8 @@ def main():
     merged = {}
     for f in files:
         L = lupa.LuaRuntime(unpack_returned_tuples=True)
-        L.execute(open(f, encoding="utf-8").read())
+        # errors="replace": a debug dump once cut a Cyrillic letter in half (2026-11-27) — harvest data must still load
+        L.execute(open(f, encoding="utf-8", errors="replace").read())
         db = L.globals().WoWBY_DB
         h = to_py(db["harvest"]) if db and db["harvest"] else {}
         for loc, kinds in h.items():

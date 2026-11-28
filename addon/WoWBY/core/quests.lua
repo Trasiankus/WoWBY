@@ -803,15 +803,21 @@ local function qm_left(t, cur, titles)
     if W.ours(core) then return nil, cur end
     local label, colon, val = core:match("^(.-)(:%s*)(.*)$")            -- "Instance: Shadowfang Keep", "Next in chain: "
     if label and QM_WORDS[label] then
-        local v = val ~= "" and ((W.zone_be and W.zone_be(val)) or (W.name_be and W.name_be(val))) or val
+        local v = val ~= "" and ((W.zone_be and W.zone_be(val)) or (W.name_be and W.name_be(val, true))) or val
         return pre .. c1 .. QM_WORDS[label] .. colon .. (v or val) .. c2, cur
     end
-    local rep, fac = core:match("^(%+%-?%d+ )(.+)$")                      -- "+100 Undercity"
-    if rep then
-        local b = W.ui_be(fac)
-        return b and b ~= fac and (pre .. c1 .. rep .. b .. c2) or nil, cur
+    if core:find("^[%+%-]%d") then                                       -- "+100 Undercity", "+100 Ironforge / +100 Gnomeregan Exiles"
+        local parts, ok = {}, false
+        for piece in (core .. " / "):gmatch("(.-) / ") do
+            local rep, fac = piece:match("^([%+%-]%d+ )(.+)$")
+            local b = fac and W.ui_be(fac)
+            if b and b ~= fac then parts[#parts + 1] = rep .. b; ok = true else parts[#parts + 1] = piece end
+        end
+        return ok and (pre .. c1 .. table.concat(parts, " / ") .. c2) or nil, cur
     end
-    local nm = W.name_be and W.name_be(core)                              -- quest giver / mob name
+    -- (true = no harvest: Questie lines are wrapped objective fragments / reputation rows, not names — 2026-11-27
+    -- paste had 160 of them)
+    local nm = W.name_be and W.name_be(core, true)                        -- quest giver / mob name
     if nm and nm ~= core then return pre .. c1 .. nm .. c2, cur end
     if cur then                                                           -- a line under a quest: objective / text
         -- Questie wraps a long objective over several lines: the first got the whole Belarusian sentence, the

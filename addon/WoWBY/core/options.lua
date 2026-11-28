@@ -377,7 +377,15 @@ local function dump_tooltip()
             local vs
             if sec(v) then vs = "SECRET(" .. type(v) .. ")"
             elseif type(v) == "table" then vs = "{…}"
-            else vs = tostring(v):gsub("|", "||"):sub(1, 60) end
+            else
+                -- cut at 60 bytes, then drop a half UTF-8 letter (a cut «з» made WoWBY.lua invalid UTF-8, 2026-11-27)
+                vs = tostring(v):gsub("|", "||"):sub(1, 60)
+                local i = #vs
+                while i > 0 and vs:byte(i) >= 128 and vs:byte(i) < 192 do i = i - 1 end
+                local c = i > 0 and vs:byte(i) or 0
+                local need = c >= 240 and 4 or c >= 224 and 3 or c >= 192 and 2 or 1
+                if i > 0 and #vs - i + 1 < need then vs = vs:sub(1, i - 1) end
+            end
             dump.fields = dump.fields or {}
             dump.fields[#dump.fields + 1] = prefix .. ks .. " = " .. vs
             if type(v) == "table" and not sec(v) then fields(v, prefix .. ks .. ".", depth + 1) end

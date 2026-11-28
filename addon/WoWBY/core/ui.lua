@@ -396,6 +396,9 @@ end
 -- whole text is unknown, each split at a "\n\n" is tried — the left part known, the right part known (it may split again)
 local KEY_WORDS = { Tab = "Tab", Space = "Прабел", Spacebar = "Прабел", Enter = "Enter", Escape = "Escape",
     Backspace = "Backspace", Delete = "Delete", Insert = "Insert", Home = "Home", End = "End" }
+-- talent window tabs Primary / Secondary: plural = «таленты» (owner 2026-10-09, R277; were the singular
+-- «спецыялізацыя» forms). Used by hook_tabs and by the icon-label branch of W.ui_be (the tab label + ✓ / 🔒 icon)
+local TAB_WORDS = { Primary = "Асноўныя", Secondary = "Дадатковыя" }
 function W.ui_be(t, depth)
     -- R932: "Level 7 Undead (Player)" — the word is the player's RACE (Навец / Наўка), not the creature type «Наўе»
     local prl = W.player_race_line
@@ -413,6 +416,12 @@ function W.ui_be(t, depth)
     if base and (key:find("^[%u%d][%u%d%-]*$") or KEY_WORDS[key]) then
         local b = ui_be_one(base)
         if b then return b .. " (" .. (KEY_WORDS[key] or key) .. ")" end
+    end
+    -- a label with a trailing icon (talent tabs "Primary |A:Talents-Checkmark-c60:15:20|a", 2026-11-27): label only
+    if p and #p < 200 and (p:byte(-1) == 97 or p:byte(-1) == 116) then
+        local lb, ic = p:match("^(.-)(%s*|[AT][^|]*|[at])$")
+        local b = lb and lb ~= "" and (TAB_WORDS[lb] or W.ui_be(lb, depth + 1))
+        if b then return b .. ic end
     end
     if not (p and p:find("\n\n", 1, true)) then return nil end
     local pos = 1
@@ -652,8 +661,7 @@ function W.panel_seen_wipe() wipe(panel_seen) end
 -- (GameMenuFrame is not here: own hook-free pass, hook_game_menu — R29)
 -- tab-system tabs (talent window Primary / Secondary, R225): the tab keeps its EN in self.tabText and UpdateTabText
 -- re-applies it on every update → post-hook Init / UpdateTabText (mixin methods: the talent window loads after WoWBY)
--- plural = «таленты» (owner 2026-10-09, R277; were the singular «спецыялізацыя» forms)
-local TAB_WORDS = { Primary = "Асноўныя", Secondary = "Дадатковыя" }
+-- (TAB_WORDS is defined above W.ui_be: the icon-label branch uses it too)
 -- a disabled tab's red reason (TALENT_SPEC_LOCKED "Locked") in the tab's own tooltip; elsewhere "Locked" stays
 -- «Заблакаваная» (lockboxes); the tab state is the neuter «Заблакавана» (owner 2026-10-09, R294: like «Магчымасць»)
 local TAB_REASON = { Locked = "Заблакавана" }
@@ -668,6 +676,9 @@ function W.hook_tabs()
         local en = plain(self.tabText)
         local be = en and (TAB_WORDS[en] or W.ui_be(en))
         if not (be and be ~= en and self.Text) then return end
+        -- talent tabs add an icon after the label (active ✓ / locked 🔒, ClassTalentsFrameTabMixin:GetTabText)
+        local full = self.GetTabText and plain(self:GetTabText())
+        if full and full ~= en and full:sub(1, #en) == en then be = be .. full:sub(#en + 1) end
         if self.IsForceDisabled and self:IsForceDisabled() then be = DISABLED_FONT_COLOR:WrapTextInColorCode(be) end
         W.set_font(self.Text); W.swap(self.Text, be)
         if self.UpdateTabWidth then pcall(self.UpdateTabWidth, self) end
