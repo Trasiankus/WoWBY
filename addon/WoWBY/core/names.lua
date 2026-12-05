@@ -32,6 +32,13 @@ function W.pet_title_be(t)
 end
 function W.name_be_unit(en, unit, guid)
     local u = type(unit) == "string" and unit or nil
+    -- 2026-12-05: a tooltip with a GUID but no unit skipped the pet checks (tester's hunter pets "Piesek", "Fromz"
+    -- arrived with an id): find the unit for that GUID
+    if not u and UnitTokenFromGUID then
+        local g0 = W.sid_ok(guid)
+        local ok, t = pcall(UnitTokenFromGUID, g0)
+        if g0 and ok and type(t) == "string" then u = t end
+    end
     if u and UnitIsPlayer(u) then return nil end              -- players keep their own names, never harvested
     if u and UnitPlayerControlled(u) then return nil end      -- pets keep their names (R214)
     -- the NPC id goes with a harvested name (all locales since 2026-11-28): the import keeps a tester's name with an

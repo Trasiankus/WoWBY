@@ -10,6 +10,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from import_harvest import ROOT, merge, to_py  # noqa: E402
 
 INBOX = os.path.join(ROOT, "data", "harvest_inbox")
+BROKEN_N = re.compile(r"\$N[a-z]|[A-Za-z]\$N")
 KINDS = {"quests", "names", "objects", "zones", "gossip", "objectives", "books", "items"}
 
 
@@ -67,6 +68,9 @@ def main():
                     continue
                 d = m.setdefault(kind, {})
                 for k, v in items.items():
+                    # 2026.11.28.3 put $N for a player name INSIDE words ("The" → "$Nse plains"): drop such lines
+                    if kind == "gossip" and BROKEN_N.search(str(k)):
+                        print("   dropped (broken $N):", str(k)[:60]); continue
                     if kind == "quests" and isinstance(v, dict):
                         d.setdefault(str(k), {}).update({str(f): x for f, x in v.items() if isinstance(x, str)})
                     else:

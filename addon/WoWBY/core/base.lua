@@ -575,8 +575,9 @@ function W.harvest(kind, key, val)
     -- as a chat sender this session becomes $N too, so no player's name is collected inside a line
     if kind == "gossip" and next(W.seen_players) and not hv()[kind][key] then
         for pn in pairs(W.seen_players) do
-            if #pn > 2 and key:find(pn, 1, true) then
-                key = key:gsub(pn:gsub("%p", "%%%0"), "$N")
+            if #pn > 3 and key:find(pn, 1, true) then
+                -- whole words only (2026-12-05: players "The" / "Black" / "May" gave "$Nse plains", "$Nsmithing", "$Nbe")
+                key = key:gsub("%f[%w]" .. pn:gsub("%p", "%%%0") .. "%f[%W]", "$N")
             end
         end
     end

@@ -435,7 +435,9 @@ def main():
             # 2026-11-28: a name harvested WITH an NPC id (WoWBY 2026.11.28.3+: Creature / Vehicle GUID, all locales)
             # is an NPC even if this PC's cache never saw it — testers' pastes; players have no NPC id
             hid = h_en.get(kind, {}).get(en)
-            has_id = isinstance(hid, (int, float)) and hid > 0 or (isinstance(hid, str) and hid.isdigit())
+            has_id = isinstance(hid, (int, float)) and not isinstance(hid, bool) and hid > 0 or (isinstance(hid, str) and hid.isdigit())
+            if re.search(r"[|<[]", en):                     # UI markup ("Badlands|cff7f7f7f (35-45)|r", "<Click …>")
+                continue
             if kind == "names" and ((en not in seen_names and not has_id) or re.search("[Ѐ-ӿ]", en)):
                 continue
             if en not in known and pre + en not in strings:

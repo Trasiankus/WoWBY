@@ -1540,6 +1540,28 @@ def _pakrou(m):
 
 
 TERM_FIXES_RE += [(r"(?<![" + _L + r"])[Пп](?:акроў|акрова|акрову|акровамі|акровам)(?![" + _L + r"])", _pakrou)]
+# Saber cats = one-word compounds (owner 2026-11-29, like ClassicUA «ночезуб / кригозуб»): Nightsaber «начназуб»,
+# Frostsaber «марозназуб» (owner), Wintersaber «зімазуб», Dawnsaber «світанказуб», Mistsaber «туманазуб», Stormsaber
+# «штармазуб», Dreamsaber «сназуб»; a plain "saber" (Ghost / Corrupted / Warden / Golden) stays «шаблязуб». The adjective +
+# «шаблязуб» pair becomes the compound with the noun's ending; a capital on the adjective stays.
+_SABER = {"начн": "начназуб", "марозн": "марозназуб", "зімов": "зімазуб", "світанкав": "світанказуб",
+          "світальн": "світанказуб", "досвіткав": "світанказуб", "туманн": "туманазуб", "штармав": "штармазуб"}
+
+
+def _saber(m):
+    stem, noun_end = m.group(1), m.group(3) or ""
+    new = _SABER[stem.lower()] + noun_end
+    return (new[0].upper() + new[1:]) if stem[0].isupper() else new
+
+
+TERM_FIXES_RE += [
+    (r"(?<![" + _L + r"])((?:[Нн]ачн|[Мм]арозн|[Зз]імов|[Сс]вітанкав|[Сс]вітальн|[Дд]освіткав|[Тт]уманн|[Шш]тармав))"
+     r"(ы|ага|ога|аму|ому|ым|ыя|ых|ымі|ае|ое|ая|ай|ой|ую)\s+[Шш]аблязуб(а|у|ам|ы|аў|амі|ах|е|ам)?(?![" + _L + r"])", _saber),
+    (r"(?<![" + _L + r"])([Мм])арознасаблезуб", r"\1арозназуб"),
+    (r"(?<![" + _L + r"])([Дд])освіткав(ы|ага) саблезуб(а)?(?![" + _L + r"])",
+     lambda m: ("С" if m.group(1) == "Д" else "с") + "вітанказуб" + (m.group(3) or "")),
+    (r"(?<![" + _L + r"])Шаблязуб Сну(?![" + _L + r"])", "Сназуб"),
+]
 # Tarren Mill = «Млын Тарэн» (owner 2026-11-27; was «Тарэн Міл» / «Тарэн Мілз», partly indeclinable). Млын declines:
 # motion "у/ў" (go / send there) -> accusative «у Млын Тарэн»; any other bare "у/ў" (someone / something IN it) ->
 # locative «у Млыне Тарэн»; -а forms + bare after з/ад/да/каля/для… -> genitive «Млына Тарэн»; -е -> «Млыне Тарэн»;

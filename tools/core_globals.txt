@@ -166,6 +166,7 @@ UnitRace
 UnitSelectionColor
 UnitSex
 UnitThreatSituation
+UnitTokenFromGUID
 UpdateAddOnCPUUsage
 WoWBY_AuraByName
 WoWBY_AuraDescKey

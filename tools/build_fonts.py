@@ -68,6 +68,26 @@ def add_breve_glyph(font, base, with_breve, plain, new_name, cp):
             t.cmap[cp] = new_name
 
 
+def add_middle_dot(font):
+    """· (U+00B7) = the font's period raised to half the x-height (FRIZQT___CYR lacks it; other addons'
+    "3280 XP/h · 1h to level" lines drew boxes, 2026-12-05)."""
+    cmap = font.getBestCmap()
+    gp = cmap[0x2E]
+    pb = bounds(font, contours(font, gp)); xb = bounds(font, contours(font, cmap[0x78]))
+    dy = (xb[1] + xb[3]) / 2.0 - (pb[1] + pb[3]) / 2.0
+    pen = TTGlyphPen(font.getGlyphSet())
+    tp = TransformPen(pen, (1, 0, 0, 1, 0, dy))
+    for c in contours(font, gp):
+        for op, args in c: getattr(tp, op)(*args)
+    font["glyf"]["periodcentered"] = pen.glyph()
+    font["hmtx"].metrics["periodcentered"] = font["hmtx"].metrics[gp]
+    if "periodcentered" not in font.getGlyphOrder():
+        font.setGlyphOrder(font.getGlyphOrder() + ["periodcentered"])
+    for t in font["cmap"].tables:
+        if t.isUnicode():
+            t.cmap[0xB7] = "periodcentered"
+
+
 def main():
     os.makedirs(OUT, exist_ok=True)
     for src, dst in JOBS:
@@ -80,6 +100,8 @@ def main():
         if 0x45E not in cmap:
             add_breve_glyph(f, 0x443, 0x439, 0x438, "uni045E", 0x45E)   # ў = у + breve(й over и)
             add_breve_glyph(f, 0x423, 0x419, 0x418, "uni040E", 0x40E)   # Ў = У + breve(Й over И)
+        if 0xB7 not in f.getBestCmap():
+            add_middle_dot(f)
         if "maxp" in f: f["maxp"].numGlyphs = len(f.getGlyphOrder())
         # rename so it never collides with the client's own font
         for rec in f["name"].names:
