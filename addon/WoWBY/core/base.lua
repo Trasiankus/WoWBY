@@ -157,10 +157,35 @@ do
         return ok2 and anchor == "ANCHOR_NONE"
     end
     W.TIP.scanner = scanner
+    -- 2026-12-06 (owner Lua error "BuffFrame.lua:1338 compare 'expirationTime' (secret …) tainted by WoWBY", count 2110):
+    -- the player buff bar refreshes the hovered buff's GameTooltip INSIDE its own UNIT_AURA update; Blizzard's tooltip
+    -- code then read the lines our pre-call wrote into the data → the rest of that update loop ran tainted and stored
+    -- tainted buttonInfo / auraType on every buff button → in combat each timer tick hit a secret expirationTime.
+    -- Tooltips owned by a BuffFrame / DebuffFrame button: the data is left alone; the post pass swaps the DRAWN lines.
+    local aura_owner_cache = setmetatable({}, { __mode = "k" })
+    local function buff_owner(tt)
+        local ok, o = pcall(function() return tt and tt.GetOwner and tt:GetOwner() end)
+        if not (ok and o) then return false end
+        local c = aura_owner_cache[o]
+        if c ~= nil then return c end
+        c = false
+        local f, bf, df = o, _G.BuffFrame, _G.DebuffFrame
+        for _ = 1, 4 do
+            if not f then break end
+            if (bf and f == bf) or (df and f == df) then c = true; break end
+            local okp, p = pcall(f.GetParent, f)
+            f = okp and p or nil
+        end
+        aura_owner_cache[o] = c
+        return c
+    end
+    W.TIP.buff_owner = buff_owner
     function W.TIP.pre(kind, fn)
         if not (TDP and TDP.AddTooltipPreCall and kind) then return end
         TDP.AddTooltipPreCall(kind, W.timed("tip pre " .. tostring(kind), function(tt, data)
             if scanner(tt) then return end
+            -- buff bar tooltip: treated like a secret aura card (tooltips tr_secret_aura swaps the drawn lines next frame)
+            if buff_owner(tt) then secret[tt] = true; return end
             local bad = data_unsafe(data)
             if tt then secret[tt] = bad or nil end
             if bad then return end
@@ -199,7 +224,7 @@ do
         if not (TDP and TDP.AddLinePreCall and kind) then return end
         line_fns[#line_fns + 1] = fn
         TDP.AddLinePreCall(kind, W.timed("tip line " .. tostring(kind), function(tt, ld)
-            if scanner(tt) then return end
+            if scanner(tt) or buff_owner(tt) then return end
             if (tt and secret[tt]) or data_unsafe({ lines = { ld } }) then return end
             if tt and (W.TIP.dual[tt] or W.TIP.plain[tt]) then return end   -- bilingual: English card as is
             if W.egs_skip and W.egs_skip(plain(ld.leftText)) then return end -- EasyGreenStats shortens it first

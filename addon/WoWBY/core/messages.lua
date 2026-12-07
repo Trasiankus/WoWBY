@@ -1103,7 +1103,9 @@ local function buff_tick()
                     d:SetAlpha(0)
                 else
                     if l then l:Hide() end
-                    if l or d:GetAlpha() == 0 then d:SetAlpha(1) end
+                    -- the timer's alpha can be secret (taint.log 2026-12-06: "compare a secret value … messages.lua") → no compare
+                    local a = not l and d:GetAlpha()
+                    if l or (a and not (issecretvalue and issecretvalue(a)) and a == 0) then d:SetAlpha(1) end
                 end
             end
         end
