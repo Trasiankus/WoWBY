@@ -733,6 +733,16 @@ local PANELS = { "SettingsPanel", "CharacterFrame", "FriendsFrame", "MerchantFra
                  -- R988 (owner screenshots 2026-11-13): Forever's transmog window (Blizzard_Transmog, load-on-demand) —
                  -- "Hide Ignored Slots", "Save Outfit", slot headers… were in the dictionary, the frame was never walked
                  "TransmogFrame",
+                 -- owner screenshot 2026-12-07: controller radial menu (Blizzard_Gamepad) — "Main Menu", "Quest & Maps",
+                 -- "Sit / Stand"… (RADIAL_LABEL_*). The "WoWBY blocked" popup of that day was labels.lua apply_standings
+                 -- (R1040), not these frames. NOT GamepadHudMode (secure action bars)
+                 "GamepadRadial", "GamepadPersistentInputLegend",
+                 -- review/ui_coverage.py (2026-12-07): Blizzard windows Forever loads, strings translated, never walked.
+                 -- NOT the ready / invite dialogs (PVPReadyDialog, LFGInvitePopup: their buttons run protected joins —
+                 -- the AddonList Reload lesson) nor OverrideActionBar / gamepad action bars (secure buttons)
+                 "PetStableFrame", "PVPMatchScoreboard", "PVPMatchResults", "RaidFrame", "AddFriendFrame",
+                 "QuickKeybindFrame", "ClickBindingFrame", "ColorPickerFrame", "BattlefieldMapFrame", "QueueStatusFrame",
+                 "SplashFrame", "PlayerChoiceFrame", "GuildRenameFrame", "ProfessionsCustomerOrdersFrame",
                  -- (NOT CommunitiesAddDialog: a FORBIDDEN frame — HookScript / IsShown raised errors, R243)
                  }
 function W.resolve(path)

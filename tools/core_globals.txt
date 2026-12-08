@@ -9,6 +9,7 @@ C_Calendar
 C_ChatBubbles
 C_ChatInfo
 C_Container
+C_GamePad
 C_GossipInfo
 C_Item
 C_NamePlate
@@ -67,12 +68,14 @@ GetQuestID
 GetQuestLogLeaderBoard
 GetQuestLogQuestText
 GetRealmName
+GetSubZoneText
 GetText
 GetTime
 GetTitleText
 GetTradePlayerItemInfo
 GetTradeTargetItemInfo
 GetUnitName
+GetZoneText
 HOUR_ONELETTER_ABBR
 HelpTip
 HelpTipTemplateMixin

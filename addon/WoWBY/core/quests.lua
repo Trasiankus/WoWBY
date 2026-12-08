@@ -549,7 +549,26 @@ end
 local function log_list_post()
     if not (W.is_be() and QuestScrollFrame and QuestScrollFrame.titleFramePool) then return end
     local grew = false
+    -- objective lines first (R1042, 2026-12-08 overlap in the map's quest list): a line our SetText hook did not hold
+    -- yet was measured by Blizzard in English; the swap below makes it taller (a completion text is a whole
+    -- paragraph) → that line and its quest row grow by the difference, like the title swap below.
+    local obj_grow = {}
+    local new_hooks = false
+    if QuestScrollFrame.objectiveFramePool then
+        for ob in QuestScrollFrame.objectiveFramePool:EnumerateActive() do
+            if log_obj_hook(ob) then new_hooks = true end
+            local before = ob.Text and ob.Text:GetStringHeight() or 0
+            tr_obj_fs(ob.Text, ob.questID)
+            local after = ob.Text and ob.Text:GetStringHeight() or 0
+            if ob.questID and after - before > 1 then
+                ob:SetHeight(after)
+                obj_grow[ob.questID] = (obj_grow[ob.questID] or 0) + (after - before)
+            end
+        end
+    end
     for button in QuestScrollFrame.titleFramePool:EnumerateActive() do
+        local g = button.questID and obj_grow[button.questID]
+        if g then button:SetHeight(button:GetHeight() + g); grew = true end
         local tag = button.TagText and button.TagText:IsShown() and W.quest_tag_be(plain(button.TagText:GetText()))
         if tag then W.swap(button.TagText, tag) end
         if button.questID and button.Text and W.be_title(button.questID) then
@@ -566,13 +585,6 @@ local function log_list_post()
             local t = hb.GetText and plain(hb:GetText())
             local be = t and t ~= "" and (W.Z[t] or W.ui_be(t))
             if be and be ~= t then W.swap(hb, be) end
-        end
-    end
-    local new_hooks = false
-    if QuestScrollFrame.objectiveFramePool then
-        for ob in QuestScrollFrame.objectiveFramePool:EnumerateActive() do
-            if log_obj_hook(ob) then new_hooks = true end
-            tr_obj_fs(ob.Text, ob.questID)
         end
     end
     if grew and not InCombatLockdown() and QuestScrollFrame.Contents and QuestScrollFrame.Contents.Layout then
@@ -898,6 +910,9 @@ end
 local function strip_colour(s)
     local pre, core, post = s:match("^(|c%x%x%x%x%x%x%x%x)(.-)(|r)$")
     if pre then return pre, core, post end
+    -- Questie 12.18 objectives: QuestieLib:GetRGBForObjective(..) .. Description = colour code with no closing |r
+    pre, core = s:match("^(|c%x%x%x%x%x%x%x%x)(.*)$")
+    if pre then return pre, core, "" end
     return "", s, ""
 end
 function W.hook_questie()
@@ -933,10 +948,15 @@ function W.hook_questie()
         return orig_o(o, ...)
     end
     -- header label: "Questie Tracker: 10/40" / "Questie Tracker +"
+    -- (Questie 12.18 creates the header frame later, in TrackerHeaderFrame.Initialize → hook the label once it exists;
+    -- Update sets the text and measures the width right after, so the SetText hook keeps the width right.)
     local okh, TH = pcall(QuestieLoader.ImportModule, QuestieLoader, "TrackerHeaderFrame")
-    local hf = okh and type(TH) == "table" and TH.headerFrame
-    local lbl = hf and hf.trackedQuests and hf.trackedQuests.label
-    if lbl and lbl.SetText then
+    local hooked_lbl
+    local function hook_label()
+        local hf = okh and type(TH) == "table" and TH.headerFrame
+        local lbl = hf and hf.trackedQuests and hf.trackedQuests.label
+        if not (lbl and lbl.SetText) or hooked_lbl == lbl then return end
+        hooked_lbl = lbl
         local busy
         hooksecurefunc(lbl, "SetText", function(self, t)
             t = plain(t)
@@ -945,8 +965,92 @@ function W.hook_questie()
             if rest then busy = true; W.swap(self, "Трэкер Questie" .. rest); busy = false end
         end)
     end
+    hook_label()
+    if okh and type(TH) == "table" and type(TH.Initialize) == "function" then
+        hooksecurefunc(TH, "Initialize", hook_label)
+    end
     W.hook_questie_map()
     -- redraw once so the tracker built before this hook gets Belarusian too
     local okq, QT = pcall(QuestieLoader.ImportModule, QuestieLoader, "QuestieTracker")
     if okq and type(QT) == "table" and QT.Update then C_Timer.After(1, function() pcall(QT.Update, QT) end) end
+end
+
+-- EllesmereUI's own quest tracker (owner 2026-12-08: "Quests / Elwynn Forest / [10] Report to Gryan…" English).
+-- EllesmereUIQuestTracker_Custom.lua (a plain addon, frame EUI_CustomQuestTracker) draws every row through a local
+-- AcquireLine(kind, id, text…): row Button l {kind = "zone"|"quest"|"obj"|…, id = zone name / quest id, text = FS},
+-- l.text:SetText(text) and RIGHT AFTER that l.text:GetStringHeight() sizes the row. So each row's FontString gets a
+-- SetText post-hook that swaps in the Belarusian at once (the row is measured with it). Rows are pooled and only
+-- grow: a 1 s ticker hooks new ones, clears their lastText cache and asks EQT.RefreshCustom() for a re-render.
+-- Other FontStrings in the frame (header "Quests") go through ui_be.
+local eui_hooked = setmetatable({}, { __mode = "k" })
+local eui_busy = false
+local function eui_row_be(l, t)
+    local kind, id = l.kind, l.id
+    if kind == "zone" then
+        return W.on("zones") and (W.zone_be and W.zone_be(t) or W.Z[t]) or nil
+    elseif kind == "quest" and type(id) == "number" and W.on("quests") then
+        local be = W.be_title(id)
+        local en = C_QuestLog.GetTitleForQuestID and C_QuestLog.GetTitleForQuestID(id)
+        if not (be and en and en ~= "") then return nil end
+        local s, e = t:find(en, 1, true)
+        if not s then return nil end
+        local tail = t:sub(e + 1)
+        local tag = tail:match("^ (%(.+%))$")
+        local tag_be = tag and W.quest_tag_be(tag)
+        return t:sub(1, s - 1) .. be .. (tag_be and (" " .. tag_be) or tail)
+    elseif kind == "obj" and W.on("quests") then
+        local dash, rest = t:match("^(%- )(.+)$")
+        local be = W.obj_line_be(rest or t, type(id) == "number" and id or nil)
+        return be and ((dash or "") .. be) or nil
+    end
+end
+local function eui_fs_hook(fs, row)
+    if eui_hooked[fs] then return false end
+    eui_hooked[fs] = true
+    hooksecurefunc(fs, "SetText", function(self, t)
+        if eui_busy or not W.is_be() then return end
+        t = plain(t)
+        if not t or t == "" then return end
+        local be
+        local ok, r
+        if row then ok, r = pcall(eui_row_be, row, t) else ok, r = pcall(W.ui_be, t) end
+        be = ok and r or nil
+        if be and be ~= t then eui_busy = true; pcall(W.swap, self, be); eui_busy = false end
+    end)
+    return true
+end
+local function eui_scan(f, depth, new)
+    if depth > 5 or not f or (f.IsForbidden and f:IsForbidden()) then return new end
+    local is_row = type(f.kind) == "string" and f.text and f.text.SetText
+    if is_row then
+        if eui_fs_hook(f.text, f) then f.lastText = nil; new = true end
+    end
+    if f.GetRegions then
+        for _, r in ipairs({ f:GetRegions() }) do
+            if r.GetObjectType and r:GetObjectType() == "FontString" and not (is_row and r == f.text) then
+                if eui_fs_hook(r, nil) then
+                    local cur = plain(r:GetText())
+                    if cur and cur ~= "" then r:SetText(cur) end    -- through the hook now
+                end
+            end
+        end
+    end
+    if f.GetChildren then
+        for _, c in ipairs({ f:GetChildren() }) do new = eui_scan(c, depth + 1, new) end
+    end
+    return new
+end
+function W.hook_eui_tracker()
+    if W.eui_tracker_ticker then return end
+    W.eui_tracker_ticker = C_Timer.NewTicker(1, function()
+        local f = _G.EUI_CustomQuestTracker
+        if not (f and f:IsShown() and W.is_be()) or InCombatLockdown() then return end
+        local ok, new = pcall(eui_scan, f, 0, false)
+        if ok and new then
+            local E = _G.EllesmereUI
+            local ns = type(E) == "table" and E._ModuleNS and E._ModuleNS.EllesmereUIQuestTracker
+            local eqt = ns and ns.EQT
+            if eqt and type(eqt.RefreshCustom) == "function" then pcall(eqt.RefreshCustom) end
+        end
+    end)
 end

@@ -26,7 +26,11 @@ f:SetScript("OnEvent", function(_, event, arg1)
         W.scan_quest_log()
     elseif event == "ADDON_LOADED" and arg1 == "WoWBY" then
         W.patch_fonts()
+        W.safe("patch_lsm")
+        W.safe("patch_ellesmere")
     elseif event == "ADDON_LOADED" then
+        W.safe("patch_lsm")                              -- LibSharedMedia may first arrive with a later addon
+        W.safe("patch_ellesmere")                        -- any load order: EllesmereUI's own locale pass may run after ours
         W.hook_panels()                                  -- load-on-demand Blizzard panels (spellbook, …)
         W.safe("hook_tutorial_pointers")                 -- tutorial hint boxes (load-on-demand tutorial addons, R689)
         W.safe("hook_damage_meter")                      -- damage meter window titles (Blizzard_DamageMeter, R702)
@@ -44,11 +48,15 @@ f:SetScript("OnEvent", function(_, event, arg1)
     elseif event == "PLAYER_LOGIN" then
         -- each step on its own: one failing step (Lua errors are hidden by default) must not skip the rest —
         -- the chat filter (hook_messages) came last and silently never registered (R5, 2026-09-29)
-        W.hook_messages()
-        for _, step in ipairs({ "apply_labels", "apply_standings", "patch_fonts", "create_minimap_button", "hook_panels",
+        -- R1040 bisect (debug, /wowby skip a-b): login steps a..b are not run (0 = hook_messages); WoWBY_DB.skip
+        local sk = WoWBY_DB and WoWBY_DB.skip
+        local function skipped(i) return sk and sk[1] and i >= sk[1] and i <= sk[2] end
+        if sk then print("|cff7799ffWoWBY:|r skip test — login steps " .. sk[1] .. "–" .. sk[2] .. " OFF (/wowby skip off)") end
+        if not skipped(0) then W.hook_messages() end
+        for i, step in ipairs({ "apply_labels", "apply_standings", "patch_fonts", "create_minimap_button", "hook_panels",
                                "hook_tooltips", "hook_tracker", "hook_bags", "hook_dialogueui", "hook_spellbook",
-                               "hook_trainer", "hook_toasts", "hook_castbar", "hook_mail", "hook_loot", "hook_mirror", "hook_merchant", "hook_skills", "hook_auction", "hook_zones", "hook_popups", "hook_shard", "hook_books", "hook_chat_header", "apply_chat_words", "unit_static_labels", "hook_calendar", "hook_bubbles", "hook_subtitles", "hook_buff_times", "hook_helptips", "hook_tutorial_pointers", "hook_damage_meter", "harvest_default", "nameonly_default", "prune_harvest", "hook_tabs", "hook_recipe_toast", "hook_loot_toast", "apply_search_boxes", "apply_chat_tabs", "hook_achievement_toast", "hook_cinematic", "hook_deathrecap", "hook_bag_search", "hook_recipe_tracker", "hook_npc_titles", "hook_egs", "hook_questie", "hook_fdj", "register_options", "register_emote_cmds", "ru_report" }) do
-            W.safe(step)
+                               "hook_trainer", "hook_toasts", "hook_castbar", "hook_mail", "hook_loot", "hook_mirror", "hook_merchant", "hook_skills", "hook_auction", "hook_zones", "hook_popups", "hook_shard", "hook_books", "hook_chat_header", "apply_chat_words", "unit_static_labels", "hook_calendar", "hook_bubbles", "hook_subtitles", "hook_buff_times", "hook_helptips", "hook_tutorial_pointers", "hook_damage_meter", "harvest_default", "nameonly_default", "prune_harvest", "hook_tabs", "hook_recipe_toast", "hook_loot_toast", "apply_search_boxes", "apply_chat_tabs", "hook_achievement_toast", "hook_cinematic", "hook_deathrecap", "hook_bag_search", "hook_recipe_tracker", "hook_npc_titles", "hook_egs", "hook_questie", "hook_eui_tracker", "hook_eui_minimap", "hook_fdj", "register_options", "register_emote_cmds", "ru_report" }) do
+            if not skipped(i) then W.safe(step) end
         end
         WoWBY_DB.np_players, WoWBY_DB.np_shadow = nil, nil   -- options removed (R224): defaults = labels on, no shadow
         C_Timer.After(1, W.tr_tracker_headers)

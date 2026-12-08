@@ -58,11 +58,15 @@ local STANDING_KEYS = {}
 for i = 1, 8 do STANDING_KEYS[#STANDING_KEYS + 1] = "FACTION_STANDING_LABEL" .. i
                 STANDING_KEYS[#STANDING_KEYS + 1] = "FACTION_STANDING_LABEL" .. i .. "_FEMALE" end
 local standing_orig = {}
+-- R1040 (owner, controller, 2026-12-07; found by /wowby skip bisect): writing the FACTION_STANDING_LABEL* globals made
+-- every Blizzard read of them tainted — item tooltips with a reputation requirement ("Requires … - Honored", the vendor
+-- in Western Plaguelands) → the vendor tooltip / footer / controller binding stack ran tainted → "WoWBY blocked"
+-- SetPreferredGamepadInteractTarget. Global reads are not in taint.log. The globals stay English now; the words are
+-- swapped where shown (panel walk / tooltip lines / ui_be know them via W.UI). Only puts back the EN of older sessions.
 function W.apply_standings()
     for _, k in ipairs(STANDING_KEYS) do
-        if standing_orig[k] == nil then standing_orig[k] = _G[k] or false end
         local en = standing_orig[k]
-        if en then _G[k] = (W.on("ui") and W.UI[en]) or en end
+        if en and _G[k] ~= en then _G[k] = en end
     end
 end
 

@@ -128,3 +128,44 @@ end
 
 scan_now = W.timed("quest log scan", scan_now)   -- R1015 profiler
 W.hook_zones()
+
+-- EllesmereUI minimap zone label (owner 2026-12-08: "Darnassus" English): EUI_Minimap_Apply makes an addon frame on
+-- Minimap holding one FontString; UpdateLocation SetTexts GetZoneText()/GetSubZoneText() into it and sizes the
+-- backdrop from GetStringWidth right after → a SetText post-hook on that FontString (our own hook on an addon
+-- object; nothing is written on Minimap). Found by its text = the current zone / subzone; checked every 5 s.
+local eui_zone_fs
+local function eui_zone_find()
+    if eui_zone_fs or not (_G.EllesmereUI and Minimap and Minimap.GetChildren) then return end
+    local zone, sub = plain(GetZoneText()), plain(GetSubZoneText())
+    for _, c in ipairs({ Minimap:GetChildren() }) do
+        if c.GetRegions and not (c.IsForbidden and c:IsForbidden()) then
+            for _, r in ipairs({ c:GetRegions() }) do
+                if r.GetObjectType and r:GetObjectType() == "FontString" then
+                    local t = plain(r:GetText())
+                    if t and t ~= "" and (t == zone or t == sub) and W.Z[t] then
+                        eui_zone_fs = r
+                        local busy
+                        hooksecurefunc(r, "SetText", function(self, v)
+                            if busy or not W.is_be() then return end
+                            local be = W.zone_be(v)
+                            if be then busy = true; pcall(W.swap, self, be); busy = false end
+                        end)
+                        r:SetText(t)                              -- once through the hook
+                        local bg = r:GetParent()
+                        local w = r:GetStringWidth()
+                        if bg and bg.SetSize and w and w > 0 then bg:SetSize(w + 20, 18) end
+                        return
+                    end
+                end
+            end
+        end
+    end
+end
+function W.hook_eui_minimap()
+    if W.eui_zone_ticker then return end
+    W.eui_zone_ticker = C_Timer.NewTicker(5, function()
+        if eui_zone_fs then W.eui_zone_ticker:Cancel(); return end
+        if not InCombatLockdown() then pcall(eui_zone_find) end
+    end)
+    pcall(eui_zone_find)
+end

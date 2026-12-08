@@ -319,6 +319,34 @@ local function aura_report()                          -- R59: the aura-button to
         end
     end
     if not any then DEFAULT_CHAT_FRAME:AddMessage("|cff8080ffWoWBY aura:|r no aura tooltip shown") end
+    -- R1043 (EllesmereUI target buffs: neither tooltip above): every shown GameTooltip-type frame + the hovered frame
+    local f = EnumerateFrames and EnumerateFrames()
+    local n = 0
+    while f and n < 20000 do
+        n = n + 1
+        local ok, ty, shown = pcall(function() return f:GetObjectType(), f:IsShown() end)
+        if ok and ty == "GameTooltip" and shown and f ~= GameTooltip then
+            local okn, name = pcall(f.GetName, f)
+            local okf, forb = pcall(function() return f.IsForbidden and f:IsForbidden() end)
+            DEFAULT_CHAT_FRAME:AddMessage(("|cff8080ffWoWBY tip:|r %s forbidden=%s"):format(okn and tostring(name) or "?",
+                okf and tostring(forb) or "ERR"))
+            if W.aura_lines then
+                local L = W.aura_lines(f)
+                DEFAULT_CHAT_FRAME:AddMessage("    read via: " .. tostring(L.via) .. "  1: " .. tostring(L.Left[1]) .. "  2: " .. tostring(L.Left[2]))
+            end
+        end
+        f = EnumerateFrames(f)
+    end
+    local foci = GetMouseFoci and GetMouseFoci() or {}
+    local m = foci[1]
+    if m then
+        local ok, s = pcall(function()
+            local p = m.GetParent and m:GetParent()
+            return ("hover: %s (%s) parent %s aiid=%s"):format(tostring(m:GetName()), tostring(m:GetObjectType()),
+                tostring(p and p.GetName and p:GetName()), tostring(m.auraInstanceID))
+        end)
+        DEFAULT_CHAT_FRAME:AddMessage("|cff8080ffWoWBY|r " .. (ok and s or "hover: unreadable"))
+    end
     return any
 end
 local function dump_tooltip()
@@ -423,6 +451,14 @@ end
 SlashCmdList["WOWBY"] = function(msg)
     msg = W.strtrim((msg or ""):lower())
     if msg == "demo" or msg == "demo off" then demo_harvest(msg == "demo"); return end
+    -- R1040 bisect (debug): /wowby skip 1-26 → login steps 1..26 are not run after the next /reload; /wowby skip off
+    local a, b = msg:match("^skip%s+(%d+)%s*%-%s*(%d+)$")
+    if a then
+        WoWBY_DB.skip = { tonumber(a), tonumber(b) }
+        print("|cff7799ffWoWBY:|r login steps " .. a .. "–" .. b .. " will be OFF — /reload now")
+        return
+    end
+    if msg == "skip off" then WoWBY_DB.skip = nil; print("|cff7799ffWoWBY:|r skip test off — /reload"); return end
     -- R1015: /wowby prof = start timing WoWBY's entry points (tooltips, chat filters, centre messages, tracker,
     -- nameplates); /wowby prof again = stop and print the top 12 by total time (+ calls, worst single call), also saved
     -- to WoWBY_DB.prof for a harvest-style paste
@@ -569,6 +605,17 @@ SlashCmdList["WOWBY"] = function(msg)
             print(("   shown=%s vis=%s alpha=%.2f w=%.0f h=%.0f strW=%.0f rgba=%.1f,%.1f,%.1f,%.1f"):format(tostring(fs:IsShown()),
                   tostring(fs:IsVisible()), fs:GetAlpha() or -1, fs:GetWidth() or -1, fs:GetHeight() or -1,
                   fs:GetStringWidth() or -1, r or -1, g or -1, b or -1, a or -1))
+            if fo and fo.GetFontObjectForAlphabet then         -- font family: which file draws Cyrillic?
+                for _, al in ipairs({ "roman", "russian" }) do
+                    local okm, m = pcall(fo.GetFontObjectForAlphabet, fo, al)
+                    if okm and m and m.GetFont then print("   " .. al .. " = " .. tostring((m:GetFont()))) end
+                end
+            end
+        end
+        local E = _G.EllesmereUI
+        if type(E) == "table" then
+            print(("EUI locale=%s script=%s fallback=%s cyr=%s"):format(tostring(E.LOCALE), tostring(E.LOCALE_SCRIPT),
+                  tostring(E.LOCALE_FONT_FALLBACK), tostring(E._FONT_CYR_FILE)))
         end
         C_Timer.After(3, function()
             local h = GameMenuFrame and GameMenuFrame:IsShown() and GameMenuFrame.Header

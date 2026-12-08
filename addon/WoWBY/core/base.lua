@@ -180,6 +180,16 @@ do
         return c
     end
     W.TIP.buff_owner = buff_owner
+    -- controller on? (the CVar too: at file load / PLAYER_LOGIN C_GamePad.IsEnabled() may not say true yet).
+    -- R1040: used only by tooltips.lua Menu.ModifyMenu (shared owner-id counter). The "WoWBY blocked" popup itself was
+    -- labels.lua apply_standings (global writes); the tooltip / vendor-window skips tried before were reverted.
+    function W.pad_on()
+        local okg, on = pcall(function()
+            return (C_GamePad and C_GamePad.IsEnabled and C_GamePad.IsEnabled())
+                or (C_CVar and C_CVar.GetCVarBool and C_CVar.GetCVarBool("GamePadEnable"))
+        end)
+        return (okg and on) and true or false
+    end
     function W.TIP.pre(kind, fn)
         if not (TDP and TDP.AddTooltipPreCall and kind) then return end
         TDP.AddTooltipPreCall(kind, W.timed("tip pre " .. tostring(kind), function(tt, data)

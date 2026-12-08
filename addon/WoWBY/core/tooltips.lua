@@ -1463,7 +1463,13 @@ local function menu_add_init(desc, depth)
         menu_add_init(d, depth + 1)
     end
 end
-if _G.Menu and Menu.ModifyMenu and type(WoWBY_MenuTags) == "table" then
+-- R1040 (owner, controller, 2026-12-07; clean taint.log with WoWBY alone): Menu.ModifyMenu always registers without an
+-- owner → Blizzard's shared owner-ID counter (MathUtil CreateCounter upvalue `count`) is incremented from OUR code →
+-- tainted; Blizzard_Gamepad HoldBindings registers next (VARIABLES_LOADED) and re-writes it tainted forever → the
+-- controller binding stack ran tainted → "WoWBY blocked" SetPreferredGamepadInteractTarget. With the controller on:
+-- no ModifyMenu (menus are still swapped by the MenuProxy.OnShow pass below, maybe wider-than-box rows).
+-- Every other RegisterCallback of ours passes its own owner.
+if _G.Menu and Menu.ModifyMenu and type(WoWBY_MenuTags) == "table" and not W.pad_on() then
     local function on_menu(_, root)
         if W.is_be() and W.on("ui") then pcall(menu_add_init, root, 0) end
     end
@@ -1506,7 +1512,7 @@ if _G.SetTooltipMoney then   -- item "Sell Price:" is a money-frame prefix, not 
         -- (the client's own word: «Цена продажи» on ruRU, R665)
         local sp = (SELL_PRICE or "Sell Price"):gsub("%p", "%%%0")
         if t and t:find("^" .. sp) then fs:SetText((t:gsub("^" .. sp .. ":?", "Кошт:"))) end
-    end)
+    end, W)                                              -- own owner: no generateOwnerID (R1040)
 end
 
 -- ---------- aura hint (R59): target / player buff buttons use AuraButtonTooltip (Blizzard_AuraContainer), a tooltip
