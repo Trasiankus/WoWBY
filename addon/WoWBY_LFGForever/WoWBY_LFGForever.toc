@@ -1,0 +1,9 @@
+## Interface: 16001
+## Title: WoWBY: LFG Forever па-беларуску
+## Notes: Belarusian language pack for LFG Forever (part of WoWBY)
+## Author: Trasiankus
+## LoadOnDemand: 1
+## X-LFGForever-LanguagePack: 1
+## AllowAddOnTableAccess: 1
+
+strings.lua

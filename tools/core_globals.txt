@@ -171,11 +171,13 @@ UnitSex
 UnitThreatSituation
 UnitTokenFromGUID
 UpdateAddOnCPUUsage
+WoWBY_AddonsBE
 WoWBY_AuraByName
 WoWBY_AuraDescKey
 WoWBY_Books
 WoWBY_DB
 WoWBY_FDJ
+WoWBY_FLB
 WoWBY_Factions
 WoWBY_Gossip
 WoWBY_HarvestSeen
@@ -236,6 +238,7 @@ pcall
 plain
 print
 rawget
+rawset
 select
 seterrorhandler
 setmetatable

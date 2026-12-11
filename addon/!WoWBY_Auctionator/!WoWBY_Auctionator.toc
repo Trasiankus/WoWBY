@@ -1,0 +1,7 @@
+## Interface: 16001
+## Title: WoWBY: Auctionator па-беларуску
+## Notes: Belarusian text for Auctionator (loads before it; disable for English).
+## Author: WoWBY
+## Version: 1
+
+strings.lua

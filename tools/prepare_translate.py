@@ -67,6 +67,17 @@ JUNK_NAMEW = re.compile(r"\b([Tt]est|[Dd]ebug|[Pp]laceholder|[Dd]eprecated|[Uu]n
                         r"|^Temp |^\d+\.\d+\.\d+ - |\bexists to test\b")
 
 
+# the game garbles speech in a language you don't know into these words ("Gol Me Thor."): nothing to translate
+GARBLED = set("""a o y u me lo ko ve se vil no ow lon wos ras gol far eno ras dana odes thor agol uden novas vandar wirsh garde nud bor
+    mod tiras sturume goth aetwinter thorniss danieb danagarde andovis rogesh aziris veld nandige landowar ruff cynegold hamerung
+    regen melka ennade dinial vassar loden hoch hir ash ard bur bandu vrum majis rithas skilde eynes neph bjork""".split())
+
+
+def garbled(en):
+    w = re.findall(r"[A-Za-z']+", (en or "").lower())
+    return len(set(w) - {"no", "o", "a"}) >= 2 and len(w) >= 3 and sum(x in GARBLED for x in w) >= 0.75 * len(w)
+
+
 def junk(en, prose=None):
     en = en or ""
     if not re.search(r"[A-Za-z]", en): return True
@@ -143,6 +154,7 @@ def collect():
         elif kind in ("zone", "name", "gossip"):
             en = v.get("v", "")
             if junk(en): skipped.append((kind + "s", ident, en)); continue
+            if kind == "gossip" and garbled(en): skipped.append(("gossip (garbled speech)", ident, en)); continue
             if kind == "gossip" and en in g_hand:
                 skipped.append(("gossip (hand line in gossip_fix.tsv)", ident, en)); continue
             if kind == "gossip" and v.get("alias"):        # R711: game line of a translated race intro sentence

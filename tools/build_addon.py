@@ -1078,12 +1078,40 @@ def main():
     import build_ru
     build_ru.build(RU_DESC)
     # ForeverDungeonJournal's Belarusian language (core/fdj.lua): needs out/fdj from tools/fdj_dump.py
+    import build_lfgf                                      # R1045: LFG Forever language pack (data/lfgf_be.tsv)
+    if os.path.exists(build_lfgf.EN) and os.path.exists(build_lfgf.TSV):
+        try:
+            build_lfgf.build()
+        except SystemExit as e:                          # a bad pack string must not stop the WoWBY build
+            print("LFG Forever pack NOT rebuilt:", e)
+    import build_auctionator                               # R1047: !WoWBY_Auctionator (data/auctionator_be.tsv)
+    if os.path.exists(build_auctionator.EN) and os.path.exists(build_auctionator.TSV):
+        try:
+            build_auctionator.build()
+        except SystemExit as e:
+            print("Auctionator pack NOT rebuilt:", e)
+    import build_flbis                                  # R1046: ForeverLevelingBiS UI dictionary (data/flbis_be.tsv)
+    try:
+        if os.path.exists(build_flbis.EN) and os.path.exists(build_flbis.TSV):
+            build_flbis.build()
+    except SystemExit as e:
+        print("ForeverLevelingBiS data NOT rebuilt:", e)
+    if not os.path.exists(build_flbis.OUT_LUA):
+        open(build_flbis.OUT_LUA, "w", encoding="utf-8", newline="\n").write("WoWBY_FLB = nil\n")
+    import build_small_addons                              # R1050: Need / The Fishing Log / Lorekeeper
+    try:
+        if os.path.exists(build_small_addons.EN) and os.path.exists(build_small_addons.TSV):
+            build_small_addons.build()
+    except SystemExit as e:
+        print("small addons data NOT rebuilt:", e)
+    if not os.path.exists(build_small_addons.OUT_LUA):
+        open(build_small_addons.OUT_LUA, "w", encoding="utf-8", newline="\n").write("WoWBY_AddonsBE = nil\n")
     import build_fdj
     if os.path.exists(os.path.join(build_fdj.FDJ, "locale_en.json")):
         build_fdj.main()
     elif not os.path.exists(build_fdj.OUT_LUA):
         open(build_fdj.OUT_LUA, "w", encoding="utf-8", newline="\n").write("WoWBY_FDJ = nil\n")
-    files ="\n".join("data\\" + f for f in DATA_FILES + ["quest_guard.lua", "forever.lua", "quest_sig.lua", "spells_items.lua", "ui.lua", "titles.lua", "books.lua", "questnpc.lua", "fdj.lua", SEEN_FILE])
+    files ="\n".join("data\\" + f for f in DATA_FILES + ["quest_guard.lua", "forever.lua", "quest_sig.lua", "spells_items.lua", "ui.lua", "titles.lua", "books.lua", "questnpc.lua", "fdj.lua", "flbis.lua", "addons.lua", SEEN_FILE])
     files += "\ndata\\ru.lua [AllowLoadTextLocale ruRU]"
     core = "\n".join("core\\" + f for f in CORE_FILES)
     missing = [f for f in CORE_FILES if not os.path.exists(os.path.join(OUT, "core", f))]

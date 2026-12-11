@@ -1081,6 +1081,7 @@ local function tt_post(tt)
     tt_busy = false
     if (tr or q or mm or cp) and tt.Show then tt:Show() end
 end
+W.tt_post = tt_post                                   -- R1049: re-registered after addons that add item lines late (FLBiS)
 if GameTooltip then
     if TooltipDataProcessor and TooltipDataProcessor.AllTypes then
         W.TIP.post(TooltipDataProcessor.AllTypes, tt_post)

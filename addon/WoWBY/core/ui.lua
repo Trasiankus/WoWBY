@@ -184,7 +184,7 @@ function ui_fmt(t, depth)
     -- detail lines, many stat tooltips)
     local words = t:gsub("|c%x%x%x%x%x%x%x%x", " "):gsub("|cn[^:|]*:", " "):gsub("|r", " ")
     for w in words:gmatch("[%a']+") do
-        local list = #w >= 3 and UIFX[w]
+        local list = #w >= 2 and UIFX[w]
         if list then
             for _, i in ipairs(list) do
                 local d = UIF[i]
@@ -399,6 +399,11 @@ local KEY_WORDS = { Tab = "Tab", Space = "Прабел", Spacebar = "Прабе�
 -- talent window tabs Primary / Secondary: plural = «таленты» (owner 2026-10-09, R277; were the singular
 -- «спецыялізацыя» forms). Used by hook_tabs and by the icon-label branch of W.ui_be (the tab label + ✓ / 🔒 icon)
 local TAB_WORDS = { Primary = "Асноўныя", Secondary = "Дадатковыя" }
+local AGO_UNITS = { second = { "секунду", "секунды", "секунд" }, sec = { "секунду", "секунды", "секунд" },
+    minute = { "хвіліну", "хвіліны", "хвілін" }, min = { "хвіліну", "хвіліны", "хвілін" },
+    hour = { "гадзіну", "гадзіны", "гадзін" }, hr = { "гадзіну", "гадзіны", "гадзін" },
+    day = { "дзень", "дні", "дзён" }, week = { "тыдзень", "тыдні", "тыдняў" }, month = { "месяц", "месяцы", "месяцаў" },
+    year = { "год", "гады", "гадоў" } }
 function W.ui_be(t, depth)
     -- R932: "Level 7 Undead (Player)" — the word is the player's RACE (Навец / Наўка), not the creature type «Наўе»
     local prl = W.player_race_line
@@ -422,6 +427,53 @@ function W.ui_be(t, depth)
         local lb, ic = p:match("^(.-)(%s*|[AT][^|]*|[at])$")
         local b = lb and lb ~= "" and (TAB_WORDS[lb] or W.ui_be(lb, depth + 1))
         if b then return b .. ic end
+    end
+    -- R1049 (owner screenshot, ForeverLevelingBiS tooltip rows): icons / bar textures in front of the text
+    -- ("|T…Bar:1:40|t|T…Blank:0|t |cff…Feral (Bear)|r") → the text after them, the icons kept
+    if p and #p < 400 and (p:find("^|T") or p:find("^|A")) then
+        local pos = 1
+        while true do
+            local s, e = p:find("^|[TA][^|]*|[ta]%s*", pos)
+            if not s then break end
+            pos = e + 1
+        end
+        local rest = pos > 1 and p:sub(pos)
+        local b = rest and rest ~= "" and W.ui_be(rest, depth + 1)
+        if b then return p:sub(1, pos - 1) .. b end
+    end
+    -- "#63 Main Hand" (FLBiS rank «№63 …»): a number sign, a count, a known label
+    local rk, rl
+    if p then rk, rl = p:match("^#(%d+) (.+)$") end
+    if rk then
+        local b = ui_be_one(rl)
+        if b then return "№" .. rk .. " " .. b end
+    end
+    -- two coloured pieces side by side ("|cffaaaaaaLabel|r  |cff…text|r", FLBiS rows): each one known
+    if p and #p < 300 and p:find("|r%s+|c") then
+        local a, sp, c = p:match("^(.-|r)(%s+)(|c.+)$")
+        local ba = a and W.ui_be(a, depth + 1)
+        local bc = ba and W.ui_be(c, depth + 1)
+        if bc then return ba .. sp .. bc end
+    end
+    -- R1048 (owner screenshot, LFG Forever Player ratings): "<place> | <activity> | <time> таму" (its pack's «%s таму»
+    -- around the client's English "1 Day"): every piece known, else nothing
+    if p and #p < 200 and p:find(" | ", 1, true) and p:find(" таму$") then
+        local out, ok = {}, true
+        for piece in (p .. " | "):gmatch("(.-) | ") do
+            local n, unit = piece:match("^(%d+) (%a+) таму$")
+            local forms = unit and AGO_UNITS[unit:lower():gsub("s$", "")]
+            local b
+            if forms then
+                local k = tonumber(n)
+                local m10, m100 = k % 10, k % 100
+                b = n .. " " .. ((m10 == 1 and m100 ~= 11) and forms[1]
+                    or (m10 >= 2 and m10 <= 4 and (m100 < 12 or m100 > 14)) and forms[2] or forms[3]) .. " таму"
+            end
+            b = b or ui_be_one(piece) or (W.on("zones") and W.Z[piece]) or (W.ours(piece) and piece)
+            if not b then ok = false; break end
+            out[#out + 1] = b
+        end
+        if ok then return table.concat(out, " | ") end
     end
     if not (p and p:find("\n\n", 1, true)) then return nil end
     local pos = 1
@@ -926,6 +978,36 @@ local function hook_map_coords()
         end
     end
 end
+-- Group finder listing tooltip (R1044, owner 2026-12-08 via LFG Forever: "Lvl 18 / Members: 1 / Voice Chat: None /
+-- Dungeons / Ruins of Lordaeron" English): LFGBrowseSearchEntryTooltip (Blizzard_GroupFinder_VanillaStyle) is a frame
+-- of plain FontStrings filled by the global LFGBrowseSearchEntryTooltip_UpdateAndShow — not tooltip lines. A
+-- post-hook on that global (no key written on Blizzard frames) swaps each known label through ui_be; player names
+-- (leader / members) and the listing's own comment are left alone. LFG Forever widens the frame after this call.
+local lfg_tip_hooked = false
+function W.hook_lfg_browse_tip()
+    if lfg_tip_hooked or type(_G.LFGBrowseSearchEntryTooltip_UpdateAndShow) ~= "function" then return end
+    lfg_tip_hooked = true
+    hooksecurefunc("LFGBrowseSearchEntryTooltip_UpdateAndShow", function(tt)
+        if not (tt and W.is_be() and W.on("ui")) then return end
+        pcall(function()
+            local keep = {}
+            if tt.Comment then keep[tt.Comment] = true end
+            if tt.Leader and tt.Leader.Name then keep[tt.Leader.Name] = true end
+            if tt.memberPool then
+                for m in tt.memberPool:EnumerateActive() do if m.Name then keep[m.Name] = true end end
+            end
+            W.each_fs(tt, 3, function(fs)
+                if keep[fs] or not fs:IsShown() then return end
+                local t = plain(fs:GetText())
+                local be = t and t ~= "" and W.ui_be(t)
+                -- voice mode None = «Няма» here (owner 2026-12-08), not the shared «Нічога»
+                -- (another pass may have made it Belarusian already: then fix the current text)
+                if fs == tt.VoiceChat and (be or t) then be = (be or t):gsub("Нічога", "Няма") end
+                if be and be ~= t then W.swap(fs, be) end
+            end)
+        end)
+    end)
+end
 -- damage meter window titles ("Damage Done" → «…», R702): DamageMeter is an Edit Mode system frame — no hooks on it
 -- (R607); a 1 s ticker out of combat swaps each session window's type name with plain SetText, like the Target names
 local dm_ticker
@@ -946,7 +1028,10 @@ function W.hook_panels()
     pcall(hook_map_coords)
     hook_worldmap()
     hook_prof_buttons()
-    for _, path in ipairs(PANELS) do
+    for _, path in ipairs(PANELS) do W.hook_panel(path) end
+    hook_game_menu()
+end
+function W.hook_panel(path)
         local fr = not W.hooked[path] and W.resolve(path)
         if fr and fr.IsForbidden and fr:IsForbidden() then fr = nil end              -- R243
         if fr and fr.HookScript then
@@ -963,9 +1048,82 @@ function W.hook_panels()
                 tickers[path] = C_Timer.NewTicker(1, function() W.run_panel(self) end)
             end)
             fr:HookScript("OnHide", function() if tickers[path] then tickers[path]:Cancel(); tickers[path] = nil end end)
+            return true
+        end
+end
+-- R1046 (owner 2026-12-08): ForeverLevelingBiS has no language hook (private string table, client locale only) →
+-- while it is loaded its strings (data/flbis.lua, tools/build_flbis.py) join the UI dictionary and its windows are
+-- walked like Blizzard panels; its windows are created on first open, so a ticker hooks them as they appear
+local FLB_FRAMES = { "ForeverLevelingBiSFrame", "ForeverLevelingBiSQuestPanel", "ForeverLevelingBiSWhatsNew",
+                     "ForeverLevelingBiSWishList" }
+local flb_merged, flb_ticker = false, nil
+-- R1048: LFG Forever's window (its own text comes from our language pack; game data — categories, dungeon names,
+-- Recent Allies activity / place / time — stays the client's English) → walked like a Blizzard panel once it exists
+local lfgf_ticker
+function W.hook_lfgf_window()
+    if lfgf_ticker or W.hooked.LFGForeverFrame or not (C_AddOns and C_AddOns.IsAddOnLoaded("LFGForever")) then return end
+    lfgf_ticker = C_Timer.NewTicker(2, function()
+        if not InCombatLockdown() and (W.hooked.LFGForeverFrame or W.hook_panel("LFGForeverFrame")) then
+            lfgf_ticker:Cancel()
+        end
+    end)
+end
+-- R1050 (owner 2026-12-09): small addons whose language tables are public — Need (Need.AddLanguage), The Fishing Log
+-- (TheFishingLog.L:Add for the client's locale), Lorekeeper (Lorekeeper_API.LK by key). data/addons.lua =
+-- tools/build_small_addons.py. English clients only (on ruRU their own Russian stays); switching WoWBY to English
+-- takes a /reload for these. Text they build while their own files load stays English.
+local small_done = {}
+function W.hook_small_addons()
+    local A = WoWBY_AddonsBE
+    local loaded = C_AddOns and C_AddOns.IsAddOnLoaded
+    if type(A) ~= "table" or not loaded or not W.is_be() then return end
+    local loc = GetLocale()
+    if loc ~= "enUS" and loc ~= "enGB" then return end
+    local N = _G.Need
+    if not small_done.Need and loaded("Need") and type(N) == "table" and type(N.AddLanguage) == "function" then
+        small_done.Need = true
+        pcall(N.AddLanguage, N.LOCALE or loc, A.Need)
+    end
+    local F = _G.TheFishingLog
+    if not small_done.TheFishingLog and loaded("TheFishingLog") and type(F) == "table" and type(F.L) == "table"
+        and type(F.L.Add) == "function" then
+        small_done.TheFishingLog = true
+        pcall(F.L.Add, F.L, F.L.client or loc, A.TheFishingLog)
+    end
+    local LK = type(_G.Lorekeeper_API) == "table" and _G.Lorekeeper_API.LK
+    if not small_done.Lorekeeper and loaded("Lorekeeper") and type(LK) == "table" then
+        small_done.Lorekeeper = true
+        for k, v in pairs(A.Lorekeeper) do rawset(LK, k, v) end
+    end
+end
+function W.hook_flbis()
+    local FLB = WoWBY_FLB
+    if type(FLB) ~= "table" or not (C_AddOns and C_AddOns.IsAddOnLoaded("ForeverLevelingBiS")) then return end
+    if not flb_merged then
+        flb_merged = true
+        for en, be in pairs(FLB.u) do if W.UI[en] == nil then W.UI[en] = be end end
+        local base = #UIF
+        for i, d in ipairs(FLB.f) do UIF[base + i] = d end
+        for w, list in pairs(FLB.x) do
+            UIFX[w] = UIFX[w] or {}
+            for _, i in ipairs(list) do table.insert(UIFX[w], base + i) end
         end
     end
-    hook_game_menu()
+    if flb_ticker then return end
+    -- R1049 (owner: its tooltip rows turned Belarusian for a moment, then English): FLBiS hooks item tooltips a frame
+    -- after login, so its rows come AFTER WoWBY's post-call, and a bag item's tooltip is refilled every 0.2 s → our
+    -- pass again, registered after its hook (post-calls run in the order added)
+    C_Timer.After(2, function()
+        if W.tt_post and Enum and Enum.TooltipDataType then W.TIP.post(Enum.TooltipDataType.Item, W.tt_post) end
+    end)
+    flb_ticker = C_Timer.NewTicker(2, function()
+        if InCombatLockdown() then return end
+        local all = true
+        for _, path in ipairs(FLB_FRAMES) do
+            if not W.hooked[path] and not W.hook_panel(path) then all = false end
+        end
+        if all then flb_ticker:Cancel() end
+    end)
 end
 
 -- bag window titles (owner 2026-09-26): ContainerFrameMixin:UpdateName sets the title from the bag's item name

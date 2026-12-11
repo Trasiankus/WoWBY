@@ -34,6 +34,10 @@ f:SetScript("OnEvent", function(_, event, arg1)
         W.hook_panels()                                  -- load-on-demand Blizzard panels (spellbook, …)
         W.safe("hook_tutorial_pointers")                 -- tutorial hint boxes (load-on-demand tutorial addons, R689)
         W.safe("hook_damage_meter")                      -- damage meter window titles (Blizzard_DamageMeter, R702)
+        W.safe("hook_lfg_browse_tip")                    -- group finder listing tooltip (Blizzard_GroupFinder_VanillaStyle, R1044)
+        W.safe("hook_flbis")                             -- ForeverLevelingBiS windows + dictionary (R1046)
+        W.safe("hook_lfgf_window")                       -- LFG Forever window: game names in it (R1048)
+        W.safe("hook_small_addons")                      -- Need / The Fishing Log / Lorekeeper language tables (R1050)
         W.hook_tooltips()
         if arg1 == "DialogueUI" then C_Timer.After(0, W.hook_dialogueui) end
         if arg1 == "Questie" then C_Timer.After(0, function() W.safe("hook_questie") end) end
@@ -55,7 +59,7 @@ f:SetScript("OnEvent", function(_, event, arg1)
         if not skipped(0) then W.hook_messages() end
         for i, step in ipairs({ "apply_labels", "apply_standings", "patch_fonts", "create_minimap_button", "hook_panels",
                                "hook_tooltips", "hook_tracker", "hook_bags", "hook_dialogueui", "hook_spellbook",
-                               "hook_trainer", "hook_toasts", "hook_castbar", "hook_mail", "hook_loot", "hook_mirror", "hook_merchant", "hook_skills", "hook_auction", "hook_zones", "hook_popups", "hook_shard", "hook_books", "hook_chat_header", "apply_chat_words", "unit_static_labels", "hook_calendar", "hook_bubbles", "hook_subtitles", "hook_buff_times", "hook_helptips", "hook_tutorial_pointers", "hook_damage_meter", "harvest_default", "nameonly_default", "prune_harvest", "hook_tabs", "hook_recipe_toast", "hook_loot_toast", "apply_search_boxes", "apply_chat_tabs", "hook_achievement_toast", "hook_cinematic", "hook_deathrecap", "hook_bag_search", "hook_recipe_tracker", "hook_npc_titles", "hook_egs", "hook_questie", "hook_eui_tracker", "hook_eui_minimap", "hook_fdj", "register_options", "register_emote_cmds", "ru_report" }) do
+                               "hook_trainer", "hook_toasts", "hook_castbar", "hook_mail", "hook_loot", "hook_mirror", "hook_merchant", "hook_skills", "hook_auction", "hook_zones", "hook_popups", "hook_shard", "hook_books", "hook_chat_header", "apply_chat_words", "unit_static_labels", "hook_calendar", "hook_bubbles", "hook_subtitles", "hook_buff_times", "hook_helptips", "hook_tutorial_pointers", "hook_damage_meter", "harvest_default", "nameonly_default", "prune_harvest", "hook_tabs", "hook_recipe_toast", "hook_loot_toast", "apply_search_boxes", "apply_chat_tabs", "hook_achievement_toast", "hook_cinematic", "hook_deathrecap", "hook_bag_search", "hook_recipe_tracker", "hook_npc_titles", "hook_egs", "hook_questie", "hook_eui_tracker", "hook_eui_minimap", "hook_lfg_browse_tip", "hook_flbis", "hook_lfgf_window", "hook_small_addons", "hook_fdj", "register_options", "register_emote_cmds", "ru_report" }) do
             if not skipped(i) then W.safe(step) end
         end
         WoWBY_DB.np_players, WoWBY_DB.np_shadow = nil, nil   -- options removed (R224): defaults = labels on, no shadow

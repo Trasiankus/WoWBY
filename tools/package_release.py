@@ -51,6 +51,15 @@ def main():
                     # R836: the owner's own harvest list (other players' names possible) stays out of the release
                     z.writestr(rel, "-- WoWBY/data/harvest_seen.lua: empty in releases\n"); n += 1; continue
                 z.write(p, rel); n += 1
+        # R1045: LFG Forever's Belarusian language pack (a LoadOnDemand addon of its own, tools/build_lfgf.py) ships
+        # as a second top folder beside WoWBY/
+        # R1047: + Auctionator's Belarusian override addon "!WoWBY_Auctionator" (tools/build_auctionator.py)
+        for name in ("WoWBY_LFGForever", "!WoWBY_Auctionator"):
+            pack = os.path.join(ROOT, "addon", name)
+            if os.path.isdir(pack):
+                for f in sorted(os.listdir(pack)):
+                    if SKIP.search(f): continue
+                    z.write(os.path.join(pack, f), name + "/" + f); n += 1
     print("%s: %d files, %.1f MB (unpacked %.1f MB), version %s" % (
         zp, n, os.path.getsize(zp) / 1e6, sum(i.file_size for i in zipfile.ZipFile(zp).infolist()) / 1e6, version))
 

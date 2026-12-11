@@ -48,6 +48,7 @@ class Corpus:
         self.ppath = os.path.join(PARKED, domain + ".json")
         self.pk = json.load(open(self.ppath, encoding="utf-8")) if os.path.exists(self.ppath) else {}
         self.seen, self.new, self.changed, self.conflicts = set(), 0, 0, []
+        self.conf_rows = {}                            # -> out/conflicts/<domain>.json (review/conflicts.py)
         self.parked, self.restored = set(), 0
 
     def park(self, key):
@@ -67,6 +68,7 @@ class Corpus:
         if e and h(e["be"]) != e.get("auto"):          # hand-edited, and upstream moved on: keep the hand text
             if be != e["be"]:                           # (upstream now says the same as the hand text: adopt it quietly)
                 self.conflicts.append(key)
+                self.conf_rows[key] = {"hand": e["be"], "upstream": be, "src": src}
                 return e["be"]
         ent = {"be": be, "src": src, "auto": h(be)}
         if en:
@@ -92,6 +94,9 @@ class Corpus:
             _write(self.path, self.d)                   # untouched corpus: no rewrite
         if moved or pk_stale or self.restored:
             _write(self.ppath, self.pk)
+        cp = os.path.join(ROOT, "out", "conflicts", self.domain + ".json")
+        if self.conf_rows or os.path.exists(cp):
+            _write(cp, self.conf_rows)
         parts = []
         if moved: parts.append("%d parked (not in Forever)" % len(moved))
         if self.restored: parts.append("%d restored from parked" % self.restored)

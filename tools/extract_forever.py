@@ -201,7 +201,7 @@ def parse_quest(b):
         for w in QW:
             used += w; L.append((v >> (96 - used)) & ((1 << w) - 1))
         s = len(b) - sum(L)
-        if not L[0] or s != o + 12: continue
+        if not 0 < L[0] <= 128 or s != o + 12: continue    # 2763 / 8969: a chance match 4 bytes late glued title + text
         try:
             parts, q = {}, s
             for f, l in zip(QF, L):
@@ -234,7 +234,7 @@ def read_cache():
         return {int(r[0]): (r[1] if cols == 1 else dict(zip(QF, r[1:]))) for r in rows if r and r[0].isdigit()}
     creatures = {**old("creatures.tsv", 1), **creatures}
     objects = {**old("gameobjects.tsv", 1), **objects}
-    quests = {**old("quests.tsv", len(QF)), **quests}
+    quests = {**{i: q for i, q in old("quests.tsv", len(QF)).items() if len(q["t"].encode()) <= 128}, **quests}
     wtsv(os.path.join(OUT, "cache", "quests.tsv"), ["id"] + QF, [[i] + [q[f] for f in QF] for i, q in sorted(quests.items())])
     wtsv(os.path.join(OUT, "cache", "creatures.tsv"), ["id", "name"], sorted(creatures.items()))
     wtsv(os.path.join(OUT, "cache", "gameobjects.tsv"), ["id", "name"], sorted(objects.items()))
